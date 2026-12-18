@@ -1,0 +1,1850 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loja Fitassul | EPIs e segurança do trabalho</title>
+<meta name="description" content="EPIs e materiais de segurança do trabalho para indústria, obra, campo e oficina. Desde 1993 em Itajubá (MG), com entrega para todo o Brasil.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%23b0103a%27/%3E%3Cpath d=%27M7 21Q7 9 16 8.5Q25 9 25 21Z%27 fill=%27%23fff%27/%3E%3Cpath d=%27M4.5 21.5Q16 18.5 27.5 21.5L27.5 24Q16 21 4.5 24Z%27 fill=%27%23fff%27/%3E%3C/svg%3E">
+<meta property="og:title" content="Loja Fitassul | EPIs e segurança do trabalho">
+<meta property="og:description" content="EPIs e materiais de segurança do trabalho, desde 1993 em Itajubá (MG), com entrega para todo o Brasil.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500..900&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#141414;
+  --night-2:#1c1c1c;
+  --paper:#eeeeee;
+  --ink:#1c1c1c;
+  --steel:#666666;
+  --mist:#cecece;
+  --silver:#e3e3e3;
+  --crimson:#b0103a;
+  --crimson-hot:#e0204f;
+  --crimson-deep:#6f0822;
+  --pad:max(clamp(20px,5vw,72px), calc((100vw - 1680px) / 2));
+  --ease:cubic-bezier(.2,.8,.2,1);
+  --ease-io:cubic-bezier(.7,0,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Instrument Sans",system-ui,sans-serif;
+  background:var(--night);color:var(--paper);
+  font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+body.loading{overflow:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--crimson-hot);outline-offset:3px}
+/* grão de filme */
+body::after{
+  content:"";position:fixed;inset:-50%;z-index:90;pointer-events:none;opacity:.07;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation:grain 1s steps(6) infinite;
+}
+@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-3%)}60%{transform:translate(-2%,-1%)}80%{transform:translate(3%,3%)}}
+
+/* ---------- abertura ---------- */
+.loader{position:fixed;inset:0;z-index:100;pointer-events:none;display:none}
+.loading .loader{display:block;pointer-events:auto}
+.loader .half{position:absolute;left:0;right:0;height:50.5%;background:var(--crimson);transition:transform 1s var(--ease-io)}
+.loader .half.t{top:0}.loader .half.b{bottom:0}
+.loader .word{
+  position:absolute;inset:0;display:grid;place-items:center;
+  font-weight:900;font-size:clamp(56px,13vw,200px);letter-spacing:-.03em;line-height:1;color:#fff;
+  font-variation-settings:"wdth" 62;animation:lw 1.1s var(--ease) forwards;
+  transition:opacity .3s;
+}
+@keyframes lw{to{font-variation-settings:"wdth" 125}}
+.loader .bar{position:absolute;left:50%;bottom:18%;width:min(320px,60vw);height:3px;transform:translateX(-50%);background:#ffffff40;overflow:hidden}
+.loader .bar i{display:block;height:100%;width:0;background:#fff;animation:lb 1.1s var(--ease) forwards}
+@keyframes lb{to{width:100%}}
+.loader.open .half.t{transform:translateY(-100%)}
+.loader.open .half.b{transform:translateY(100%)}
+.loader.open .word,.loader.open .bar{opacity:0}
+
+/* ---------- topo ---------- */
+.top{
+  position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;gap:32px;
+  padding:16px var(--pad);transition:background .4s,padding .4s,color .4s;
+}
+.top.scrolled{background:rgba(20,20,20,.72);backdrop-filter:blur(14px) saturate(140%);padding-block:10px}
+.top.light{background:rgba(238,238,238,.85);color:var(--ink)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{width:30px;height:30px}
+.brand b{font-weight:900;font-size:22px;letter-spacing:-.01em;font-variation-settings:"wdth" 125}
+.top nav{display:flex;gap:28px;margin-left:auto;font-size:15px}
+.top nav a{text-decoration:none;opacity:.7;position:relative;transition:opacity .2s}
+.top nav a::after{content:"";position:absolute;left:0;right:100%;bottom:-4px;height:2px;background:var(--crimson-hot);transition:right .35s var(--ease)}
+.top nav a:hover{opacity:1}.top nav a:hover::after{right:0}
+.btn{
+  position:relative;overflow:hidden;isolation:isolate;white-space:nowrap;
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:15px 26px;border-radius:2px;border:0;cursor:pointer;
+  font:inherit;font-weight:700;font-size:15px;text-decoration:none;
+  background:var(--crimson);color:#fff;
+}
+.btn::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);
+  transform:translateX(-120%);transition:transform .7s var(--ease);
+}
+.btn:hover::before{transform:translateX(120%)}
+.btn:hover{background:var(--crimson-hot)}
+.btn.line{background:transparent;box-shadow:inset 0 0 0 2px currentColor}
+.btn.line:hover{background:#fff;color:var(--ink)}
+.top .btn{padding:10px 18px}
+
+/* ---------- equipar ---------- */
+.equip{position:relative;height:430vh;background:var(--night)}
+.stage{
+  position:sticky;top:0;height:100vh;overflow:hidden;
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 170px;
+  align-items:center;gap:clamp(16px,3vw,48px);padding:84px var(--pad) 32px;
+}
+/* grade técnica + holofote */
+.stage::before{
+  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(ellipse 34% 60% at 62% 52%,rgba(175,14,53,.30),transparent 70%),
+    radial-gradient(ellipse 22% 42% at 62% 40%,rgba(255,255,255,.07),transparent 70%),
+    linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px,
+    linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/48px 48px;
+  -webkit-mask:radial-gradient(ellipse 80% 80% at 60% 50%,#000 40%,transparent 100%);
+          mask:radial-gradient(ellipse 80% 80% at 60% 50%,#000 40%,transparent 100%);
+}
+.ghost{
+  position:absolute;z-index:0;left:0;right:0;top:50%;transform:translateY(-50%);
+  text-align:center;pointer-events:none;white-space:nowrap;
+  font-weight:900;font-size:clamp(90px,21vw,360px);line-height:.8;letter-spacing:-.04em;
+  font-variation-settings:"wdth" 125;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.09);
+}
+.ghost span{display:inline-block;transition:transform .8s var(--ease),opacity .5s}
+.ghost span.out{transform:translateY(-40%);opacity:0}
+.ghost span.in{transform:translateY(40%);opacity:0}
+.stage > *:not(.ghost):not(.wipe):not(.cross-in){position:relative;z-index:2}
+
+.panels{position:relative;height:min(580px,72vh)}
+.panel{
+  position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;
+  opacity:0;pointer-events:none;transition:opacity .45s var(--ease);
+}
+.panel.on{opacity:1;pointer-events:auto}
+.panel .rise{transform:translateY(40px);opacity:0;transition:transform .8s var(--ease),opacity .6s}
+.panel.on .rise{transform:none;opacity:1}
+.panel.on .rise:nth-child(2){transition-delay:.06s}
+.panel.on .rise:nth-child(3){transition-delay:.12s}
+.panel.on .rise:nth-child(4){transition-delay:.18s}
+.panel.on .rise:nth-child(5){transition-delay:.24s}
+.panel.on .rise:nth-child(6){transition-delay:.3s}
+
+.intro h1{
+  font-weight:900;line-height:.86;letter-spacing:-.03em;font-size:clamp(46px,min(8vw,13.5vh),150px);
+  font-variation-settings:"wdth" 108;
+}
+.intro h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.intro h1 .l{display:inline-block;transform:translateY(105%);transition:transform .9s var(--ease)}
+.ready .intro h1 .l{transform:none}
+.intro h1 .red{color:var(--crimson-hot)}
+.intro p{max-width:44ch;margin:28px 0 34px;font-size:clamp(17px,1.35vw,20px);color:#b5b5b5}
+.intro .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hint{margin-top:46px;font-size:14px;color:#929292;display:flex;align-items:center;gap:14px}
+.mouse{width:22px;height:34px;border:2px solid #929292;border-radius:12px;position:relative}
+.mouse::after{content:"";position:absolute;left:50%;top:6px;width:3px;height:7px;margin-left:-1.5px;border-radius:2px;background:var(--crimson-hot);animation:wheel 1.6s infinite}
+@keyframes wheel{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+
+.count{display:flex;align-items:baseline;gap:6px;font-weight:800;font-variation-settings:"wdth" 62;margin-bottom:10px}
+.count b{font-size:42px;line-height:1;color:var(--crimson-hot)}
+.count span{color:#787878;font-size:20px}
+.step h2{
+  font-weight:900;line-height:.86;letter-spacing:-.03em;font-size:clamp(46px,min(7.4vw,13vh),140px);
+  font-variation-settings:"wdth" 125;
+}
+.step .lede{max-width:42ch;margin:22px 0 22px;font-size:clamp(16px,1.25vw,19px);color:#b5b5b5}
+.chips{display:flex;flex-wrap:wrap;gap:8px;max-width:560px;list-style:none}
+.chips li{padding:7px 14px;border:1px solid rgba(255,255,255,.16);border-radius:40px;font-size:14px;background:rgba(255,255,255,.04);backdrop-filter:blur(4px)}
+.step .pick{margin-top:22px;font-size:14px;color:#929292}
+.step .pick strong{color:#fff;font-weight:650}
+.more{display:inline-flex;align-items:center;gap:10px;margin-top:24px;font-weight:700;color:#fff;text-decoration:none;align-self:flex-start}
+.more i{display:block;width:34px;height:2px;background:var(--crimson-hot);transition:width .35s var(--ease)}
+.more:hover i{width:56px}
+.norm{display:inline-block;margin-bottom:14px;padding:5px 10px;background:var(--crimson);color:#fff;font-size:13px;font-weight:700;align-self:flex-start}
+
+.figure{height:min(84vh,1000px);display:flex;justify-content:center}
+.figure svg{height:100%;width:auto;overflow:visible}
+.layer{opacity:0;transition:opacity .35s var(--ease),transform .8s cubic-bezier(.3,1.5,.5,1)}
+.layer[data-k="0"]{transform:translateY(-120px)}
+.layer[data-k="1"]{transform:translateY(-24px)}
+.layer[data-k="2"]{transform:scale(.3);transform-origin:150px 92px}
+.layer[data-k="3"]{transform:translateY(24px)}
+.layer[data-k="4"]{transform:translateY(46px)}
+.layer[data-k="5"]{transform:scaleY(.2);transform-origin:150px 150px}
+.layer[data-k="6"]{transform:translateY(60px)}
+.layer[data-k="7"]{transform:translateY(-50px)}
+.layer.on{opacity:1;transform:none}
+.scan{transition:transform .9s var(--ease-io),opacity .4s}
+.scan.off{opacity:0}
+.leader{transition:transform .8s var(--ease),opacity .4s}
+.leader.off{opacity:0}
+.leader text{font:700 15px "Archivo",sans-serif;fill:#fff}
+.leader .sub{font-weight:500;font-size:12px;fill:#929292}
+.pulse{animation:pulse 1.6s infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{0%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:scale(3)}}
+.flash{transform-box:fill-box;transform-origin:center;animation:flash .8s var(--ease) forwards}
+@keyframes flash{0%{opacity:1;transform:scale(.2)}100%{opacity:0;transform:scale(5)}}
+
+.rail{list-style:none;display:flex;flex-direction:column;gap:0;align-self:center;position:relative;padding-left:22px}
+.rail::before,.rail .fill{content:"";position:absolute;left:0;top:10px;bottom:10px;width:2px;background:rgba(255,255,255,.12)}
+.rail .fill{background:var(--crimson-hot);bottom:auto;height:0;box-shadow:0 0 12px var(--crimson-hot)}
+.rail button{all:unset;cursor:pointer;display:block;padding:7px 0;font-size:14px;color:#787878;transition:color .3s,transform .4s var(--ease)}
+.rail button.done{color:#cecece}
+.rail button.cur{color:#fff;font-weight:700;transform:translateX(6px)}
+.rail button:focus-visible{outline:2px solid var(--crimson-hot);outline-offset:2px}
+
+.wipe{position:absolute;inset:0;z-index:5;background:var(--crimson);clip-path:circle(0px at 50% 30%);pointer-events:none}
+
+/* ---------- fitas zebradas ---------- */
+.cross-in{position:absolute;inset:0;z-index:6;pointer-events:none;opacity:0;display:grid;place-items:center}
+.tape{
+  position:absolute;left:-40%;right:-40%;height:clamp(64px,8vw,110px);
+  display:flex;align-items:center;white-space:nowrap;overflow:hidden;
+  box-shadow:0 20px 40px rgba(0,0,0,.25);
+}
+.tape.a{top:calc(62% - clamp(110px,13vw,190px));transform:rotate(-3deg);background:repeating-linear-gradient(-45deg,#fff 0 26px,#f3f3f3 26px 52px);color:var(--crimson)}
+.tape.b{top:calc(62% + clamp(30px,4vw,70px));transform:rotate(2.5deg);background:var(--night);color:#fff}
+.tape .run{display:flex;gap:48px;font-weight:900;font-size:clamp(26px,3.6vw,52px);letter-spacing:-.01em;font-variation-settings:"wdth" 118;will-change:transform}
+.tape .run span{display:flex;align-items:center;gap:48px}
+.tape .run span::after{content:"";width:16px;height:16px;background:currentColor;transform:rotate(45deg)}
+
+/* ---------- segmentos ---------- */
+.segs{position:relative;background:var(--crimson);color:#fff}
+.segs-pin{padding:clamp(40px,4vw,64px) 0 clamp(90px,10vw,140px);display:flex;flex-direction:column}
+.segs-head{padding:0 var(--pad);display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:40px}
+.segs-head h2{font-weight:900;font-size:clamp(40px,5.6vw,92px);line-height:.88;letter-spacing:-.03em;font-variation-settings:"wdth" 120;max-width:12ch}
+.segs-head p{max-width:32ch;color:#ffd0dc}
+.progress{height:2px;background:#ffffff33;margin:0 var(--pad) 28px;position:relative}
+.progress i{position:absolute;left:0;top:0;bottom:0;width:0;background:#fff}
+.track{display:flex;gap:16px;padding:10px var(--pad) 24px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 var(--pad);scrollbar-width:none;cursor:grab;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.track.drag{cursor:grabbing;scroll-snap-type:none}
+.track.drag .seg{pointer-events:none}
+.seg{scroll-snap-align:start}
+.carousel-nav{display:flex;align-items:center;gap:20px;padding:0 var(--pad);margin-bottom:28px}
+.carousel-nav .progress{flex:1;margin:0}
+.arrow{all:unset;cursor:pointer;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;box-shadow:inset 0 0 0 2px #ffffff80;transition:background .25s,box-shadow .25s,opacity .25s}
+.arrow:hover{background:#fff;box-shadow:inset 0 0 0 2px #fff}
+.arrow:hover svg{stroke:var(--crimson)}
+.arrow:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.arrow:disabled{opacity:.3;cursor:default;background:transparent}
+.arrow svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.progress i{transition:width .3s var(--ease)}
+.seg{
+  flex:0 0 clamp(270px,26vw,380px);height:clamp(280px,40vh,380px);
+  background:linear-gradient(160deg,#c3143f,var(--crimson-deep));
+  padding:28px;display:flex;flex-direction:column;justify-content:space-between;
+  position:relative;overflow:hidden;border:1px solid #ffffff1f;
+  transition:transform .5s var(--ease),box-shadow .5s;
+}
+.seg::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.18) 50%,transparent 65%);transform:translateX(-100%);transition:transform .9s var(--ease)}
+.seg:hover{transform:translateY(-10px) rotate(-.6deg);box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.seg:hover::after{transform:translateX(100%)}
+.seg svg{width:56px;height:56px;stroke:#fff;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.seg h3{font-weight:850;font-size:clamp(28px,2.5vw,40px);line-height:.95;letter-spacing:-.02em;font-variation-settings:"wdth" 80;margin-top:auto;margin-bottom:12px}
+.seg p{font-size:15px;color:#ffd0dc;max-width:30ch}
+
+/* ---------- catálogo ---------- */
+.light{background:var(--paper);color:var(--ink)}
+section.block{padding:clamp(90px,12vw,170px) var(--pad);position:relative}
+.block-head{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:end;margin-bottom:60px}
+.block-head h2{font-weight:900;font-size:clamp(44px,6.4vw,110px);line-height:.86;letter-spacing:-.03em;font-variation-settings:"wdth" 120}
+.block-head p{color:var(--steel);max-width:42ch;justify-self:end}
+.cat{display:grid;grid-template-columns:repeat(3,1fr);column-gap:32px}
+.cat a{
+  display:flex;justify-content:space-between;align-items:baseline;gap:16px;
+  padding:18px 14px;border-bottom:1px solid var(--mist);text-decoration:none;
+  background:linear-gradient(var(--crimson),var(--crimson)) 0 0/0% 100% no-repeat;
+  transition:background-size .45s var(--ease),color .3s,padding .45s var(--ease);
+  opacity:0;transform:translateY(24px);
+}
+.cat.in a{opacity:1;transform:none;transition:background-size .45s var(--ease),color .3s,padding .45s var(--ease),opacity .6s var(--ease) var(--d),transform .8s var(--ease) var(--d)}
+.cat a span:first-child{font-weight:750;font-size:20px;font-variation-settings:"wdth" 100}
+.cat a span:last-child{font-size:13px;color:var(--steel);text-align:right;transition:color .3s}
+.cat a:hover{background-size:100% 100%;color:#fff;padding-left:24px}
+.cat a:hover span:last-child{color:#ffd0dc}
+.kits{margin-top:80px;display:grid;grid-template-columns:240px 1fr;gap:40px;align-items:start}
+.kits h3{font-size:26px;font-weight:850;line-height:1.05;font-variation-settings:"wdth" 110}
+.kits p{color:var(--steel);font-size:15px;margin-top:8px}
+.light .chips li{border-color:var(--mist);background:#fff;color:var(--ink);transition:background .25s,color .25s,border-color .25s}
+.light .chips li:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+/* ---------- marcas ---------- */
+.brands{background:var(--night);padding:clamp(90px,11vw,150px) 0;overflow:hidden}
+.brands .block-head{padding:0 var(--pad)}
+.brands .block-head p{color:#929292}
+.marquee{display:flex;white-space:nowrap;will-change:transform}
+.marquee + .marquee{margin-top:10px}
+.marquee span{
+  font-weight:900;font-size:clamp(56px,9vw,150px);line-height:1.05;letter-spacing:-.03em;
+  font-variation-settings:"wdth" 125;padding-right:.5em;display:inline-flex;align-items:center;gap:.5em;
+}
+.marquee span::after{content:"";width:.22em;height:.22em;background:var(--crimson-hot);border-radius:50%}
+.marquee.solid span{color:#fff}
+.marquee.hollow span{color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.35)}
+.marquee.hollow span:hover{color:var(--crimson-hot);-webkit-text-stroke-color:var(--crimson-hot)}
+
+/* ---------- empresa ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink);margin-bottom:clamp(70px,9vw,120px)}
+.stat{padding:28px 20px 0 0}
+.stat b{display:block;font-weight:900;font-size:clamp(56px,7.4vw,124px);line-height:.85;letter-spacing:-.04em;color:var(--crimson);font-variation-settings:"wdth" 70}
+.stat span{display:block;margin-top:12px;color:var(--steel);font-size:15px;max-width:20ch}
+.biz{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,96px);align-items:start}
+.biz h2{font-weight:900;font-size:clamp(40px,5vw,80px);line-height:.88;letter-spacing:-.03em;font-variation-settings:"wdth" 115}
+.facts{list-style:none;margin-top:40px;border-top:1px solid var(--mist)}
+.facts li{display:grid;grid-template-columns:170px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--mist)}
+.facts li b{font-weight:750}
+.facts li span{color:var(--steel)}
+form{background:var(--night);color:#fff;padding:clamp(26px,3vw,44px);position:relative;box-shadow:0 40px 80px -30px rgba(20,20,20,.6)}
+form::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:repeating-linear-gradient(-45deg,var(--crimson) 0 14px,#fff 14px 28px)}
+form h3{font-size:32px;font-weight:900;font-variation-settings:"wdth" 118;line-height:1;margin-top:8px}
+form > p{color:#929292;margin:10px 0 26px;font-size:15px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:14px;color:#cecece}
+label small{font-weight:400;color:#787878}
+input,select,textarea{
+  display:block;width:100%;margin-top:6px;padding:13px 14px;font:inherit;font-size:16px;color:#fff;
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);border-radius:2px;transition:border-color .2s,background .2s;
+}
+select option{color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--crimson-hot);background:rgba(255,255,255,.08)}
+textarea{min-height:110px;resize:vertical}
+.err{color:#ff7a99;font-size:14px;min-height:20px;margin:-4px 0 10px}
+form .btn{width:100%;margin-top:4px;padding:17px}
+.alt{margin-top:14px;font-size:14px;color:#929292;text-align:center}
+
+/* ---------- rodapé ---------- */
+footer{background:var(--crimson);color:#fff;padding:80px var(--pad) 28px;overflow:hidden}
+.foot{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;max-width:900px}
+footer h4{font-size:15px;font-weight:750;margin-bottom:12px}
+footer ul{list-style:none;font-size:15px;line-height:1.9;color:#ffd0dc}
+footer ul a{text-decoration:none}
+footer ul a:hover{color:#fff;text-decoration:underline}
+.giant{
+  margin-top:60px;font-weight:900;line-height:.78;letter-spacing:-.04em;white-space:nowrap;
+  font-variation-settings:"wdth" 62;
+}
+.legal{margin-top:28px;padding-top:18px;border-top:1px solid #ffffff40;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:#ffd0dc}
+
+.wa{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:#1f9e55;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .3s var(--ease)}
+.wa::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #1f9e55;animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.6);opacity:0}}
+.wa:hover{transform:scale(1.08)}
+.wa svg{width:30px;height:30px}
+
+/* ---------- responsivo ---------- */
+@media (max-width:1000px){
+  .top nav{display:none}
+  .top .btn{margin-left:auto}
+  .stage{grid-template-columns:1fr;grid-template-rows:auto 1fr;gap:0;padding:78px var(--pad) 18px;align-items:start}
+  .stage::before{background:
+    radial-gradient(ellipse 60% 30% at 50% 22%,rgba(175,14,53,.35),transparent 70%),
+    linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/40px 40px,
+    linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/40px 40px}
+  .ghost{top:22%;font-size:30vw}
+  .figure{order:-1;height:38vh;margin-bottom:6px}
+  .rail{display:none}
+  .panels{height:auto;min-height:50vh}
+  .intro h1{font-size:clamp(46px,12.5vw,84px)}
+  .intro p{margin:14px 0 20px}
+  .hint{margin-top:18px}
+  .step .lede{margin:10px 0 14px}
+  .count{margin-bottom:4px}.count b{font-size:30px}
+  .step .pick{display:none}
+  .block-head,.biz{grid-template-columns:1fr}
+  .block-head p{justify-self:start}
+  .cat{grid-template-columns:1fr 1fr}
+  .kits{grid-template-columns:1fr;gap:16px}
+  .stats{grid-template-columns:1fr 1fr;row-gap:28px}
+}
+@media (max-width:760px){
+  .brand b{font-size:20px}
+  .segs-pin{padding:90px 0}
+  .arrow{width:46px;height:46px}
+  .seg{flex-basis:78vw;height:320px}
+  .segs-head{flex-direction:column;align-items:start}
+  .cat{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr}
+  .facts li{grid-template-columns:1fr;gap:2px}
+  .foot{grid-template-columns:1fr 1fr}
+}
+@media (min-width:1001px) and (max-height:800px){
+  .intro p{margin:18px 0 22px}
+  .hint{margin-top:24px}
+  .step .lede{margin:14px 0}
+  .step .pick{margin-top:12px}
+  .more{margin-top:14px}
+  .chips li{padding:5px 12px;font-size:13px}
+}
+@media (min-width:601px) and (max-width:1000px){
+  .figure{height:46vh}
+}
+@media (max-width:1000px){
+  .leader text{font-size:28px}
+  .leader .sub{font-size:20px}
+  .hint{display:none}
+}
+@media (max-width:480px){
+  .figure{height:30vh}
+  .intro h1{font-size:clamp(40px,11.5vw,60px)}
+  .step h2{font-size:clamp(40px,12vw,60px)}
+  .intro .ctas .btn{padding:13px 18px;font-size:14px}
+  .chips li{padding:5px 11px;font-size:13px}
+  .wa{width:50px;height:50px;right:14px;bottom:14px}
+  .wa svg{width:26px;height:26px}
+  .foot{grid-template-columns:1fr}
+  .stat b{font-size:clamp(48px,16vw,80px)}
+}
+@media (max-height:640px) and (max-width:1000px){
+  .figure{height:26vh}
+  .step .lede{display:none}
+}
+@media (min-width:1900px){
+  body{font-size:19px}
+  .top nav{font-size:17px}
+  .step .lede,.intro p{font-size:22px}
+  .chips li{font-size:16px;padding:8px 16px}
+  .step .pick,.rail button{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .loader{display:none!important}
+  .cat a{opacity:1;transform:none}
+}
+
+/* ===== identidade da institucional ===== */
+:root{--display:"Big Shoulders Display","Arial Narrow","Liberation Sans Narrow","Roboto Condensed",Impact,sans-serif;--body:"Instrument Sans",system-ui,sans-serif;--plate:#fff;--text:#1f1f1f;--navy:#161616;--muted:#5c5c5c;--spring:cubic-bezier(.34,1.56,.64,1)}
+@keyframes swap{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+h1,h2,h3,.ghost,.count b,.stat b,.marquee span,.cat a span:first-child,.seg h3,.kits h3,footer h4{font-family:var(--display)!important;font-variation-settings:normal!important;letter-spacing:0!important}
+h1,h2{font-weight:900;line-height:.9}
+.intro h1{font-size:clamp(46px,min(6vw,11vh),128px)!important;line-height:.88!important;text-wrap:balance}
+.leader text{font-family:var(--body)!important}
+.loader .word img{width:min(360px,62vw);height:auto;display:block}
+.brand img{height:30px;width:auto;display:block}
+.brand .lg-light{display:none}
+.top.light .brand .lg-dark{display:none}.top.light .brand .lg-light{display:block}
+.brand-tag{font:800 12px/1 var(--body);letter-spacing:.02em;padding:5px 8px;border-radius:5px;background:var(--crimson);color:#fff}
+.top nav{align-items:center}
+.top nav .inst{opacity:1;font-weight:700}
+.navlgpd{all:unset;cursor:pointer;font:700 12px/1 var(--body);padding:7px 10px;border-radius:30px;box-shadow:inset 0 0 0 1.5px currentColor;opacity:.75}
+.navlgpd:hover{opacity:1}.navlgpd:focus-visible{outline:3px solid var(--crimson-hot)}
+.btn{font-family:var(--body);font-weight:700;border-radius:8px;box-shadow:0 4px 0 #6f0822}
+.btn.line{box-shadow:inset 0 0 0 2px currentColor}
+.btn.navy{background:#161616;color:#fff;box-shadow:0 4px 0 #000}
+.btn.sm{padding:9px 14px;font-size:14px}
+.lnk,.flnk{all:unset;cursor:pointer;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.flnk{text-decoration:none;color:#ffd0dc}.flnk:hover{color:#fff;text-decoration:underline}
+.tagline{display:inline-block;font:700 14px var(--body);color:var(--crimson)}
+.foot{grid-template-columns:1.3fr repeat(4,1fr);max-width:1640px}
+.foot-brand p{color:#ffd0dc;font-size:15px;max-width:30ch;margin-top:16px}
+.fb{display:inline-block;background:#fff;padding:12px 16px;border-radius:10px}.fb img{height:30px;display:block}
+footer{padding-bottom:28px}
+.legal a{color:#fff}
+.ic-band{background:#fff;color:#161616;padding:clamp(70px,8vw,120px) var(--pad)}
+.ic-in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(30px,5vw,80px);align-items:center;background:#121212;color:#fff;border-radius:24px;padding:clamp(28px,4vw,60px);overflow:hidden;position:relative}
+.ic-in::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:repeating-linear-gradient(-45deg,var(--crimson) 0 12px,#fff 12px 24px)}
+.ic-k{font:700 14px var(--body);color:#ff7d9b}
+.ic-in h2{font-size:clamp(34px,3.8vw,62px);margin:12px 0 16px;text-wrap:balance}
+.ic-in p{color:#cfcfcf;max-width:48ch}
+.ic-b{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.ic-in img{width:100%;height:100%;max-height:420px;object-fit:cover;border-radius:16px}
+@media (max-width:1180px){.top nav a:nth-child(3){display:none}}
+.top nav a{white-space:nowrap}
+@media (max-width:1100px){.top nav{gap:16px;font-size:14px}.foot{grid-template-columns:repeat(2,minmax(0,1fr))}.foot-brand{grid-column:1/-1}}
+@media (max-width:860px){.ic-in{grid-template-columns:minmax(0,1fr)}.ic-in img{max-height:260px}}
+@media (max-width:560px){.foot{grid-template-columns:minmax(0,1fr)}}
+.cookie{position:fixed;left:20px;bottom:20px;z-index:70;max-width:440px;background:var(--plate);color:var(--text);border-radius:12px;padding:18px 20px;box-shadow:0 18px 40px rgba(23,23,23,.35);display:none;gap:12px;flex-direction:column}
+.cookie.on{display:flex;animation:swap .5s var(--ease)}
+.cookie p{font-size:14.5px}
+.cookie div{display:flex;gap:8px;justify-content:flex-end}
+.lgpd{margin:auto;border:0;padding:40px clamp(22px,3vw,40px) 34px;border-radius:14px;max-width:560px;width:calc(100% - 32px);background:var(--plate);color:var(--text);box-shadow:0 40px 80px rgba(0,0,0,.4)}
+.lgpd::backdrop{background:rgba(16,16,16,.6);backdrop-filter:blur(4px)}
+.lgpd[open]{animation:swap .4s var(--ease)}
+.lgpd h3{font-family:var(--display);font-weight:900;font-size:40px;line-height:.92;margin-bottom:12px}
+.lgpd .dpo{margin:18px 0;padding:14px 16px;border-left:5px solid var(--crimson);background:#fff;border-radius:0 8px 8px 0;display:grid;gap:2px}
+.lgpd .dpo b{font-size:13px;color:var(--crimson)}
+.lgpd .dpo span{font-weight:700;color:var(--navy)}
+.lgpd ul{list-style:none;margin:0 0 22px;display:grid;gap:8px}
+.lgpd ul a{font-weight:600;color:var(--navy);text-underline-offset:3px}
+.lgpd ul a:hover{color:var(--crimson)}
+.lgpd .x{all:unset;cursor:pointer;position:absolute;right:16px;top:12px;font-size:30px;line-height:1;color:var(--navy);width:40px;height:40px;text-align:center;border-radius:50%}
+.lgpd .x:hover{background:#e5e5e5}
+.lgpd .x:focus-visible{outline:3px solid var(--crimson)}
+  .cookie{left:10px;right:10px;bottom:10px;max-width:none;flex-direction:row;align-items:center;padding:10px 12px;gap:10px}.cookie p{font-size:12.5px;line-height:1.35}.cookie div{flex:none;flex-direction:column;gap:6px}.cookie div button{padding:8px 12px;font-size:13px}.ba-tag{font-size:12px}}
+.lgpd{max-width:860px!important;padding:0!important;max-height:min(88vh,900px);overflow:hidden;display:none;flex-direction:column}
+.lgpd[open]{display:flex}
+.lg-head{position:relative;padding:34px clamp(20px,3vw,40px) 0;border-bottom:1px solid rgba(23,23,23,.12);background:var(--plate)}
+.lg-head h3{margin-bottom:18px}
+.lg-tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin:0 -4px}
+.lg-tabs::-webkit-scrollbar{display:none}
+.lg-tabs button{all:unset;cursor:pointer;flex:none;padding:11px 14px 13px;font-weight:700;font-size:14.5px;color:var(--muted);border-bottom:4px solid transparent;border-radius:6px 6px 0 0}
+.lg-tabs button:hover{color:var(--navy);background:rgba(23,23,23,.05)}
+.lg-tabs button[aria-selected=true]{color:var(--crimson);border-bottom-color:var(--crimson)}
+.lg-tabs button:focus-visible{outline:3px solid var(--crimson);outline-offset:-3px}
+.lg-body{overflow-y:auto;padding:26px clamp(20px,3vw,40px) 34px;overscroll-behavior:contain}
+.lg-pane{display:none}.lg-pane.on{display:block;animation:swap .35s var(--ease)}
+.lg-pane p{font-size:15.5px;line-height:1.6;margin:0 0 12px;max-width:72ch}
+.lg-pane h4{font-family:var(--display);font-weight:800;font-size:23px;line-height:1.05;color:var(--navy);margin:26px 0 10px}
+.lg-pane ul{list-style:none;margin:0 0 16px;display:grid;gap:7px;max-width:72ch}
+.lg-pane li{position:relative;padding-left:20px;font-size:15px;line-height:1.5}
+.lg-pane li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:8px;border-radius:2px;background:var(--crimson)}
+.lg-pane a{color:var(--crimson);font-weight:600}
+.lg-t{font-family:var(--display);font-weight:900;font-size:clamp(26px,3vw,34px)!important;line-height:1;margin:0 0 16px!important;color:var(--navy)}
+.lg-pane .prazo{display:inline-block;font-weight:700;color:var(--navy);background:#fff;border-left:4px solid var(--crimson);padding:6px 12px;border-radius:0 6px 6px 0;font-size:14.5px}
+.lgpd .dpo small{color:var(--muted);font-size:13px}
+.lg-cta{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 14px}
+.lg-note{font-size:14px!important;color:var(--muted)}
+.lg-form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 16px;margin-top:20px;padding:22px;background:#fff;border-radius:12px;box-shadow:inset 0 0 0 1px rgba(23,23,23,.1)}
+.lg-form .full{grid-column:1/-1}
+.lg-form label{display:grid;gap:6px;font-size:13.5px;font-weight:700;color:var(--navy)}
+.lg-form input,.lg-form select,.lg-form textarea{font:inherit;font-size:16px;font-weight:400;color:var(--text);padding:11px 12px;border:1.5px solid #c8c8c8;border-radius:8px;background:#fff;width:100%;min-width:0}
+.lg-form input:focus,.lg-form select:focus,.lg-form textarea:focus{outline:none;border-color:var(--crimson);box-shadow:0 0 0 3px rgba(176,16,58,.15)}
+.lg-err{color:var(--crimson);font-weight:700;font-size:14px;margin:0;min-height:0}
+/* LGPD completa */
+.lgpd{max-width:860px!important;padding:0!important;max-height:min(88vh,900px);overflow:hidden;display:none;flex-direction:column}
+.lgpd[open]{display:flex}
+.lg-head{position:relative;padding:34px clamp(20px,3vw,40px) 0;border-bottom:1px solid rgba(23,23,23,.12);background:var(--plate)}
+.lg-head h3{margin-bottom:18px}
+.lg-tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin:0 -4px}
+.lg-tabs::-webkit-scrollbar{display:none}
+.lg-tabs button{all:unset;cursor:pointer;flex:none;padding:11px 14px 13px;font-weight:700;font-size:14.5px;color:var(--muted);border-bottom:4px solid transparent;border-radius:6px 6px 0 0}
+.lg-tabs button:hover{color:var(--navy);background:rgba(23,23,23,.05)}
+.lg-tabs button[aria-selected=true]{color:var(--crimson);border-bottom-color:var(--crimson)}
+.lg-tabs button:focus-visible{outline:3px solid var(--crimson);outline-offset:-3px}
+.lg-body{overflow-y:auto;padding:26px clamp(20px,3vw,40px) 34px;overscroll-behavior:contain}
+.lg-pane{display:none}.lg-pane.on{display:block;animation:swap .35s var(--ease)}
+.lg-pane p{font-size:15.5px;line-height:1.6;margin:0 0 12px;max-width:72ch}
+.lg-pane h4{font-family:var(--display);font-weight:800;font-size:23px;line-height:1.05;color:var(--navy);margin:26px 0 10px}
+.lg-pane ul{list-style:none;margin:0 0 16px;display:grid;gap:7px;max-width:72ch}
+.lg-pane li{position:relative;padding-left:20px;font-size:15px;line-height:1.5}
+.lg-pane li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:8px;border-radius:2px;background:var(--crimson)}
+.lg-pane a{color:var(--crimson);font-weight:600}
+.lg-t{font-family:var(--display);font-weight:900;font-size:clamp(26px,3vw,34px)!important;line-height:1;margin:0 0 16px!important;color:var(--navy)}
+.lg-pane .prazo{display:inline-block;font-weight:700;color:var(--navy);background:#fff;border-left:4px solid var(--crimson);padding:6px 12px;border-radius:0 6px 6px 0;font-size:14.5px}
+.lgpd .dpo small{color:var(--muted);font-size:13px}
+.lg-cta{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 14px}
+.lg-note{font-size:14px!important;color:var(--muted)}
+.lg-form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 16px;margin-top:20px;padding:22px;background:#fff;border-radius:12px;box-shadow:inset 0 0 0 1px rgba(23,23,23,.1)}
+.lg-form .full{grid-column:1/-1}
+.lg-form label{display:grid;gap:6px;font-size:13.5px;font-weight:700;color:var(--navy)}
+.lg-form input,.lg-form select,.lg-form textarea{font:inherit;font-size:16px;font-weight:400;color:var(--text);padding:11px 12px;border:1.5px solid #c8c8c8;border-radius:8px;background:#fff;width:100%;min-width:0}
+.lg-form input:focus,.lg-form select:focus,.lg-form textarea:focus{outline:none;border-color:var(--crimson);box-shadow:0 0 0 3px rgba(176,16,58,.15)}
+.lg-err{color:var(--crimson);font-weight:700;font-size:14px;margin:0;min-height:0}
+@media (max-width:600px){.lg-form{grid-template-columns:minmax(0,1fr);padding:16px}.lgpd{max-height:92vh;width:calc(100% - 16px)}.lg-head{padding-top:26px}.lg-head h3{font-size:32px}}
+@media (max-width:600px){.lg-form{grid-template-columns:minmax(0,1fr);padding:16px}.lgpd{max-height:92vh;width:calc(100% - 16px)}.lg-head{padding-top:26px}.lg-head h3{font-size:32px}}
+@media (max-width:760px){.cookie{left:10px;right:10px;bottom:10px;max-width:none;flex-direction:row;align-items:center;padding:10px 12px;gap:10px}.cookie p{font-size:12.5px;line-height:1.35}.cookie div{flex:none;flex-direction:column;gap:6px}.cookie div button{padding:8px 12px;font-size:13px}.ba-tag{font-size:12px}}}
+.skip{position:fixed;left:12px;top:-80px;z-index:600;background:#161616;color:#fff;padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none;transition:top .2s}.skip:focus{top:12px}
+
+a.seg{color:inherit;text-decoration:none;display:flex;flex-direction:column}
+a.seg .seg-go{margin-top:auto;padding-top:14px;font-weight:700;font-size:14px;color:#fff;opacity:.85}
+a.seg:hover .seg-go{opacity:1;text-decoration:underline;text-underline-offset:3px}
+a.seg:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.kits .chips a{color:inherit;text-decoration:none}
+.kits .chips li:has(a):hover{background:var(--crimson);color:#fff;border-color:var(--crimson)}
+.kits .kt{color:inherit;text-decoration:none}.kits .kt:hover{color:var(--crimson)}
+.chips.rise a{color:inherit;text-decoration:none}.chips.rise li:has(a){cursor:pointer;transition:background .2s,border-color .2s}.chips.rise li:has(a):hover{background:var(--crimson);border-color:var(--crimson);color:#fff}
+
+/* ===== dez/17 ===== */
+
+.sr-only{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.top .tools{display:flex;align-items:center;gap:10px;margin-left:22px}
+.hsearch{display:flex;align-items:center;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;height:42px;padding:0 4px 0 16px;width:240px;transition:width .3s var(--ease),background .2s}
+.hsearch:focus-within{width:300px;background:rgba(255,255,255,.16)}
+.hsearch input{flex:1;min-width:0;background:none;border:0;color:inherit;font:inherit;font-size:14px;outline:none}
+.hsearch input::placeholder{color:currentColor;opacity:.55}
+.hsearch button{width:34px;height:34px;border:0;border-radius:50%;background:var(--crimson);color:#fff;display:grid;place-items:center;cursor:pointer}
+.hsearch button svg{width:16px;height:16px}
+.top.light .hsearch{background:rgba(0,0,0,.05);border-color:rgba(0,0,0,.14)}
+.tool{display:flex;align-items:center;gap:7px;text-decoration:none;font-size:14px;font-weight:650;padding:9px 12px;border-radius:999px;transition:background .2s}
+.tool svg{width:21px;height:21px}
+.tool:hover{background:rgba(255,255,255,.1)}.top.light .tool:hover{background:rgba(0,0,0,.06)}
+.tool.cart{background:var(--crimson);color:#fff}.tool.cart:hover{background:var(--crimson-hot)}
+.top nav{margin-left:auto}
+@media (max-width:1380px){.top nav a[href="#contato"]{display:none}}
+@media (max-width:1240px){.hsearch{display:none}}
+@media (max-width:760px){.tool span{display:none}.tool{padding:9px}.top .tools{margin-left:auto;gap:6px}}
+
+.shop-hero{position:relative;min-height:100svh;background:var(--night);color:#fff;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.12fr);gap:clamp(24px,4vw,64px);align-items:center;padding:clamp(110px,13vh,150px) var(--pad) clamp(40px,6vh,80px);overflow:hidden}
+.sh-k{display:inline-block;font-size:14px;font-weight:700;color:var(--crimson-hot);margin-bottom:18px}
+.shop-hero h1{font-size:clamp(52px,min(6.6vw,12vh),124px);line-height:.88;font-weight:900;text-wrap:balance}
+.shop-hero h1 .red{color:var(--crimson-hot)}
+.sh-copy > p{color:#bdbdbd;max-width:46ch;margin:22px 0 26px;font-size:18px}
+.bigsearch{display:flex;align-items:center;background:var(--crimson);color:#fff;border-radius:16px;padding:6px 6px 6px 20px;max-width:620px;box-shadow:0 24px 50px -22px rgba(176,16,58,.85)}
+.bigsearch input{flex:1;min-width:0;border:0;outline:none;font:inherit;font-size:17px;padding:14px 0;background:none;color:inherit}
+.bigsearch button{height:50px;padding:0 22px;border:0;border-radius:11px;background:#fff;color:var(--crimson);display:flex;align-items:center;gap:8px;cursor:pointer;font:700 15px/1 var(--body)}
+.bigsearch button::after{content:"Buscar"}
+.bigsearch button svg{width:18px;height:18px}
+.bigsearch input::placeholder{color:rgba(255,255,255,.7)}
+.bigsearch button:hover{background:#161616;color:#fff}
+.bigsearch:focus-within{outline:3px solid #fff;outline-offset:3px}
+.shop-hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.sh-tip{display:flex;align-items:center;gap:10px;color:#9a9a9a;font-size:14px;margin:34px 0 12px}
+.sh-tip .dot{width:12px;height:12px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px var(--crimson);flex:none}
+.sh-cats{list-style:none;display:flex;flex-wrap:wrap;gap:8px;max-width:640px}
+.sh-cats a{display:block;padding:8px 14px;border:1px solid rgba(255,255,255,.2);border-radius:999px;text-decoration:none;font-size:14px;font-weight:600;transition:background .2s,border-color .2s}
+.sh-cats a:hover,.sh-cats a:focus-visible{background:var(--crimson);border-color:var(--crimson);outline:none}
+.sh-art{position:relative;justify-self:center;width:100%;max-width:520px}
+.wk{width:100%;height:auto;display:block;max-height:82svh}
+.wk .hs{cursor:pointer;outline:none}
+.wk .hs > *{transition:filter .25s,opacity .25s}
+.wk:has(.hs:hover) .hs:not(:hover) > *,.wk:has(.hs:focus-visible) .hs:not(:focus-visible) > *{opacity:.45}
+.wk .hs:hover > *,.wk .hs:focus-visible > *{filter:drop-shadow(0 0 6px #fff) drop-shadow(0 0 16px rgba(224,32,79,.9))}
+.wk .pins{pointer-events:none}
+.wk .pins circle{fill:#fff;stroke:#b0103a;stroke-width:3;transform-box:fill-box;transform-origin:center;animation:pin 2.4s var(--ease) infinite}
+.wk .pins circle:nth-child(3n+1){animation-delay:.4s}.wk .pins circle:nth-child(3n+2){animation-delay:.8s}
+@keyframes pin{0%,100%{transform:scale(1)}50%{transform:scale(1.35)}}
+.wk-tip{position:absolute;transform:translate(-50%,calc(-100% - 10px));background:#fff;color:#161616;font:700 14px/1 var(--body);padding:9px 12px;border-radius:8px;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .2s;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.wk-tip::after{content:"Ver na loja";display:block;font-weight:500;font-size:12px;color:var(--crimson);margin-top:4px}
+.wk-tip.on{opacity:1}
+@media (max-width:900px){.shop-hero{grid-template-columns:minmax(0,1fr);padding-top:96px}.sh-art{max-width:560px;order:0;margin-bottom:24px}.sh-copy{order:1}.sh-k{margin-bottom:10px}}
+@media (max-width:560px){.bigsearch button::after{content:none}.bigsearch button{padding:0 16px}.bigsearch{padding-left:14px}.bigsearch input{font-size:16px}.shop-hero h1{font-size:clamp(44px,13vw,64px)}}
+@media (prefers-reduced-motion:reduce){.wk .pins circle{animation:none}}
+
+/* marcas logo abaixo do herói, menores */
+.brands{padding:clamp(44px,6vw,80px) 0;border-top:1px solid rgba(255,255,255,.08)}
+.brands .block-head{margin-bottom:22px}
+.brands .block-head h2{font-size:clamp(30px,3.4vw,52px)}
+.marquee span{font-size:clamp(38px,5.4vw,92px)}
+
+form.hsearch::before,form.bigsearch::before{content:none}
+.ic-in::before{background:var(--crimson)}
+.skip{position:fixed;left:12px;top:-80px;z-index:600;background:#161616;color:#fff;padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none;transition:top .2s}.skip:focus{top:12px}
+.stat b{font-size:clamp(46px,5.4vw,96px)}
+.stats{gap:20px}
+
+/* cenário da loja */
+.sh-art{position:relative;justify-self:center;width:100%;max-width:700px;margin:0}
+.wk{width:100%;height:auto;display:block;max-height:none;border-radius:16px;box-shadow:0 40px 90px -40px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.07)}
+.wkwork .disc{transform-box:fill-box;transform-origin:center;animation:wkspin .5s linear infinite}
+.wkwork .sparks{animation:wkspark .18s steps(2,jump-none) infinite}
+.wkwork .sparks2{animation:wkspark2 .26s steps(2,jump-none) infinite}
+.wkwork .flash{transform-box:fill-box;transform-origin:center;animation:wkflash .2s ease-in-out infinite alternate}
+.wkwork .sway{transform-box:view-box;animation:wksway 4s ease-in-out infinite alternate}
+.wkwork .s1{transform-origin:430px 112px}
+.wkwork .s2{transform-origin:532px 112px;animation-delay:-1.3s}
+.wkwork .s3{transform-origin:652px 112px;animation-delay:-2.6s}
+@keyframes wkspin{to{transform:rotate(360deg)}}
+@keyframes wkspark{0%{opacity:.25}100%{opacity:1}}
+@keyframes wkspark2{0%{opacity:1}100%{opacity:.2}}
+@keyframes wkflash{from{opacity:.5;transform:scale(.85)}to{opacity:1;transform:scale(1.1)}}
+@keyframes wksway{from{transform:rotate(-1.1deg)}to{transform:rotate(1.1deg)}}
+.wk:hover .sway,.wk:focus-within .sway{animation-play-state:paused}
+.wk .hs.hint > *{filter:drop-shadow(0 0 5px #fff) drop-shadow(0 0 16px rgba(224,32,79,.9))}
+.wk .rack,.wk .peg,.wk .bench,.wk .tags{pointer-events:none}
+@media (prefers-reduced-motion:reduce){.wkwork .disc,.wkwork .sparks,.wkwork .sparks2,.wkwork .flash,.wkwork .sway{animation:none}}
+
+/* foto da loja na faixa In Company */
+.ic-in img{height:auto;max-height:none;object-fit:contain;border-radius:14px;box-shadow:0 30px 60px -30px rgba(0,0,0,.9)}
+
+/* compra direta */
+.buy{background:var(--night);color:#fff;padding:clamp(26px,3vw,44px);position:relative;border-radius:18px;box-shadow:0 40px 80px -30px rgba(20,20,20,.6)}
+.buy h3{font-size:clamp(30px,2.6vw,40px);font-weight:900;line-height:1}
+.buy > p{color:#a5a5a5;margin:12px 0 24px;font-size:15px}
+.buy-steps{list-style:none;counter-reset:st;display:grid;gap:14px;margin-bottom:26px}
+.buy-steps li{counter-increment:st;display:grid;grid-template-columns:40px 1fr;column-gap:14px}
+.buy-steps li::before{content:counter(st);grid-row:span 2;width:40px;height:40px;border-radius:50%;background:var(--crimson);display:grid;place-items:center;font:900 20px/1 var(--display)}
+.buy-steps b{font-weight:700}.buy-steps span{color:#a5a5a5;font-size:14px}
+.buy-b{display:flex;flex-wrap:wrap;gap:10px}.buy-b .btn{flex:1;justify-content:center;text-align:center}
+.buy-cart{display:inline-flex;align-items:center;gap:8px;margin-top:18px;color:#fff;font-weight:650;font-size:15px;text-decoration:underline;text-underline-offset:4px}
+.buy-cart svg{width:20px;height:20px}
+@media (max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}}
+/* ===== ajustes de celular ===== */
+@media (max-width:900px){
+  .shop-hero{min-height:0;padding-top:94px;padding-bottom:40px}
+  .sh-art{max-width:none;order:0;margin-bottom:20px}
+  .sh-copy > p{margin:16px 0 20px;font-size:16px}
+  .shop-hero .ctas{gap:10px;margin-top:14px}
+  .shop-hero .ctas .btn{flex:1 1 0;min-width:0;justify-content:center;text-align:center;white-space:nowrap}
+}
+@media (max-width:560px){
+  .shop-hero{padding-bottom:104px}
+  .sh-k{font-size:13px;margin-bottom:12px}
+  .sh-tip{font-size:13px;align-items:flex-start;margin:22px 0 10px;gap:8px}
+  .sh-tip .dot{width:10px;height:10px;margin-top:3px;box-shadow:0 0 0 2px var(--crimson)}
+  .sh-cats{gap:7px}
+  .sh-cats a{font-size:13px;padding:7px 11px}
+  .bigsearch input{font-size:15px}
+  .bigsearch button{height:46px}
+  .shop-hero .ctas .btn{font-size:14px;padding:14px 10px}
+  /* marcas: letras menores no celular */
+  .brands{padding:36px 0}
+  .brands .block-head h2{font-size:27px}
+  .marquee span{font-size:26px}
+  .marquee{gap:0}
+  /* catálogo: nome em cima, descrição embaixo */
+  .cat a{flex-direction:column;align-items:flex-start;gap:2px;padding:14px 12px}
+  .cat a span:first-child{font-size:18px}
+  .cat a span:last-child{text-align:left;font-size:12.5px}
+  /* números */
+  .stat b{font-size:40px}
+  .stat span{font-size:12.5px}
+  .stats{gap:16px}
+  /* flutuantes menores, longe dos botões */
+  .wa{width:54px;height:54px;right:18px;bottom:16px}
+  .soc{right:21px;bottom:80px;gap:8px}
+  .soc-at{width:42px;height:42px;font-size:19px}
+  .soc-i{width:38px;height:38px}
+  .soc-i svg{width:18px;height:18px}
+  .soc.away{opacity:0;pointer-events:none;transform:translateY(12px)}
+  .soc{transition:opacity .25s,transform .25s}
+  .sh-copy > p{font-size:15.5px;line-height:1.5}
+  .sh-art{margin-bottom:16px}
+  /* fim das seções não fica sob os flutuantes */
+  footer{padding-bottom:96px}
+}
+
+/* botão @ das redes */
+.soc{position:fixed;right:26px;bottom:92px;z-index:61;display:flex;flex-direction:column;align-items:center;gap:10px}
+.soc-at{width:48px;height:48px;border-radius:50%;border:0;cursor:pointer;background:#161616;color:#fff;font:800 22px/1 var(--body);box-shadow:0 10px 26px rgba(0,0,0,.3);transition:transform .35s var(--ease),background .3s}
+.soc-at:hover{transform:scale(1.08)}.soc-at:focus-visible{outline:3px solid var(--crimson);outline-offset:3px}
+.soc.open .soc-at{background:var(--crimson);transform:rotate(-360deg)}
+.soc-i{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:0 8px 20px rgba(0,0,0,.25);opacity:0;transform:translateY(24px) scale(.4);pointer-events:none;transition:opacity .3s,transform .45s cubic-bezier(.34,1.56,.64,1)}
+.soc-i svg{width:21px;height:21px}
+.soc-i.li{background:#0a66c2}.soc-i.ig{background:radial-gradient(circle at 30% 110%,#fdc468,#df4996 55%,#7c3aed)}.soc-i.fb{background:#1877f2}
+.soc.open .soc-i{opacity:1;transform:none;pointer-events:auto}
+.soc.open .soc-i:nth-child(2){transition-delay:.05s}.soc.open .soc-i:nth-child(1){transition-delay:.1s}
+.soc-i:hover{transform:scale(1.1)!important}
+@media (max-width:760px){.soc{right:22px;bottom:86px}}
+@media (prefers-reduced-motion:reduce){.soc-i,.soc-at{transition:none}}
+.soc{transition:opacity .25s,transform .25s}
+.soc.away{opacity:0;pointer-events:none;transform:translateY(12px)}
+@media (max-width:560px){
+  .wa{width:54px;height:54px;right:18px;bottom:16px}
+  .soc{right:21px;bottom:80px;gap:8px}
+  .soc-at{width:42px;height:42px;font-size:19px}
+  .soc-i{width:38px;height:38px}
+  .soc-i svg{width:18px;height:18px}
+  body:has(.ic-sticky) .wa{bottom:76px}
+  body:has(.ic-sticky) .soc{bottom:140px}
+}
+
+/* ===== diagnostico de EPI ===== */
+.dx [hidden]{display:none!important}
+.dx{position:fixed;inset:0;margin:auto;height:fit-content;max-height:92svh;overflow:auto;border:0;padding:0;max-width:620px;width:calc(100% - 28px);border-radius:20px;background:var(--plate,#f3f3f3);color:var(--text,#161616);box-shadow:0 50px 110px -40px rgba(0,0,0,.7)}
+.dx::backdrop{background:rgba(10,10,10,.72);backdrop-filter:blur(3px)}
+.dx form{padding:clamp(26px,4vw,44px)}
+.dx h3{font-family:var(--display);font-weight:900;font-size:clamp(28px,3.2vw,42px);line-height:1;margin:6px 0 22px}
+.dx-bar{height:5px;background:rgba(0,0,0,.1);border-radius:20px 20px 0 0;overflow:hidden}
+.dx-bar i{display:block;height:100%;width:25%;background:var(--crimson);transition:width .45s var(--ease,cubic-bezier(.2,.7,.2,1))}
+.dx-x{position:absolute;right:14px;top:14px;width:38px;height:38px;border:0;border-radius:50%;background:rgba(0,0,0,.07);font-size:24px;line-height:1;cursor:pointer;color:inherit}
+.dx-x:hover{background:var(--crimson);color:#fff}
+.dx-s{display:none;border:0;padding:0;margin:0}
+.dx-s.on{display:block;animation:dxin .35s var(--ease,ease)}
+@keyframes dxin{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+.dx legend{font-weight:700;font-size:17px;margin-bottom:14px;padding:0}
+.dx-opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:10px}
+.dx-opts.col{grid-template-columns:1fr}
+.dx-opts label{position:relative;display:block;cursor:pointer}
+.dx-opts input{position:absolute;opacity:0;width:0;height:0}
+.dx-opts span{display:block;padding:15px 18px;border-radius:12px;background:#fff;border:2px solid rgba(0,0,0,.1);font-weight:650;font-size:15px;transition:border-color .2s,background .2s,transform .2s}
+.dx-opts label:hover span{border-color:var(--crimson)}
+.dx-opts input:checked+span{background:var(--crimson);border-color:var(--crimson);color:#fff}
+.dx-opts input:focus-visible+span{outline:3px solid var(--crimson);outline-offset:3px}
+.dx-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.dx label.full,.dx-s>label{display:block;font-weight:650;font-size:14px;margin-top:12px}
+.dx input[type=text],.dx input:not([type]){width:100%}
+.dx-s input[name=nome],.dx-s input[name=empresa],.dx-s input[name=cidade]{display:block;width:100%;margin-top:6px;padding:14px 16px;border-radius:11px;border:2px solid rgba(0,0,0,.12);background:#fff;font:inherit;font-size:16px}
+.dx-s input:focus{outline:none;border-color:var(--crimson)}
+.dx-read{display:flex;gap:14px;align-items:flex-start;background:#fff;border-radius:14px;padding:20px;border-left:5px solid var(--crimson)}
+.dx-read i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--crimson);color:#fff;display:grid;place-items:center;font-style:normal;font-weight:700}
+.dx-read p{font-size:16.5px;line-height:1.45}
+.dx-note{font-size:13px;color:var(--muted,#6b6b6b);margin-top:14px}
+.dx-err{color:var(--crimson);font-size:14px;font-weight:650;margin-top:14px}
+.dx-nav{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+.dx-nav .btn{flex:1;justify-content:center;text-align:center;min-width:130px}
+@media (max-width:520px){.dx-row{grid-template-columns:1fr}}
+@media (max-width:430px){.dx-nav{flex-direction:column-reverse}.dx-nav .btn{width:100%;flex:none;min-width:0}}
+@media (prefers-reduced-motion:reduce){.dx-s.on{animation:none}.dx-bar i{transition:none}}
+</style>
+<link rel="canonical" href="https://www.fitassul.com.br/loja.html">
+<meta property="og:url" content="https://www.fitassul.com.br/loja.html">
+<meta property="og:image" content="https://www.fitassul.com.br/img/loja-incompany.webp">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Fitassul">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="Fitassul">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["Organization","LocalBusiness"],"@id":"https://www.fitassul.com.br/#fitassul","name":"Fitassul","legalName":"Fitassul EPIs e Segurança do Trabalho","url":"https://www.fitassul.com.br/","logo":"https://www.fitassul.com.br/img/logo.png","image":"https://www.fitassul.com.br/img/loja-incompany.webp","foundingDate":"1993","description":"Distribuidora de EPIs, proteção coletiva, uniformes, abrasivos e fitas para indústrias, com operações In Company dentro das plantas dos clientes. Em Itajubá (MG) desde 1993.","address":{"@type":"PostalAddress","streetAddress":"Av. Capitão Chaves, 133","addressLocality":"Itajubá","addressRegion":"MG","addressCountry":"BR"},"geo":{"@type":"GeoCoordinates","latitude":-22.4256,"longitude":-45.4528},"telephone":"+558001105353","email":"atendimento@fitassul.com.br","areaServed":[{"@type":"Country","name":"Brasil"},{"@type":"State","name":"Minas Gerais"},{"@type":"City","name":"Itajubá"},{"@type":"City","name":"Pouso Alegre"},{"@type":"City","name":"Varginha"},{"@type":"City","name":"Poços de Caldas"}],"contactPoint":[{"@type":"ContactPoint","telephone":"+558001105353","contactType":"customer service","areaServed":"BR","availableLanguage":"Portuguese"},{"@type":"ContactPoint","telephone":"+555535999561060","contactType":"sales","areaServed":"BR","availableLanguage":"Portuguese"}],"sameAs":["https://www.instagram.com/fitassul/","https://www.youtube.com/@fitassul","https://www.linkedin.com/company/81326015/","https://www.facebook.com/fitassul"],"knowsAbout":["Equipamento de Proteção Individual","NR-6","Proteção respiratória","Proteção auditiva","Abrasivos","Fitas adesivas","Uniformes profissionais","Gestão de EPI"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://www.fitassul.com.br/#site","url":"https://www.fitassul.com.br/","name":"Fitassul","publisher":{"@id":"https://www.fitassul.com.br/#fitassul"},"inLanguage":"pt-BR","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.fitassul.com.br/loja/busca.php?loja=f1cag2ra&palavra_busca={search_term_string}"},"query-input":"required name=search_term_string"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://www.fitassul.com.br/"},{"@type":"ListItem","position":2,"name":"Loja","item":"https://www.fitassul.com.br/loja.html"}]}</script>
+</head>
+<body class="loading">
+<a class="skip" href="#main">Pular para o conteúdo</a>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="half t"></div><div class="half b"></div>
+  <div class="word"><img src="img/logo-mono.png" alt=""></div>
+  <div class="bar"><i></i></div>
+</div>
+
+<header class="top" id="top">
+  <a class="brand" href="index.html" aria-label="Fitassul, página inicial">
+    <img class="lg-dark" src="img/logo-mono.png" alt="Fitassul"><img class="lg-light" src="img/logo.png" alt="">
+    <span class="brand-tag">Loja</span>
+  </a>
+  <nav aria-label="Principal">
+    <a href="#catalogo">Produtos</a>
+    <a href="#segmentos">Segmentos</a>
+    <a href="#marcas">Marcas</a>
+    <a href="#contato">Contato</a>
+    <a class="inst" href="index.html">Institucional</a>
+    <button type="button" class="navlgpd" data-lgpd>LGPD</button>
+  </nav>
+  <div class="tools">
+    <form class="hsearch" action="https://www.fitassul.com.br/loja/busca.php" method="get" role="search"><input type="hidden" name="loja" value="f1cag2ra"><label class="sr-only" for="q-hsearch">Buscar produtos</label><input id="q-hsearch" name="palavra_busca" type="search" placeholder="Buscar produtos" autocomplete="off" required><button type="submit" aria-label="Buscar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button></form>
+    <a class="tool" href="https://www.fitassul.com.br/my-account/login" aria-label="Minha conta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c1-4.5 4.5-6.5 8-6.5s7 2 8 6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Entrar</span></a>
+    <a class="tool cart" href="https://www.fitassul.com.br/loja/redirect_cart_service.php?loja=f1cag2ra" aria-label="Carrinho"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.5l2.2 11h10.6L20.5 8H7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9.5" cy="19.5" r="1.6" fill="currentColor"/><circle cx="17" cy="19.5" r="1.6" fill="currentColor"/></svg><span>Carrinho</span></a>
+  </div>
+</header>
+
+<main id="main">
+<section class="shop-hero" id="inicio" aria-labelledby="h1">
+  <div class="sh-copy">
+    <span class="sh-k">Loja online Fitassul</span>
+    <h1 id="h1">Proteção da cabeça aos <span class="red">pés.</span></h1>
+    <p>EPIs, abrasivos, fitas e sinalização com compra direto no site. Pix, boleto ou cartão, e entrega para todo o Brasil.</p>
+    <form class="bigsearch" action="https://www.fitassul.com.br/loja/busca.php" method="get" role="search"><input type="hidden" name="loja" value="f1cag2ra"><label class="sr-only" for="q-bigsearch">Buscar produtos</label><input id="q-bigsearch" name="palavra_busca" type="search" placeholder="O que você procura? Ex.: luva nitrílica, PFF2, botina" autocomplete="off" required><button type="submit" aria-label="Buscar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button></form>
+    <div class="ctas"><a class="btn" href="https://shop.fitassul.com.br/">Comprar agora</a><a class="btn line" href="https://shop.fitassul.com.br/ofertas-fitassul">Ofertas da semana</a></div>
+    <p class="sh-tip"><span class="dot"></span>Toque em um equipamento da loja ou escolha a categoria:</p>
+    <ul class="sh-cats"><li><a href="https://shop.fitassul.com.br/cabeca">Cabeça</a></li><li><a href="https://shop.fitassul.com.br/olhos-e-face">Olhos e face</a></li><li><a href="https://shop.fitassul.com.br/auditivo">Audição</a></li><li><a href="https://shop.fitassul.com.br/respirador">Respiratória</a></li><li><a href="https://shop.fitassul.com.br/luvas">Luvas</a></li><li><a href="https://shop.fitassul.com.br/vestimenta">Vestimentas</a></li><li><a href="https://shop.fitassul.com.br/altura">Altura</a></li><li><a href="https://shop.fitassul.com.br/calcados">Calçados</a></li><li><a href="https://shop.fitassul.com.br/abrasivos">Abrasivos</a></li><li><a href="https://shop.fitassul.com.br/fitas">Fitas</a></li><li><a href="https://shop.fitassul.com.br/sinalizacao">Sinalização</a></li><li><a href="https://shop.fitassul.com.br/creme-protetivos">Cremes</a></li></ul>
+  </div>
+  <div class="sh-art">
+    <svg class="wk wkwork" viewBox="0 0 720 560" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Loja de EPI da Fitassul: toque em um equipamento para abrir a categoria">
+<defs>
+  <linearGradient id="sWall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#20242a"/><stop offset="1" stop-color="#15181c"/></linearGradient>
+  <linearGradient id="sFloor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e333a"/><stop offset="1" stop-color="#1a1d21"/></linearGradient>
+  <linearGradient id="sSteel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9dde2"/><stop offset="1" stop-color="#848b93"/></linearGradient>
+  <linearGradient id="sShelf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d656e"/><stop offset="1" stop-color="#3b4149"/></linearGradient>
+  <linearGradient id="sHat" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ccd1d6"/></linearGradient>
+  <linearGradient id="sVest" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d41545"/><stop offset="1" stop-color="#8d0c2e"/></linearGradient>
+  <radialGradient id="sLamp" cx="50%" cy="0%" r="90%"><stop offset="0" stop-color="#ffd9a0" stop-opacity=".38"/><stop offset="1" stop-color="#ffd9a0" stop-opacity="0"/></radialGradient>
+  <radialGradient id="sFlash" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff3cf" stop-opacity=".95"/><stop offset=".45" stop-color="#ffb02e" stop-opacity=".5"/><stop offset="1" stop-color="#ff7a00" stop-opacity="0"/></radialGradient>
+</defs>
+
+<!-- ===== ambiente ===== -->
+<rect width="720" height="452" fill="url(#sWall)"/>
+<rect y="452" width="720" height="108" fill="url(#sFloor)"/>
+<path d="M0 452h720v3H0z" fill="#000" opacity=".5"/>
+<g opacity=".35" stroke="#000" stroke-width="2">
+  <path d="M0 150h720M0 300h720M160 0v452M400 0v452M620 0v452"/>
+</g>
+<path d="M0 500h720v7H0z" fill="#ffcc00" opacity=".22"/>
+<path d="M0 500h40v7H0zM80 500h40v7H80zM160 500h40v7h-40zM240 500h40v7h-40zM320 500h40v7h-40zM400 500h40v7h-40zM480 500h40v7h-40zM560 500h40v7h-40zM640 500h40v7h-40z" fill="#ffcc00" opacity=".5"/>
+
+<!-- luminária + facho -->
+<path d="M548 0v34" stroke="#3a4049" stroke-width="4"/>
+<path d="M512 34h72l16 26H496z" fill="#2c3views"/>
+<path d="M512 34h72l16 26H496z" fill="#333a42"/>
+<ellipse cx="548" cy="60" rx="52" ry="7" fill="#ffe4b5" opacity=".55"/>
+<path d="M496 60h104l92 392H404z" fill="url(#sLamp)"/>
+
+<!-- placa Fitassul -->
+<g>
+  <rect x="196" y="26" width="196" height="46" rx="5" fill="#fff"/>
+  <rect x="196" y="26" width="196" height="46" rx="5" fill="none" stroke="#000" stroke-opacity=".3" stroke-width="2"/>
+  <text x="294" y="60" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="29" font-weight="900" fill="#161616" letter-spacing="1">FITA<tspan fill="#b0103a">SS</tspan>UL</text>
+</g>
+
+<!-- ===== estante ===== -->
+<g class="rack">
+  <rect x="36" y="92" width="312" height="360" fill="#191c20"/>
+  <rect x="36" y="92" width="14" height="360" fill="url(#sShelf)"/>
+  <rect x="334" y="92" width="14" height="360" fill="url(#sShelf)"/>
+  <g>
+    <rect x="36" y="168" width="312" height="12" fill="url(#sShelf)"/><rect x="36" y="180" width="312" height="5" fill="#000" opacity=".4"/>
+    <rect x="36" y="258" width="312" height="12" fill="url(#sShelf)"/><rect x="36" y="270" width="312" height="5" fill="#000" opacity=".4"/>
+    <rect x="36" y="348" width="312" height="12" fill="url(#sShelf)"/><rect x="36" y="360" width="312" height="5" fill="#000" opacity=".4"/>
+    <rect x="36" y="440" width="312" height="12" fill="url(#sShelf)"/>
+  </g>
+</g>
+
+<!-- CABEÇA: capacetes -->
+<a class="hs" href="https://shop.fitassul.com.br/cabeca" data-label="Proteção para a cabeça">
+  <g>
+    <ellipse cx="96" cy="166" rx="34" ry="6" fill="#000" opacity=".45"/>
+    <path d="M70 150q0-34 26-34t26 34z" fill="url(#sHat)"/><rect x="62" y="148" width="68" height="10" rx="5" fill="url(#sHat)"/><path d="M82 132h28v6H82z" fill="#b0103a"/>
+    <ellipse cx="176" cy="166" rx="34" ry="6" fill="#000" opacity=".45"/>
+    <path d="M150 150q0-34 26-34t26 34z" fill="#ffd21f"/><rect x="142" y="148" width="68" height="10" rx="5" fill="#ffd21f"/><path d="M162 132h28v6h-28z" fill="#b4910f"/>
+    <ellipse cx="256" cy="166" rx="34" ry="6" fill="#000" opacity=".45"/>
+    <path d="M230 150q0-34 26-34t26 34z" fill="#2f6fd0"/><rect x="222" y="148" width="68" height="10" rx="5" fill="#2f6fd0"/><path d="M242 132h28v6h-28z" fill="#1d4e96"/>
+  </g>
+</a>
+
+<!-- OLHOS E FACE: óculos -->
+<a class="hs" href="https://shop.fitassul.com.br/olhos-e-face" data-label="Olhos e face">
+  <g>
+    <ellipse cx="104" cy="256" rx="44" ry="5" fill="#000" opacity=".45"/>
+    <path d="M62 226h84q6 0 6 7v9q0 10-10 10h-19q-6 0-9-5l-4-6-4 6q-3 5-9 5H72q-10 0-10-10v-9q0-7 6-7z" fill="#7fd0ea" fill-opacity=".85" stroke="#1b2026" stroke-width="3"/>
+    <path d="M68 230l14 18h-8l-12-15z" fill="#fff" opacity=".4"/>
+    <path d="M62 236h88" stroke="#1b2026" stroke-width="0"/>
+    <path d="M62 242h86q6 0 6 6v6q0 9-10 9H66q-10 0-10-9v-6q0-6 6-6z" fill="#1b2026" opacity=".35"/>
+  </g>
+</a>
+
+<!-- RESPIRATÓRIA: respiradores -->
+<a class="hs" href="https://shop.fitassul.com.br/respirador" data-label="Proteção respiratória">
+  <g>
+    <ellipse cx="248" cy="256" rx="48" ry="5" fill="#000" opacity=".45"/>
+    <path d="M212 222q36-12 72 0l-4 24q-32 18-64 0z" fill="#eef1f4"/>
+    <path d="M248 216q18 0 36 6l-4 24q-14 9-32 9z" fill="#000" opacity=".08"/>
+    <circle cx="208" cy="240" r="14" fill="#b0103a"/><circle cx="288" cy="240" r="14" fill="#8f0c2e"/>
+    <circle cx="208" cy="240" r="5" fill="#000" opacity=".3"/><circle cx="288" cy="240" r="5" fill="#000" opacity=".3"/>
+    <ellipse cx="248" cy="246" rx="9" ry="7" fill="#c9ced4"/>
+  </g>
+</a>
+
+<!-- LUVAS -->
+<a class="hs" href="https://shop.fitassul.com.br/luvas" data-label="Luvas">
+  <g>
+    <ellipse cx="120" cy="348" rx="66" ry="5" fill="#000" opacity=".45"/>
+    <g>
+      <rect x="64" y="292" width="11" height="26" rx="5" fill="#5f82a2"/><rect x="77" y="286" width="11" height="32" rx="5" fill="#5f82a2"/>
+      <rect x="90" y="289" width="11" height="29" rx="5" fill="#5f82a2"/><rect x="103" y="296" width="10" height="22" rx="5" fill="#5f82a2"/>
+      <rect x="62" y="300" width="52" height="48" rx="11" fill="#5f82a2"/>
+      <path d="M112 312q14-6 17 5t-11 14z" fill="#5f82a2"/>
+      <rect x="60" y="332" width="56" height="16" rx="4" fill="#3e5b75"/>
+      <path d="M62 300h52v9H62z" fill="#fff" opacity=".07"/>
+    </g>
+    <g>
+      <rect x="126" y="294" width="11" height="24" rx="5" fill="#49soft"/>
+      <rect x="126" y="294" width="11" height="24" rx="5" fill="#4a6b89"/><rect x="139" y="288" width="11" height="30" rx="5" fill="#4a6b89"/>
+      <rect x="152" y="291" width="11" height="27" rx="5" fill="#4a6b89"/><rect x="165" y="298" width="10" height="20" rx="5" fill="#4a6b89"/>
+      <rect x="124" y="302" width="52" height="46" rx="11" fill="#4a6b89"/>
+      <path d="M174 314q14-6 17 5t-11 13z" fill="#4a6b89"/>
+      <rect x="122" y="334" width="56" height="14" rx="4" fill="#36506a"/>
+    </g>
+  </g>
+</a>
+
+<!-- CREMES -->
+<a class="hs" href="https://shop.fitassul.com.br/creme-protetivos" data-label="Cremes de proteção">
+  <g>
+    <ellipse cx="258" cy="346" rx="48" ry="5" fill="#000" opacity=".45"/>
+    <rect x="202" y="294" width="28" height="50" rx="6" fill="#fafbfc"/><rect x="202" y="294" width="9" height="50" fill="#000" opacity=".08"/>
+    <rect x="207" y="284" width="18" height="12" rx="4" fill="#1f5fa8"/><path d="M207 308h18M207 318h18" stroke="#b0103a" stroke-width="4" stroke-linecap="round"/>
+    <rect x="240" y="294" width="28" height="50" rx="6" fill="#f2f4f6"/><rect x="240" y="294" width="9" height="50" fill="#000" opacity=".1"/>
+    <rect x="245" y="284" width="18" height="12" rx="4" fill="#b0103a"/><path d="M245 308h18M245 318h18" stroke="#1f5fa8" stroke-width="4" stroke-linecap="round"/>
+    <rect x="278" y="294" width="28" height="50" rx="6" fill="#fafbfc"/><rect x="278" y="294" width="9" height="50" fill="#000" opacity=".08"/>
+    <rect x="283" y="284" width="18" height="12" rx="4" fill="#1f5fa8"/><path d="M283 308h18M283 318h18" stroke="#b0103a" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</a>
+
+<!-- CALÇADOS -->
+<a class="hs" href="https://shop.fitassul.com.br/calcados" data-label="Calçados de segurança">
+  <g>
+    <ellipse cx="136" cy="438" rx="92" ry="6" fill="#000" opacity=".45"/>
+    <path d="M58 386h36v28q0 7 13 10t21 12H58z" fill="#3b4149"/>
+    <rect x="54" y="424" width="78" height="14" rx="4" fill="#b0103a"/>
+    <path d="M58 392h36v9H58z" fill="#fff" opacity=".14"/><path d="M94 414q13 3 21 10t21 12H94z" fill="#000" opacity=".18"/>
+    <path d="M64 405h24M64 414h24" stroke="#c9ced4" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+    <path d="M146 386h36v28q0 7 13 10t21 12h-70z" fill="#4a525b"/>
+    <rect x="142" y="424" width="78" height="14" rx="4" fill="#b0103a"/>
+    <path d="M146 392h36v9h-36z" fill="#fff" opacity=".14"/><path d="M182 414q13 3 21 10t21 12h-42z" fill="#000" opacity=".18"/>
+    <path d="M152 405h24M152 414h24" stroke="#dfe3e7" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+  </g>
+</a>
+
+<!-- FITAS -->
+<a class="hs" href="https://shop.fitassul.com.br/fitas" data-label="Fitas adesivas">
+  <g>
+    <ellipse cx="262" cy="438" rx="56" ry="6" fill="#000" opacity=".45"/>
+    <ellipse cx="232" cy="408" rx="28" ry="26" fill="#e5c796"/><ellipse cx="232" cy="408" rx="11" ry="11" fill="#171717"/><ellipse cx="232" cy="408" rx="11" ry="11" fill="none" stroke="#f4e8d1" stroke-width="4"/>
+    <ellipse cx="292" cy="408" rx="28" ry="26" fill="#d9b887"/><ellipse cx="292" cy="408" rx="11" ry="11" fill="#171717"/><ellipse cx="292" cy="408" rx="11" ry="11" fill="none" stroke="#f4e8d1" stroke-width="4"/>
+    <ellipse cx="262" cy="372" rx="28" ry="26" fill="#efd9af"/><ellipse cx="262" cy="372" rx="11" ry="11" fill="#171717"/><ellipse cx="262" cy="372" rx="11" ry="11" fill="none" stroke="#f4e8d1" stroke-width="4"/>
+  </g>
+</a>
+
+<g class="tags" aria-hidden="true">
+  <rect x="60" y="170" width="46" height="13" rx="2" fill="#f2f3f4"/><rect x="63" y="173" width="30" height="3" fill="#9aa0a7"/><rect x="63" y="178" width="20" height="3" fill="#b0103a"/>
+  <rect x="200" y="260" width="46" height="13" rx="2" fill="#f2f3f4"/><rect x="203" y="263" width="30" height="3" fill="#9aa0a7"/><rect x="203" y="268" width="20" height="3" fill="#b0103a"/>
+  <rect x="86" y="350" width="46" height="13" rx="2" fill="#f2f3f4"/><rect x="89" y="353" width="30" height="3" fill="#9aa0a7"/><rect x="89" y="358" width="20" height="3" fill="#b0103a"/>
+  <rect x="244" y="350" width="46" height="13" rx="2" fill="#f2f3f4"/><rect x="247" y="353" width="30" height="3" fill="#9aa0a7"/><rect x="247" y="358" width="20" height="3" fill="#b0103a"/>
+</g>
+
+<!-- ===== painel de ganchos ===== -->
+<g class="peg">
+  <rect x="392" y="92" width="312" height="214" rx="4" fill="#232931"/>
+  <rect x="392" y="92" width="312" height="214" rx="4" fill="none" stroke="#000" stroke-opacity=".4" stroke-width="3"/>
+  <g fill="#15181c">
+    <circle cx="412" cy="112" r="3"/><circle cx="442" cy="112" r="3"/><circle cx="472" cy="112" r="3"/><circle cx="502" cy="112" r="3"/><circle cx="532" cy="112" r="3"/><circle cx="562" cy="112" r="3"/><circle cx="592" cy="112" r="3"/><circle cx="622" cy="112" r="3"/><circle cx="652" cy="112" r="3"/><circle cx="682" cy="112" r="3"/>
+    <circle cx="412" cy="152" r="3"/><circle cx="442" cy="152" r="3"/><circle cx="472" cy="152" r="3"/><circle cx="502" cy="152" r="3"/><circle cx="532" cy="152" r="3"/><circle cx="562" cy="152" r="3"/><circle cx="592" cy="152" r="3"/><circle cx="622" cy="152" r="3"/><circle cx="652" cy="152" r="3"/><circle cx="682" cy="152" r="3"/>
+    <circle cx="412" cy="192" r="3"/><circle cx="442" cy="192" r="3"/><circle cx="472" cy="192" r="3"/><circle cx="502" cy="192" r="3"/><circle cx="532" cy="192" r="3"/><circle cx="562" cy="192" r="3"/><circle cx="592" cy="192" r="3"/><circle cx="622" cy="192" r="3"/><circle cx="652" cy="192" r="3"/><circle cx="682" cy="192" r="3"/>
+    <circle cx="412" cy="232" r="3"/><circle cx="442" cy="232" r="3"/><circle cx="472" cy="232" r="3"/><circle cx="502" cy="232" r="3"/><circle cx="532" cy="232" r="3"/><circle cx="562" cy="232" r="3"/><circle cx="592" cy="232" r="3"/><circle cx="622" cy="232" r="3"/><circle cx="652" cy="232" r="3"/><circle cx="682" cy="232" r="3"/>
+    <circle cx="412" cy="272" r="3"/><circle cx="442" cy="272" r="3"/><circle cx="472" cy="272" r="3"/><circle cx="502" cy="272" r="3"/><circle cx="532" cy="272" r="3"/><circle cx="562" cy="272" r="3"/><circle cx="592" cy="272" r="3"/><circle cx="622" cy="272" r="3"/><circle cx="652" cy="272" r="3"/><circle cx="682" cy="272" r="3"/>
+  </g>
+</g>
+
+<!-- AUDITIVO: abafadores pendurados -->
+<a class="hs" href="https://shop.fitassul.com.br/auditivo" data-label="Proteção auditiva">
+  <g class="sway s1">
+    <path d="M430 112v18" stroke="#8b939c" stroke-width="4"/>
+    <path d="M410 176q-4-44 20-44t20 44" fill="none" stroke="#20252a" stroke-width="9" stroke-linecap="round"/>
+    <rect x="398" y="172" width="24" height="44" rx="11" fill="#b0103a"/>
+    <rect x="438" y="172" width="24" height="44" rx="11" fill="#8f0c2e"/>
+    <rect x="403" y="179" width="8" height="30" rx="4" fill="#fff" opacity=".2"/>
+  </g>
+</a>
+
+<!-- VESTIMENTA: colete no cabide -->
+<a class="hs" href="https://shop.fitassul.com.br/vestimenta" data-label="Vestimentas">
+  <g class="sway s2">
+    <path d="M532 112v14" stroke="#8b939c" stroke-width="4"/>
+    <path d="M516 142q16-16 32 0" fill="none" stroke="#b9c0c7" stroke-width="5" stroke-linecap="round"/>
+    <path d="M532 126v10" stroke="#b9c0c7" stroke-width="4"/>
+    <path d="M498 150q16-10 30-13l-3 22 7 8 7-8-3-22q14 3 30 13l-7 128h-54z" fill="url(#sVest)"/>
+    <path d="M490 206h84v13h-84zM490 232h84v13h-84z" fill="#eef1f3"/>
+    <path d="M490 210h84v6h-84zM490 236h84v6h-84z" fill="#ffd500" opacity=".8"/>
+    <path d="M498 150q16-10 30-13l-3 22-20 12z" fill="#fff" opacity=".08"/>
+  </g>
+</a>
+
+<!-- ALTURA: cinturão pendurado -->
+<a class="hs" href="https://shop.fitassul.com.br/altura" data-label="Trabalho em altura">
+  <g class="sway s3">
+    <path d="M652 112v16" stroke="#8b939c" stroke-width="4"/>
+    <path d="M628 132h48v14h-48z" fill="#ffcc00"/>
+    <path d="M636 146l12 60M668 146l-12 60" stroke="#ffcc00" stroke-width="11" stroke-linecap="round" fill="none"/>
+    <path d="M636 146l12 60M668 146l-12 60" stroke="#000" stroke-opacity=".14" stroke-width="3" fill="none"/>
+    <rect x="636" y="200" width="32" height="26" rx="6" fill="url(#sSteel)"/>
+    <circle cx="652" cy="213" r="7" fill="none" stroke="#5c636c" stroke-width="4"/>
+    <path d="M638 226l-8 48M666 226l8 48" stroke="#ffcc00" stroke-width="10" stroke-linecap="round" fill="none"/>
+    <rect x="622" y="268" width="26" height="12" rx="4" fill="#ffcc00"/>
+    <rect x="656" y="268" width="26" height="12" rx="4" fill="#e0b400"/>
+  </g>
+</a>
+
+<!-- ===== bancada ===== -->
+<g class="bench">
+  <rect x="384" y="330" width="320" height="18" rx="3" fill="#6b737c"/>
+  <rect x="384" y="348" width="320" height="8" fill="#000" opacity=".35"/>
+  <rect x="402" y="356" width="18" height="96" fill="#3b4149"/>
+  <rect x="668" y="356" width="18" height="96" fill="#3b4149"/>
+  <rect x="402" y="400" width="284" height="10" fill="#333a42"/>
+</g>
+
+<!-- ABRASIVOS: esmerilhadeira na bancada -->
+<a class="hs" href="https://shop.fitassul.com.br/abrasivos" data-label="Abrasivos e discos">
+  <g>
+    <ellipse cx="540" cy="330" rx="96" ry="7" fill="#000" opacity=".35"/>
+    <g>
+      <ellipse cx="428" cy="330" rx="34" ry="8" fill="#000" opacity=".35"/>
+      <ellipse cx="428" cy="326" rx="32" ry="8" fill="#6d757e"/>
+      <rect x="396" y="308" width="64" height="18" fill="#7b838c"/>
+      <ellipse cx="428" cy="308" rx="32" ry="8" fill="#949ca5"/>
+      <ellipse cx="428" cy="308" rx="9" ry="2.6" fill="#1a1d21"/>
+      <path d="M396 314h64" stroke="#5f666e" stroke-width="1.5"/><path d="M396 320h64" stroke="#5f666e" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(26 -20)">
+      <path d="M556 278a36 36 0 0 1 36 36h-14a22 22 0 0 0-22-22z" fill="#1b1f24"/><path d="M520 314a36 36 0 0 1 36-36v-13a49 49 0 0 0-49 49z" fill="#1b1f24"/>
+      <circle cx="556" cy="314" r="30" fill="#565e67"/>
+      <circle class="disc" cx="556" cy="314" r="30" fill="none" stroke="#9aa2ab" stroke-width="2.5" stroke-dasharray="9 11"/>
+      <circle cx="556" cy="314" r="30" fill="none" stroke="#31363c" stroke-width="2"/>
+      <circle cx="556" cy="314" r="11" fill="#b0103a"/><circle cx="556" cy="314" r="4" fill="#1a1d21"/>
+      <rect x="440" y="294" width="110" height="36" rx="17" fill="#8d959e"/>
+      <rect x="440" y="294" width="110" height="14" rx="7" fill="#fff" opacity=".3"/>
+      <rect x="440" y="318" width="110" height="12" rx="6" fill="#000" opacity=".2"/>
+      <rect x="446" y="300" width="48" height="24" rx="11" fill="#b0103a"/>
+      <rect x="428" y="301" width="18" height="22" rx="5" fill="#3d444b"/>
+      <g class="flash"><ellipse cx="572" cy="332" rx="44" ry="20" fill="url(#sFlash)"/></g>
+      <g class="sparks" stroke="#ffc247" stroke-width="3" stroke-linecap="round" fill="none"><path d="M582 330l26 8M578 338l22 18M570 342l10 22M586 322l30-6"/></g>
+      <g class="sparks2" fill="#ffd97a"><circle cx="620" cy="348" r="3"/><circle cx="604" cy="366" r="2.5"/><circle cx="582" cy="372" r="2"/></g>
+    </g>
+  </g>
+</a>
+
+<!-- SINALIZAÇÃO: cone no chão -->
+<a class="hs" href="https://shop.fitassul.com.br/sinalizacao" data-label="Sinalização">
+  <g>
+    <ellipse cx="376" cy="536" rx="54" ry="8" fill="#000" opacity=".45"/>
+    <path d="M376 412l-34 120h68z" fill="#f04e1f"/>
+    <path d="M376 412l34 120h-34z" fill="#000" opacity=".14"/>
+    <path d="M367 448h18l5 21h-28zM358 486h36l6 21h-48z" fill="#fff"/>
+    <rect x="330" y="528" width="92" height="15" rx="4" fill="#2b2f34"/>
+  </g>
+</a>
+</svg>
+
+    <div class="wk-tip" id="wkTip" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="brands" id="marcas" aria-labelledby="br-t">
+  <div class="block-head">
+    <h2 id="br-t">Marcas no catálogo</h2>
+    <p>Fabricantes que a indústria já conhece, num só fornecedor.</p>
+  </div>
+  <div class="marquee solid" data-dir="-1" aria-hidden="true"></div>
+  <div class="marquee hollow" data-dir="1" aria-hidden="true"></div>
+  <p class="sr" style="position:absolute;left:-9999px">3M, Ansell, Marluvas, Honeywell, Bracol, Danny, Luvex, Hercules, Brascamp, Omegaluvas, Gamiluva, Jobeluv, Nutriex, WW Uniformes.</p>
+</section>
+
+<section class="segs" id="segmentos" aria-label="Segmentos atendidos">
+  <div class="segs-pin">
+    <div class="segs-head">
+      <h2>Cada setor tem os seus riscos.</h2>
+      <p>Atendemos 12 segmentos. Veja as proteções mais comuns no dia a dia de cada um.</p>
+    </div>
+    <div class="carousel-nav">
+      <div class="progress"><i id="segBar"></i></div>
+      <button class="arrow" id="segPrev" aria-label="Segmentos anteriores"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="arrow" id="segNext" aria-label="Próximos segmentos"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <div class="track" id="track">
+      <a class="seg" href="https://shop.fitassul.com.br/construcao-civil" aria-label="Ver EPIs para Construção civil"><svg viewBox="0 0 48 48"><path d="M8 32a16 16 0 0 1 32 0M4 32h40M24 16v8M18 18l2 6M30 18l-2 6"/></svg><h3>Construção civil</h3><p>Capacete com jugular, cinturão paraquedista, botina com biqueira e luva de vaqueta.</p><span class="seg-go">Ver produtos</span></a>
+      <a class="seg" href="https://shop.fitassul.com.br/industria-metalurgica" aria-label="Ver EPIs para Metalurgia"><svg viewBox="0 0 48 48"><path d="M24 5c6 10 13 15 13 25a13 13 0 0 1-26 0c0-6 4-10 6-14 2 6 7 7 7 7-2-6-2-12 0-18z"/></svg><h3>Metalurgia</h3><p>Máscara de solda, avental e luva de raspa, protetor facial e abafador.</p><span class="seg-go">Ver produtos</span></a>
+      <a class="seg" href="https://shop.fitassul.com.br/energia-e-eletrica" aria-label="Ver EPIs para Energia e elétrica"><svg viewBox="0 0 48 48"><path d="M27 4 12 27h11l-3 17 16-24H25z"/></svg><h3>Energia e elétrica</h3><p>Luvas isolantes, vestimenta para eletricista, capacete classe B e bloqueio e etiquetagem.</p><span class="seg-go">Ver produtos</span></a>
+      <a class="seg" href="https://shop.fitassul.com.br/agronegocio" aria-label="Ver EPIs para Agronegócio"><svg viewBox="0 0 48 48"><path d="M10 38C10 18 22 8 40 8c0 18-10 30-30 30zM10 38l18-18"/></svg><h3>Agronegócio</h3><p>Respirador para defensivos, luva nitrílica, bota de PVC, protetor solar e repelente.</p><span class="seg-go">Ver produtos</span></a>
+      <a class="seg" href="https://shop.fitassul.com.br/industria-quimica" aria-label="Ver EPIs para Indústria química"><svg viewBox="0 0 48 48"><path d="M18 6h12M20 6v12L9 38a3 3 0 0 0 3 4h24a3 3 0 0 0 3-4L28 18V6M13 30h22"/></svg><h3>Indústria química</h3><p>Respirador com filtro para vapores, luva química, avental e óculos ampla visão.</p><span class="seg-go">Ver produtos</span></a>
+      <a class="seg" href="https://shop.fitassul.com.br/mineracao" aria-label="Ver EPIs para Mineração"><svg viewBox="0 0 48 48"><path d="M8 18Q24 4 40 18M24 11v32"/></svg><h3>Mineração</h3><p>PFF2 para poeira, abafador, botina, colete refletivo e capacete com lanterna.</p><span class="seg-go">Ver produtos</span></a>
+      <a class="seg" href="https://shop.fitassul.com.br/automotivo" aria-label="Ver EPIs para Automotivo"><svg viewBox="0 0 48 48"><path d="M6 30l4-10h28l4 10v8H6z"/><circle cx="14" cy="38" r="4"/><circle cx="34" cy="38" r="4"/></svg><h3>Automotivo</h3><p>Luva nitrílica, creme de proteção, discos Hookit para lixamento e máscara para pintura.</p><span class="seg-go">Ver produtos</span></a>
+      <a class="seg" href="https://shop.fitassul.com.br/alimenticio" aria-label="Ver EPIs para Alimentícia"><svg viewBox="0 0 48 48"><path d="M14 6v14a4 4 0 0 0 8 0V6M18 20v22M33 6c-5 4-5 14 0 16v20"/></svg><h3>Alimentícia</h3><p>Toucas e luvas descartáveis, botas brancas de PVC, aventais e mangotes.</p><span class="seg-go">Ver produtos</span></a>
+      <a class="seg" href="https://shop.fitassul.com.br/armazenagem-e-logistica" aria-label="Ver EPIs para Logística e transporte"><svg viewBox="0 0 48 48"><path d="M4 12h24v20H4zM28 18h8l6 7v7H28"/><circle cx="12" cy="36" r="4"/><circle cx="34" cy="36" r="4"/></svg><h3>Logística e transporte</h3><p>Luva de uso geral, calçado de segurança, colete refletivo e fitas de embalagem.</p><span class="seg-go">Ver produtos</span></a>
+      <a class="seg" href="https://shop.fitassul.com.br/hospitalar" aria-label="Ver EPIs para Saúde"><svg viewBox="0 0 48 48"><path d="M19 8h10v11h11v10H29v11H19V29H8V19h11z"/></svg><h3>Saúde</h3><p>Luvas de látex e nitrílica descartáveis, máscaras, aventais e óculos.</p><span class="seg-go">Ver produtos</span></a>
+      <a class="seg" href="https://shop.fitassul.com.br/seguranca-publica" aria-label="Ver EPIs para Segurança pública"><svg viewBox="0 0 48 48"><path d="M24 4l16 6v12c0 10-7 17-16 22C15 39 8 32 8 22V10z"/></svg><h3>Segurança pública</h3><p>Balaclavas, luvas táticas, calçados e vestimentas de proteção.</p><span class="seg-go">Ver produtos</span></a>
+      <a class="seg" href="https://shop.fitassul.com.br/trabalho-em-altura" aria-label="Ver EPIs para Trabalho em altura"><svg viewBox="0 0 48 48"><path d="M14 4v40M34 4v40M14 12h20M14 22h20M14 32h20"/></svg><h3>Trabalho em altura</h3><p>Cinturão, talabarte duplo, trava-quedas e capacete com jugular, conforme a NR-35.</p><span class="seg-go">Ver produtos</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="block light" id="catalogo" aria-labelledby="cat-t">
+  <div class="block-head">
+    <h2 id="cat-t">Catálogo completo</h2>
+    <p>Além dos EPIs, a Fitassul vende abrasivos, fitas, sinalização e ferramentas de lixamento. Pagamento com Pix, boleto ou cartão em até 3x sem juros.</p>
+  </div>
+  <div class="cat" id="cat">
+    <a href="https://shop.fitassul.com.br/cabeca"><span>Cabeça</span><span>Capacetes, balaclavas</span></a>
+    <a href="https://shop.fitassul.com.br/olhos-e-face"><span>Olhos e face</span><span>Óculos, solda</span></a>
+    <a href="https://shop.fitassul.com.br/auditivo"><span>Audição</span><span>Plugues, abafadores</span></a>
+    <a href="https://shop.fitassul.com.br/respirador"><span>Respiratória</span><span>PFF, semifaciais</span></a>
+    <a href="https://shop.fitassul.com.br/luvas"><span>Luvas</span><span>10 tipos</span></a>
+    <a href="https://shop.fitassul.com.br/calcados"><span>Calçados</span><span>Botinas, botas PVC</span></a>
+    <a href="https://shop.fitassul.com.br/creme-protetivos"><span>Cremes de proteção</span><span>Protetor solar, repelente</span></a>
+    <a href="https://shop.fitassul.com.br/altura"><span>Trabalho em altura</span><span>Cinturões, talabartes</span></a>
+    <a href="https://shop.fitassul.com.br/vestimenta"><span>Vestimentas</span><span>Macacões, aluminizadas</span></a>
+    <a href="https://shop.fitassul.com.br/combate-a-incendio"><span>Combate a incêndio</span><span>Jaquetas, capacetes</span></a>
+    <a href="https://shop.fitassul.com.br/ergonomia"><span>Ergonomia</span><span>Cinta lombar</span></a>
+    <a href="https://shop.fitassul.com.br/abrasivos"><span>Abrasivos</span><span>Discos Hookit, lixas</span></a>
+    <a href="https://shop.fitassul.com.br/fitas"><span>Fitas</span><span>Crepe, isolante, dupla face</span></a>
+    <a href="https://shop.fitassul.com.br/sinalizacao"><span>Sinalização</span><span>Coletes, zebradas</span></a>
+    <a href="https://www.fitassul.com.br/loja/busca.php?loja=f1cag2ra&amp;palavra_busca=bloqueio"><span>Bloqueio e etiquetagem</span><span>Lockout tagout</span></a>
+    <a href="https://www.fitassul.com.br/loja/busca.php?loja=f1cag2ra&amp;palavra_busca=lixadeira"><span>Ferramentas de lixamento</span><span>Lixadeiras, acessórios</span></a>
+    <a href="https://www.fitassul.com.br/loja/busca.php?loja=f1cag2ra&amp;palavra_busca=m%C3%A1scara"><span>Máscaras não profissionais</span><span>TNT, descartáveis</span></a>
+    <a href="https://shop.fitassul.com.br/ofertas-fitassul"><span>Ofertas Fitassul</span><span>Preços da semana</span></a>
+  </div>
+  <div class="kits">
+    <div><h3><a class="kt" href="https://shop.fitassul.com.br/kits-profissionais">Kits profissionais</a></h3><p>Tudo o que a função pede, num pedido só.</p></div>
+    <ul class="chips" style="max-width:none">
+      <li><a href="https://shop.fitassul.com.br/kit-de-protecao-para-pintor">Pintor</a></li><li><a href="https://shop.fitassul.com.br/kit-para-frentista-posto-automotivo">Frentista</a></li><li><a href="https://shop.fitassul.com.br/kit-para-mecanico-automotivo">Mecânico</a></li><li><a href="https://shop.fitassul.com.br/kit-1-para-marceneiro">Marceneiro</a></li><li><a href="https://shop.fitassul.com.br/kits-profissionais/kit-protetor-auricular">Auditivo</a></li><li><a href="https://shop.fitassul.com.br/kits-profissionais/kit-oculos-de-protecao">Óculos</a></li><li><a href="https://shop.fitassul.com.br/kits-profissionais/kit-luvas">Luvas</a></li><li><a href="https://shop.fitassul.com.br/kits-profissionais/kits-discos">Discos</a></li><li><a href="https://shop.fitassul.com.br/kits-profissionais/kits-mascaras-descartaveis">Máscaras descartáveis</a></li><li><a href="https://shop.fitassul.com.br/kits-profissionais/kit-vestimentas-descartaveis">Roupa descartável</a></li><li><a href="https://shop.fitassul.com.br/kits-profissionais/kit-coletes-refletivos">Colete refletivo</a></li><li><a href="https://shop.fitassul.com.br/kits-profissionais/kit-mangotes">Mangotes</a></li>
+    </ul>
+  </div>
+</section>
+
+
+
+<section class="block light" id="empresa" aria-labelledby="em-t">
+  <div class="stats" id="stats">
+    <div class="stat"><b data-to="30" data-suf="+">0</b><span>anos de história em segurança do trabalho</span></div>
+    <div class="stat"><b data-to="1500" data-pre="+">0</b><span>empresas clientes atendidas</span></div>
+    <div class="stat"><b data-to="180">0</b><span>marcas parceiras</span></div>
+    <div class="stat"><b data-to="11">0</b><span>lojas In Company dentro de fábricas</span></div>
+  </div>
+  <div class="biz">
+    <div>
+      <h2 id="em-t">Para quem compra EPI para uma equipe inteira.</h2>
+      <ul class="facts">
+        <li><b>Equipe técnica</b><span>Ajuda a escolher o EPI certo para o risco de cada função.</span></li>
+        <li><b>Entrega</b><span>Para todo o Brasil, com rastreio do pedido. Retirada na loja também disponível.</span></li>
+        <li><b>Pagamento</b><span>Pix, boleto ou cartão em até 3x sem juros.</span></li>
+      </ul>
+    </div>
+    <div class="buy">
+      <h3>Compre direto na loja</h3>
+      <p>Sem orçamento e sem esperar resposta: escolha, coloque no carrinho e pague no site.</p>
+      <ol class="buy-steps">
+        <li><b>Crie sua conta</b><span>Com CPF ou CNPJ, para acompanhar pedidos e notas.</span></li>
+        <li><b>Monte o carrinho</b><span>Busque pelo nome, pela marca ou pela categoria.</span></li>
+        <li><b>Pague e acompanhe</b><span>Pix, boleto ou cartão, com rastreio até a entrega.</span></li>
+      </ol>
+      <div class="buy-b"><a class="btn" href="https://www.fitassul.com.br/cadastro">Criar conta</a><a class="btn line" href="https://www.fitassul.com.br/my-account/login">Já tenho conta</a></div>
+      <a class="buy-cart" href="https://www.fitassul.com.br/loja/redirect_cart_service.php?loja=f1cag2ra"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.5l2.2 11h10.6L20.5 8H7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9.5" cy="19.5" r="1.6" fill="currentColor"/><circle cx="17" cy="19.5" r="1.6" fill="currentColor"/></svg>Ver meu carrinho</a>
+    </div>
+  </div>
+</section>
+
+<section class="ic-band" aria-labelledby="icb-t">
+  <div class="ic-in">
+    <div>
+      <span class="ic-k">Para indústrias com consumo recorrente</span>
+      <h2 id="icb-t">Sua fábrica compra EPI todo mês? Conheça o Fitassul In Company.</h2>
+      <p>Loja dentro da sua planta, vending machines e entrega no posto, com tudo registrado no sistema. Menos estoque parado e nenhum colaborador sem EPI.</p>
+      <div class="ic-b"><a class="btn" href="index.html">Conhecer a Fitassul</a></div>
+    </div>
+    <img src="img/loja-incompany.webp" alt="Loja Fitassul In Company montada dentro da planta de um cliente" loading="lazy" width="816" height="463">
+  </div>
+</section>
+</main>
+
+<footer id="contato">
+  <div class="foot">
+    <div class="foot-brand"><span class="fb"><img src="img/logo.png" alt="Fitassul"></span><p>EPIs e segurança do trabalho desde 1993. Loja em Itajubá (MG) e entrega para todo o Brasil.</p></div>
+    <div><h4>Fale com a gente</h4><ul>
+      <li><a href="tel:08001105353">0800 110 5353</a></li>
+      <li><a href="https://wa.me/5535999561060?text=Ol%C3%A1%21%20Vim%20pela%20loja%20do%20site%20da%20Fitassul%20e%20preciso%20de%20ajuda%20para%20escolher%20o%20produto%20certo.">WhatsApp (35) 99956-1060</a></li>
+      <li><a href="mailto:atendimento@fitassul.com.br">atendimento@fitassul.com.br</a></li>
+      <li>Seg. a qui., 8h às 18h</li><li>Sex., 8h às 17h30</li></ul></div>
+    <div><h4>Loja física</h4><ul>
+      <li>Av. Capitão Chaves, 133</li><li>Varginha, Itajubá (MG)</li>
+      <li><a href="https://www.instagram.com/fitassul">Instagram</a></li>
+      <li><a href="https://www.youtube.com/@fitassul">YouTube</a></li></ul></div>
+    <div><h4>Fitassul</h4><ul>
+      <li><a href="index.html">Site institucional</a></li>
+      <li><a href="in-company.html">In Company</a></li>
+      <li><a href="index.html#empresa">Empresa</a></li>
+      </ul></div>
+    <div><h4>Privacidade</h4><ul>
+      <li><button type="button" class="flnk" data-lgpd data-lgpd-tab="privacidade">Política de Privacidade</button></li>
+      <li><button type="button" class="flnk" data-lgpd data-lgpd-tab="retencao">Retenção e descarte</button></li>
+      <li><button type="button" class="flnk" data-lgpd data-lgpd-tab="resposta">Resposta ao titular</button></li>
+      <li><button type="button" class="flnk" data-lgpd data-lgpd-tab="solicitacao">Solicitação do titular</button></li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 Fitassul. EPIs e segurança do trabalho desde 1993.</span><span>LGPD: <a href="mailto:lgpd@fitassul.com.br">lgpd@fitassul.com.br</a></span></div>
+</footer>
+
+<div class="soc" id="soc">
+  <a class="soc-i li" href="https://www.linkedin.com/company/81326015/" target="_blank" rel="noopener" aria-label="LinkedIn da Fitassul"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg></a>
+  <a class="soc-i ig" href="https://www.instagram.com/fitassul/" target="_blank" rel="noopener" aria-label="Instagram da Fitassul"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg></a>
+  <a class="soc-i fb" href="https://www.facebook.com/fitassul" target="_blank" rel="noopener" aria-label="Facebook da Fitassul"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.2c-.3 0-1.3-.2-2.5-.2-2.5 0-4.2 1.5-4.2 4.3v2.2H7.5V12h2.8v10h3.7V12h2.8l.4-3.5z"/></svg></a>
+  <button type="button" class="soc-at" id="socAt" aria-expanded="false" aria-controls="soc" aria-label="Redes sociais da Fitassul">@</button>
+</div>
+<a class="wa" href="https://wa.me/5535999561060?text=Ol%C3%A1%21%20Vim%20pela%20loja%20do%20site%20da%20Fitassul%20e%20preciso%20de%20ajuda%20para%20escolher%20o%20produto%20certo." aria-label="Conversar no WhatsApp">
+  <svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 2.1.9 3 1 4 .8.7-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+
+<script>
+(function(){
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+  const clamp = (v,a=0,b=1) => Math.min(b,Math.max(a,v));
+  const body = document.body, top = $('#top');
+
+  /* título letra por letra */
+  const h1 = $('#h1'); let li = 0;
+  h1.querySelectorAll(':scope > *, :scope').forEach(()=>{});
+  function splitNode(node){
+    [...node.childNodes].forEach(n=>{
+      if(n.nodeType===3){
+        const frag = document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(part=>{
+          if(!part) return;
+          if(/^\s+$/.test(part)){ frag.append(' '); return; }
+          const w = document.createElement('span'); w.className='w';
+          [...part].forEach(ch=>{ const l=document.createElement('span'); l.className='l'; l.textContent=ch; l.style.transitionDelay=(li++*0.028)+'s'; w.append(l); });
+          frag.append(w);
+        });
+        n.replaceWith(frag);
+      } else if(n.nodeType===1){ splitNode(n); }
+    });
+  }
+  h1.setAttribute('aria-label', h1.textContent); splitNode(h1);
+
+  /* abertura */
+  const loader = $('#loader');
+  function start(){
+    if(reduce){ body.classList.remove('loading'); body.classList.add('ready'); return; }
+    setTimeout(()=>{ loader.classList.add('open'); body.classList.add('ready');
+      setTimeout(()=>body.classList.remove('loading'), 900); }, 1150);
+  }
+  if(document.fonts){ Promise.race([document.fonts.ready, new Promise(r=>setTimeout(r,600))]).then(start); } else start();
+
+  const tapes=[]; function equipTick(){} function tapeTick(){}
+
+  /* segmentos */
+  const track = $('#track'), segBar = $('#segBar'), segPrev = $('#segPrev'), segNext = $('#segNext');
+  function sizeSegs(){ segUpdate(); }
+  function segTick(){}
+  function segUpdate(){
+    const max = track.scrollWidth - track.clientWidth;
+    const p = max>0 ? clamp(track.scrollLeft / max) : 1;
+    const vis = max>0 ? track.clientWidth / track.scrollWidth : 1;
+    segBar.style.width = (vis + p*(1-vis))*100 + '%';
+    segPrev.disabled = track.scrollLeft <= 2;
+    segNext.disabled = track.scrollLeft >= max - 2;
+  }
+  function segStep(dir){
+    const card = track.querySelector('.seg');
+    const step = (card.offsetWidth + 16) * Math.max(1, Math.floor(track.clientWidth / (card.offsetWidth + 16)) - 0);
+    track.scrollBy({left: dir*step, behavior: reduce ? 'auto' : 'smooth'});
+  }
+  function segOne(){
+    const card = track.querySelector('.seg'), w = card.offsetWidth + 16;
+    const max = track.scrollWidth - track.clientWidth;
+    if(track.scrollLeft >= max - 2) track.scrollTo({left:0, behavior:'smooth'});
+    else track.scrollTo({left: Math.min(max, (Math.round(track.scrollLeft / w) + 1) * w), behavior:'smooth'});
+  }
+  let segHold = false, segSeen = false, segTimer = null;
+  function segPause(ms){ segHold = true; clearTimeout(segTimer); segTimer = setTimeout(()=>segHold=false, ms); }
+  ['pointerenter','focusin','touchstart'].forEach(ev=>track.addEventListener(ev, ()=>{ segHold = true; clearTimeout(segTimer); }, {passive:true}));
+  ['pointerleave','focusout','touchend'].forEach(ev=>track.addEventListener(ev, ()=>segPause(2500), {passive:true}));
+  new IntersectionObserver(es=>{ segSeen = es[0].isIntersecting; }, {threshold:.4}).observe(track);
+  if(!reduce) setInterval(()=>{ if(segSeen && !segHold && !down && !document.hidden) segOne(); }, 3200);
+  segPrev.addEventListener('click', ()=>segPause(6000));
+  segNext.addEventListener('click', ()=>segPause(6000));
+  segPrev.addEventListener('click', ()=>segStep(-1));
+  segNext.addEventListener('click', ()=>segStep(1));
+  track.addEventListener('scroll', segUpdate, {passive:true});
+  // arrastar com o mouse
+  let down=false, sx=0, sl=0, moved=false;
+  track.addEventListener('pointerdown', e=>{ if(e.pointerType!=='mouse') return; down=true; moved=false; sx=e.clientX; sl=track.scrollLeft; });
+  addEventListener('pointermove', e=>{ if(!down) return; const dx=e.clientX-sx; if(Math.abs(dx)>4){ moved=true; track.classList.add('drag'); } track.scrollLeft = sl - dx; });
+  addEventListener('pointerup', ()=>{ if(!down) return; down=false;
+    if(moved){ track.classList.remove('drag');
+      const card = track.querySelector('.seg'), w = card.offsetWidth + 16;
+      track.scrollTo({left: Math.round(track.scrollLeft / w) * w, behavior: reduce?'auto':'smooth'}); } });
+  // setas do teclado quando o carrossel tem foco
+  track.tabIndex = 0; track.setAttribute('aria-label','Segmentos: use as setas para navegar');
+  track.addEventListener('keydown', e=>{ if(e.key==='ArrowRight'){e.preventDefault();segStep(1);} if(e.key==='ArrowLeft'){e.preventDefault();segStep(-1);} });
+
+  /* letreiro de marcas */
+  const brands = ['3M','Ansell','Marluvas','Honeywell','Bracol','Danny','Luvex','Hercules','Brascamp','Omegaluvas','Gamiluva','Jobeluv','Nutriex','WW Uniformes'];
+  const marquees = $$('.marquee').map((m,i)=>{
+    const list = i ? [...brands].reverse() : brands;
+    const html = list.map(b=>`<span>${b}</span>`).join('');
+    m.innerHTML = html + html + html;
+    return {el:m, x:0, dir:+m.dataset.dir};
+  });
+  let lastY = scrollY, vel = 0;
+  function marqueeLoop(){
+    const dy = scrollY - lastY; lastY = scrollY;
+    vel += (dy - vel) * .1;
+    tapes.forEach(t=>{
+      const half = t.el.scrollWidth/2;
+      t.x += t.dir * (1.1 + Math.min(Math.abs(vel),60)*0.2);
+      if(t.x < -half) t.x += half; if(t.x > 0) t.x -= half;
+      t.el.style.transform = `translateX(${t.x}px)`;
+    });
+    marquees.forEach(m=>{
+      const third = m.el.scrollWidth/3;
+      m.x += m.dir * (0.6 + Math.min(Math.abs(vel),60)*0.25);
+      if(m.x < -third) m.x += third; if(m.x > 0) m.x -= third;
+      m.el.style.transform = `translateX(${m.x}px)`;
+    });
+    if(!reduce) requestAnimationFrame(marqueeLoop);
+  }
+  marquees.forEach(m=>{ if(m.dir>0) m.x = -m.el.scrollWidth/3; });
+  marqueeLoop();
+
+  /* catálogo e números */
+  $$('#cat a').forEach((a,i)=>a.style.setProperty('--d', (i*0.035)+'s'));
+  const io = new IntersectionObserver(es=>es.forEach(e=>{
+    if(!e.isIntersecting) return;
+    io.unobserve(e.target);
+    if(e.target.id==='cat') e.target.classList.add('in');
+    if(e.target.id==='stats') e.target.querySelectorAll('b').forEach(b=>{
+      const to=+b.dataset.to, suf=b.dataset.suf||'', pre=b.dataset.pre||''; const t0=performance.now(), D=reduce?0:1600;
+      (function f(t){ const k=D?clamp((t-t0)/D):1; const v=Math.round(to*(1-Math.pow(1-k,4))); b.textContent=pre+v.toLocaleString('pt-BR')+suf; if(k<1) requestAnimationFrame(f); })(t0);
+    });
+  }),{threshold:.25});
+  io.observe($('#cat')); io.observe($('#stats'));
+
+  /* rodapé: palavra estica */
+  const giant = $('#giant');
+  function fitGiant(){ if(!giant) return;
+    giant.style.fontVariationSettings='"wdth" 125'; giant.style.fontSize='100px';
+    const w = giant.scrollWidth, avail = giant.parentElement.clientWidth - parseFloat(getComputedStyle(giant.parentElement).paddingLeft)*2;
+    giant.style.fontSize = (100*avail/w*0.995)+'px'; giantTick();
+  }
+  function giantTick(){ if(!giant) return;
+    const r = giant.getBoundingClientRect();
+    const p = clamp((innerHeight - r.top) / (innerHeight*.7));
+    giant.style.fontVariationSettings = `"wdth" ${(62 + p*63).toFixed(1)}`;
+  }
+
+  /* topo claro/escuro */
+  const lights = $$('.light');
+  function topTick(){
+    top.classList.toggle('scrolled', scrollY>10);
+    const onLight = lights.some(s=>{ const r=s.getBoundingClientRect(); return r.top<=40 && r.bottom>40; });
+    top.classList.toggle('light', onLight);
+  }
+
+  let ticking=false;
+  function tick(){ equipTick(); tapeTick(); segTick(); giantTick(); topTick(); ticking=false; }
+  addEventListener('scroll',()=>{ if(!ticking){ ticking=true; requestAnimationFrame(tick);} },{passive:true});
+  addEventListener('resize',()=>{ sizeSegs(); fitGiant(); tick(); });
+  if(document.fonts) document.fonts.ready.then(()=>{ sizeSegs(); fitGiant(); tick(); });
+  sizeSegs(); fitGiant(); tick();
+
+})();
+</script>
+<div class="cookie" id="cookie" role="region" aria-label="Aviso de cookies">
+  <p>Usamos cookies para melhorar sua experiência, conforme a nossa <button type="button" class="lnk" data-lgpd>Política de Privacidade</button>.</p>
+  <div><button type="button" class="btn navy sm" data-lgpd>Saber mais</button><button type="button" class="btn sm" id="cookieOk">Aceitar</button></div>
+</div>
+
+<dialog class="lgpd" id="lgpd" aria-labelledby="lgpdT">
+  <div class="lg-head">
+    <button type="button" class="x" id="lgpdX" aria-label="Fechar">×</button>
+    <span class="tagline">LGPD</span>
+    <h3 id="lgpdT">Privacidade e proteção de dados</h3>
+    <div class="lg-tabs" role="tablist">
+      <button type="button" role="tab" data-tab="resumo" aria-selected="true">Resumo</button>
+      <button type="button" role="tab" data-tab="privacidade">Política de Privacidade</button>
+      <button type="button" role="tab" data-tab="retencao">Retenção e descarte</button>
+      <button type="button" role="tab" data-tab="resposta">Resposta ao titular</button>
+      <button type="button" role="tab" data-tab="solicitacao">Fazer uma solicitação</button>
+    </div>
+  </div>
+  <div class="lg-body">
+    <section class="lg-pane on" data-pane="resumo">
+      <p>A Fitassul trata seus dados pessoais conforme a Lei Geral de Proteção de Dados (Lei nº 13.709/2018). Coletamos só o necessário para atender você, não compartilhamos dados publicamente e mantemos tudo em território nacional.</p>
+      <div class="dpo"><b>Encarregada pela proteção de dados (DPO)</b><span>Mariana Rodrigues de Castro</span><small>Atuação técnica pela DPO Solutions Ltda.</small><a href="mailto:lgpd@fitassul.com.br">lgpd@fitassul.com.br</a></div>
+      <h4>Seus direitos, a qualquer momento e sem custo</h4>
+      <ul><li>Confirmar se tratamos seus dados e acessá-los</li><li>Corrigir dados incompletos ou desatualizados</li><li>Pedir anonimização, bloqueio ou eliminação</li><li>Pedir portabilidade e saber com quem compartilhamos</li><li>Revogar o consentimento e peticionar à ANPD</li></ul>
+      <div class="lg-cta"><button type="button" class="btn" data-go="solicitacao">Fazer uma solicitação</button><button type="button" class="btn navy" data-go="privacidade">Ler a Política de Privacidade</button></div>
+      <p class="lg-note">Atendimento geral: <a href="mailto:atendimento@fitassul.com.br">atendimento@fitassul.com.br</a></p>
+    </section>
+    <section class="lg-pane" data-pane="privacidade"><h3 class="lg-t">Política de Privacidade e Proteção de Dados Pessoais</h3><h4>1. Definições</h4>
+<p>Para os fins desta Política, aplicam-se as seguintes definições:</p>
+<ul>
+<li>Dados pessoais: qualquer informação relacionada a pessoa natural identificada ou identificável (art. 5º, I, da LGPD).</li>
+<li>Dados pessoais sensíveis: dados sobre origem racial ou étnica, convicção religiosa, opinião política, filiação sindical, dados referentes à saúde, à vida sexual, genéticos ou biométricos, quando vinculados a pessoa natural (art. 5º, II).</li>
+<li>Tratamento: toda operação realizada com dados pessoais, como coleta, uso, acesso, armazenamento, compartilhamento, eliminação, entre outras.</li>
+<li>Titular: pessoa natural a quem se referem os dados pessoais objeto de tratamento.</li>
+<li>Consentimento: manifestação livre, informada e inequívoca pela qual o titular concorda com o tratamento de seus dados para finalidades específicas.</li>
+<li>Controladora: pessoa jurídica a quem competem as decisões sobre as finalidades e os meios do tratamento, no caso, a FITASSUL.</li>
+<li>Operador: pessoa física ou jurídica que trata dados pessoais em nome da Controladora, segundo suas instruções.</li>
+<li>Encarregado (DPO): pessoa indicada para atuar como canal de comunicação entre a Controladora, os titulares e a Autoridade Nacional de Proteção de Dados (ANPD).</li>
+<li>Cookies: arquivos de texto armazenados no dispositivo do usuário que contêm informações relacionadas à navegação.</li>
+<li>ANPD: Autoridade Nacional de Proteção de Dados, órgão responsável por zelar, implementar e fiscalizar o cumprimento da LGPD.</li>
+</ul>
+<h4>2. Abrangência</h4>
+<p>Esta Política aplica-se a todos os dados pessoais tratados pela FITASSUL no âmbito de seus sites, lojas virtuais, canais de atendimento e serviços, abrangendo usuários, clientes, visitantes e demais titulares cujos dados sejam coletados em razão da navegação, do cadastro, da aquisição de produtos ou do relacionamento comercial.</p>
+<h4>3. Quais dados coletamos e para quais finalidades</h4>
+<p>Coletamos e utilizamos os seguintes dados pessoais, de forma a viabilizar a prestação de serviços e aprimorar a experiência de uso:</p>
+<ul>
+<li>Dados cadastrais e de contato: para cadastro, identificação do titular, processamento de pedidos, emissão de documentos fiscais, entrega, comunicação, suporte e envio de ofertas e conteúdo.</li>
+<li>Dados de transação: para viabilizar a compra, a cobrança e o cumprimento de obrigações legais e fiscais.</li>
+<li>Dados técnicos e de navegação (endereço IP, navegador, dispositivo, sistema operacional e geolocalização aproximada): para segurança, aperfeiçoamento do site e personalização da experiência.</li>
+<li>Dados coletados por cookies, conforme a Seção 9.</li>
+</ul>
+<p>A FITASSUL adota os princípios da finalidade, adequação, necessidade e minimização (art. 6º da LGPD): são coletados apenas os dados estritamente necessários às finalidades informadas. A FITASSUL não coleta dados pessoais sensíveis por meio de seu site institucional. Caso, em contextos contratuais específicos, haja necessidade de tratamento de dados sensíveis, serão adotadas as hipóteses legais e os controles reforçados exigidos pelo art. 11 da LGPD.</p>
+<h4>4. Como coletamos os seus dados</h4>
+<ul>
+<li>Pelo preenchimento de formulários e cadastros realizados pelo próprio titular (criação de conta, finalização de compra, newsletter, canais de contato).</li>
+<li>Automaticamente, por meio de cookies e tecnologias similares, durante a navegação.</li>
+<li>No curso do relacionamento comercial, em razão da execução de contratos e do atendimento.</li>
+</ul>
+<h4>5. Bases legais para o tratamento</h4>
+<p>O tratamento dos seus dados pessoais fundamenta-se nas seguintes bases legais da LGPD, conforme a finalidade:</p>
+<ul>
+<li>Execução de contrato ou de procedimentos preliminares (art. 7º, V): para processar pedidos e prestar os serviços contratados.</li>
+<li>Cumprimento de obrigação legal ou regulatória (art. 7º, II): por exemplo, obrigações fiscais e de guarda de documentos.</li>
+<li>Legítimo interesse (art. 7º, IX): para segurança, prevenção a fraudes e melhoria dos serviços, respeitados seus direitos e expectativas.</li>
+<li>Consentimento (art. 7º, I): para finalidades específicas, como envio de comunicações de marketing e uso de cookies não essenciais.</li>
+<li>Exercício regular de direitos (art. 7º, VI): em processos administrativos, judiciais ou arbitrais.</li>
+</ul>
+<h4>6. Consentimento e sua revogação</h4>
+<p>Quando o tratamento depender de consentimento, este será coletado de forma livre, informada, inequívoca e para finalidades específicas. A qualquer tempo e sem custo, você poderá revogar o consentimento por meio dos canais indicados nesta Política.</p>
+<h4>7. Compartilhamento de dados</h4>
+<p>A FITASSUL não compartilha dados publicamente. O compartilhamento ocorre apenas quando necessário e com as devidas garantias contratuais e de segurança, nas seguintes hipóteses:</p>
+<ul>
+<li>Operadores e prestadores de serviço que tratam dados em nome da FITASSUL, mediante instruções e cláusulas de proteção de dados.</li>
+<li>Cumprimento de obrigação legal ou regulatória e atendimento a requisições de autoridades judiciais, administrativas ou governamentais competentes.</li>
+<li>Operações societárias, como fusão, aquisição ou incorporação, com manutenção das garantias desta Política.</li>
+<li>Exercício regular de direitos da FITASSUL em processos judiciais, administrativos ou arbitrais.</li>
+</ul>
+<h4>8. Transferência internacional de dados</h4>
+<p>A FITASSUL não realiza transferência internacional de dados pessoais, mantendo o tratamento e o armazenamento dos dados em território nacional. Caso, no futuro, a transferência internacional venha a ser necessária, a FITASSUL observará previamente as exigências dos arts. 33 a 36 da LGPD e da regulamentação da ANPD, adotando as salvaguardas e os mecanismos jurídicos aplicáveis e atualizando esta Política, de modo a assegurar grau de proteção adequado aos dados dos titulares.</p>
+<h4>9. Cookies e dados de navegação</h4>
+<p>A FITASSUL utiliza cookies para viabilizar o funcionamento do site e aprimorar a experiência de uso. Cookies essenciais são necessários ao funcionamento e dispensam consentimento; cookies não essenciais são utilizados somente mediante o seu consentimento, coletado por meio do aviso de cookies exibido no site.</p>
+<p>Entre as categorias utilizadas, destacam-se:</p>
+<ul>
+<li>Essenciais/estritamente necessários — login, carrinho e processamento de pedidos.</li>
+<li>De preferências e funcionalidade — memorização de configurações e preferências do usuário.</li>
+<li>De desempenho, análise e marketing — para mensuração de campanhas e conteúdo personalizado.</li>
+</ul>
+<p>Você pode gerenciar ou desativar cookies nas configurações do seu navegador. A desativação de cookies essenciais poderá comprometer funcionalidades do site.</p>
+<h4>10. Retenção e eliminação dos dados</h4>
+<p>Os dados pessoais são armazenados pelo tempo necessário ao cumprimento das finalidades para as quais foram coletados e, de modo geral, enquanto perdurar a relação com a FITASSUL. Encerrado o tratamento, os dados serão eliminados ou anonimizados, ressalvadas as hipóteses de conservação previstas no art. 16 da LGPD:</p>
+<ul>
+<li>cumprimento de obrigação legal ou regulatória pela Controladora;</li>
+<li>estudo por órgão de pesquisa, garantida, sempre que possível, a anonimização;</li>
+<li>transferência a terceiro, respeitados os requisitos legais; e</li>
+<li>uso exclusivo da Controladora, vedado o acesso por terceiro e desde que anonimizados os dados.</li>
+</ul>
+<p>Os prazos específicos de retenção por categoria de dado são definidos na Política de Retenção e Descarte da FITASSUL.</p>
+<h4>11. Segurança da informação</h4>
+<p>A FITASSUL adota medidas técnicas e administrativas adequadas para proteger os dados pessoais contra acessos não autorizados e situações acidentais ou ilícitas de destruição, perda, alteração, comunicação ou difusão, considerando a natureza dos dados e os riscos envolvidos.</p>
+<p>Entre as medidas adotadas: acesso restrito a pessoas autorizadas, mediante compromisso de confidencialidade; armazenamento em ambiente controlado e controles de acesso às informações; Em caso de incidente de segurança que possa acarretar risco ou dano relevante aos titulares, a FITASSUL comunicará os afetados e a ANPD, nos termos do art. 48 da LGPD, e adotará as medidas cabíveis.</p>
+<h4>12. Direitos do titular</h4>
+<p>Nos termos do art. 18 da LGPD, você pode, a qualquer tempo e gratuitamente:</p>
+<ul>
+<li>confirmar a existência de tratamento;</li>
+<li>acessar seus dados;</li>
+<li>corrigir dados incompletos, inexatos ou desatualizados;</li>
+<li>solicitar a anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com a lei;</li>
+<li>solicitar a portabilidade dos dados a outro fornecedor, nos termos da regulamentação;</li>
+<li>solicitar a eliminação dos dados tratados com base no consentimento, ressalvadas as hipóteses legais;</li>
+<li>obter informação sobre as entidades com as quais a FITASSUL compartilhou seus dados;</li>
+<li>ser informado sobre a possibilidade de não fornecer consentimento e sobre as consequências da negativa;</li>
+<li>revogar o consentimento;</li>
+<li>peticionar perante a ANPD.</li>
+</ul>
+<h4>13. Como exercer seus direitos</h4>
+<p>Para exercer seus direitos, entre em contato com o Encarregado pelo e-mail <a href="mailto:lgpd@fitassul.com.br">lgpd@fitassul.com.br</a>. A fim de garantir a sua correta identificação como titular, poderemos solicitar informações ou documentos adicionais, hipótese em que você será previamente informado. Responderemos às solicitações nos prazos previstos na LGPD e na regulamentação da ANPD.</p>
+<h4>14. Responsabilidade dos agentes de tratamento</h4>
+<p>A FITASSUL observa a responsabilidade dos agentes de tratamento prevista nos arts. 42 a 45 da LGPD e compromete-se a manter esta Política atualizada, a zelar por seu cumprimento e a buscar condições técnicas e organizacionais aptas a proteger o tratamento de dados. Caso a ANPD determine providências em relação ao tratamento realizado pela FITASSUL, estas serão adotadas.</p>
+<h4>15. Alterações desta Política</h4>
+<p>Esta Política poderá ser atualizada a qualquer tempo, especialmente em razão de adequações legislativas, regulatórias ou operacionais. Alterações relevantes serão informadas por meio de aviso no site ou por outros canais, e a versão vigente será sempre a publicada no site da FITASSUL, com a respectiva data de atualização.</p>
+<h4>16. Encarregado pela Proteção de Dados (DPO)</h4>
+<p>O Encarregado pela Proteção de Dados Pessoais da FITASSUL é Mariana Rodrigues de Castro, cuja atuação técnica se dá por meio da DPO Solutions Ltda. Para dúvidas sobre esta Política ou sobre o tratamento de seus dados, utilize os canais abaixo:</p>
+<ul>
+<li>Encarregado (DPO): <a href="mailto:lgpd@fitassul.com.br">lgpd@fitassul.com.br</a></li>
+<li>Atendimento: <a href="mailto:atendimento@fitassul.com.br">atendimento@fitassul.com.br</a></li>
+</ul>
+<p>Itajubá-MG, 19 de outubro de 2026</p></section>
+    <section class="lg-pane" data-pane="retencao"><h3 class="lg-t">Política de Retenção e Descarte de Dados Pessoais</h3><p>O gerenciamento do ciclo de vida das informações da FITASSUL é vital para o bom desenvolvimento das relações com nossos clientes. Da criação até o descarte, todas as etapas do ciclo de vida das informações exigem planejamento e processos para garantir organização e evitar as lides.</p>
+<p>A nossa principal ferramenta no gerenciamento de todo ciclo de vida dos Dados Pessoais digitais e físicos é o cronograma de retenção de dados. Neste caso, a política de retenção de dados determina através do cronograma por quanto tempo devemos manter os documentos de acordo com a base legal determinada pela LGPD (Lei Geral de Proteção de Dados – 13.709/18), aplicáveis à sua organização.</p>
+<p>Esta Política aplica-se a todos profissionais ou prestadores de serviços da empresa que possam recolher, processar ou ter acesso a dados pessoais.</p>
+<p>É responsabilidade de todos se familiarizarem com esta Política a fim de garantir o seu cumprimento adequado. Esta política aplica-se a todas as informações usadas na empresa. Exemplos de documentos incluídos:</p>
+<ul>
+<li>Documentos digitais;</li>
+<li>Documentos impressos;</li>
+<li>Endereços Eletrônicos;</li>
+<li>Imagens, Vídeo e áudio.</li>
+</ul>
+<p>Nossa Política e processos de retenção de dados cumprem integralmente os artigos 15 e 16 da Lei nº 13.709/18.</p>
+<p>Na prática, isso significa que não manteremos os dados pessoais por mais tempo do que o necessário para requisitos operacionais. Por quanto tempo mantemos seus dados dependerá da finalização do serviço prestado.</p>
+<p>Analisaremos regularmente aqueles que não possuem mais nenhuma atividade pendente ou contrato ativo após 90 dias do término do tratamento dos dados pessoais, ou seja, quando houver a finalização do serviço contratado e, quando não houver motivos para interesses legítimos, excluiremos todos os dados pessoais dos titulares.</p>
+<p>No caso de currículos os dados pessoais serão tratados para a finalidade única e exclusiva de realizar as ações de avaliação e seleção sendo descartados de nosso banco de dados após o período de 12 (doze) meses, eliminado na sua totalidade, em caso de não contratação do candidato (titular dos dados pessoais).</p>
+<p>Quanto aos requerimentos dos titulares realizados mediante formulário de solicitações em nosso site, as informações de identificação serão excluídas 7(sete) dias após o envio da resposta. Fica ressalvado que os registros das solicitações permanecerão pelo prazo de 5 (cinco) anos, momento no qual prescreve o direito à eventual reparação de danos. Para mais informações, vide nossa política de resposta ao titular de dados.</p>
+<h4>Regras de Retenção</h4>
+<p>No caso de qualquer categoria de documentos não especificamente definidos em outra parte desta Política e a menos que exigido de outra forma pela lei aplicável, o período de retenção exigido para esse documento será relativo ao curso do serviço contratado.</p>
+<p>Conforme prevê o artigo 16 da Lei Geral de Proteção de Dados:</p>
+<p>Art. 16. Os dados pessoais serão eliminados após o término de seu tratamento, no âmbito e nos limites técnicos das atividades, autorizada a conservação para as seguintes finalidades:</p>
+<ul>
+<li>I – cumprimento de obrigação legal ou regulatória pelo controlador;</li>
+<li>II – estudo por órgão de pesquisa, garantida, sempre que possível, a anonimização dos dados pessoais;</li>
+<li>III – transferência a terceiro, desde que respeitados os requisitos de tratamento de dados dispostos nesta Lei; ou</li>
+<li>IV – uso exclusivo do controlador, vedado seu acesso por terceiro, e desde que anonimizados os dados.</li>
+</ul>
+<h4>Destruição de Dados</h4>
+<p>A FITASSUL, assume o compromisso de regularmente rever todos os dados, sejam eles mantidos eletronicamente ou em papel, para decidir eliminar ou excluir quaisquer dados, uma vez que a finalidade para a qual esses documentos foram criados já não é mais relevante.</p>
+<p>A responsabilidade geral pela destruição de dados é do Encarregado de Proteção de Dados.</p>
+<p>Uma vez tomada a decisão de eliminar, os dados devem ser excluídos, triturados ou destruídos tendo em atenção se é papel ou em formato eletrônico dependendo da sua forma e tendo em conta sempre o grau equivalente ao seu valor para os outros e o seu nível de confidencialidade. O método de destruição varia e depende da natureza do documento.</p>
+<p>O Encarregado, deve documentar e aprovar totalmente o processo de destruição.</p>
+<p>Alguns dados pessoais são retidos após o término do contrato de trabalho, estágio ou contrato temporário para cumprimento dos períodos legais de armazenamento definidos pela legislação trabalhista ou tributária.</p>
+<h4>Destruição de Documentos e Calendarização da Rotina de Destruição</h4>
+<p>Os dados pessoais dos titulares de toda natureza que podem ser regularmente destruídos a partir de 90 dias do término do serviço contratado, a menos que sujeitos a uma investigação legal ou regulatória em andamento, são os seguintes:</p>
+<ul>
+<li>Documentação pessoal, profissional e bancária (se houver) do titular dos dados;</li>
+<li>Transmissão de documentos, tais como cartas, mensagens de correio eletrônico ou postal;</li>
+<li>Mensagens eletrônicas (E-mail, WhatsApp e demais ferramentas eletrônicas);</li>
+<li>Extratos de bancos de dados e arquivos diários;</li>
+<li>Entre outros.</li>
+</ul>
+<p>Em todos os casos, a eliminação encontra-se sempre sujeita a quaisquer requisitos que possam existir no contexto de um litígio.</p>
+<h4>Como entrar em contato conosco</h4>
+<p>Se você tiver alguma dúvida sobre como suas informações são tratadas e descartadas, ou para nos informar suas preferências, entre em contato com nosso encarregada em proteção de dados (“DPO”) Mariana Rodrigues de Castro através do e-mail: <a href="mailto:lgpd@fitassul.com.br">lgpd@fitassul.com.br</a> ou por meio de formulário de solicitação de titulares através de nosso site.</p>
+<p>Nos reservamos ao direito de alterar ou atualizar esta Política a qualquer tempo.</p>
+<p>A versão mais recente desta política data de Agosto de 2022 e está acessível em no endereço: www.fitassul.com.br</p></section>
+    <section class="lg-pane" data-pane="resposta"><h3 class="lg-t">Política de Resposta ao Titular de Dados Pessoais</h3><h4>1. Finalidade</h4>
+<p>Esta política tem como objetivo orientar o titular de dados pessoais no exercício de seus direitos, especialmente no que diz respeito às solicitações sobre dados pessoais à FITASSUL.</p>
+<p>Cabe dizer que as referidas solicitações compreendem, mas não se limitam a:</p>
+<ul>
+<li>Solicitação de confirmação da existência de tratamento;</li>
+<li>Solicitação de acesso aos dados;</li>
+<li>Solicitação de correção de dados incompletos, inexatos ou desatualizados;</li>
+<li>Solicitação de bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com a lei;</li>
+<li>Solicitação de eliminação dos dados pessoais tratados com o consentimento do titular e revogação do consentimento;</li>
+<li>Solicitação de portabilidade dos dados;</li>
+<li>Solicitação de informação das entidades públicas e privadas com as quais a FITASSUL realizou uso compartilhado de dados e solicitações diversas.</li>
+</ul>
+<p>Toda solicitação realizada à FITASSUL com base nessa política, em que ocorra sua atuação como. Controladora de dados, será gratuita e facilitada, respeitando sempre os direitos dos titulares de dados pessoais.</p>
+<h4>2. Abrangência</h4>
+<p>Toda pessoa natural tem o direito de ser informada sobre o tratamento de seus dados pessoais, nesse sentido, essa política possui abrangência a todo aquele indivíduo submetido à Lei Geral de Proteção de Dados Pessoais (LGPD), Lei nº 13.709, de 14 de agosto de 2018, independentemente de possuir seu dado tratado pela FITASSUL.</p>
+<p>Vale dizer que esta política tem efeitos nos casos em que a atuação da FITASSUL se demonstrar como Controladora de dados, de modo que todos os direitos previstos e elencados serão analisados, ainda que ilegítimos ou despropositados, para, a partir disso, atendidos caso ocorra previsão em lei.</p>
+<p>Nas situações em que se demonstrar evidenciada a atuação da FITASSUL como Operadora, nos comprometemos, tão somente, a direcionar nossos melhores esforços para levar ao conhecimento da Controladora a solicitação efetuada, como sinal de boas práticas.</p>
+<h4>3. Forma de contato</h4>
+<p>A FITASSUL disponibiliza o contato direto pelo e-mail: <a href="mailto:lgpd@fitassul.com.br">lgpd@fitassul.com.br</a>, que empreenderá todos os esforços para atender tais pedidos no menor espaço de tempo possível, respeitando o prazo previsto em lei.</p>
+<p>No mais, a FITASSUL se preserva no direito de não atender solicitações que se mostrem infundadas, excessivas, ilegais, que por sua vez envolveriam um esforço desproporcional para atendimento, implique em divulgação e exposição de segredos comercial e industrial da FITASSUL ou quando houver qualquer risco de violação de dados pessoais, sendo que nestas situações de recusa a FITASSUL apresentará sua justificativa fundamentada diante da impossibilidade de atendimento.</p>
+<h4>4. Forma de contagem de prazo</h4>
+<p>Para efeitos da contagem de qualquer prazo em dias indicados nessa Política, computar-se-ão somente os dias úteis vigentes na cidade de Itajubá-MG, que serão contados excluindo o dia do começo e incluindo o dia do vencimento.</p>
+<h4>5. Quem pode fazer solicitações</h4>
+<p>Toda pessoa natural poderá entrar em contato com a FITASSUL para apresentar solicitações pertinentes aos seus próprios dados pessoais.</p>
+<p>Você também pode preferir que um terceiro (por exemplo, um parente, amigo ou advogado) faça uma solicitação em seu nome. Nessa hipótese, como forma de segurança de seus dados pessoais, o terceiro deverá apresentar instrumento de procuração com a finalidade específica da solicitação apresentada. Se não houver evidências de que terceiros estejam autorizados a agir em seu nome, a FITASSUL não atenderá a solicitação.</p>
+<h4>6. Autenticação do solicitante</h4>
+<p>Para evitar que dados pessoais de um indivíduo sejam enviados para outro, acidentalmente ou como resultado de fraude, a FITASSUL pode necessitar fazer a sua validação, seja você o titular dos dados ou terceiro com poderes de representação do titular.</p>
+<p>Este nível de segurança busca afastar possíveis danos que a divulgação inadequada das informações que poderiam causar danos ao titular dos dados pessoais.</p>
+<h4>7. Solicitação de confirmação da existência de tratamento</h4>
+<p>Você pode apenas desejar ter conhecimento se a FITASSUL realiza o tratamento de seus dados pessoais. Mediante a solicitação de confirmação da existência de tratamento, retornaremos informando se realizamos ou não o tratamento de seus dados pessoais, reafirmando nosso compromisso com a transparência, sem qualquer confirmação ou envio de conteúdo.</p>
+<p class="prazo">Prazo de retorno: 5 (cinco) dias.</p>
+<h4>8. No caso de inexistência de tratamento de dados pessoais na Fitassul</h4>
+<p>Feita a solicitação e constatado que a FITASSUL não realiza tratamento de seus dados pessoais, a FITASSUL responderá seu questionamento e eliminará os dados pessoais enviados que instruíram a solicitação realizada, no prazo máximo de 3 (três) dias contatos a partir do envio da resposta.</p>
+<p>Caso você tenha conhecimento que anteriormente seus dados pessoais foram tratados pela FITASSUL mas recebeu uma resposta de inexistência de dados armazenados em nossos sistemas, alertamos que pode ter ocorrido o término do tratamento de seus dados pessoais, situação em que eliminamos seus dados pessoais ou anonimizamos de maneira que seja impossível identificá-lo, não sendo mais considerado um dado pessoal. Nestas hipóteses, como não mantemos qualquer registro de seus dados, por força da lei, responderemos que não realizamos tratamento de seus dados pessoais.</p>
+<p>Caso você deseje realizar uma nova solicitação, deverá dar início a nova etapa de autenticação, pois seus dados pessoais de solicitação não serão armazenados em nossos bancos de dados.</p>
+<h4>9. Solicitação de acesso aos dados</h4>
+<p>Mediante solicitação de acesso aos dados pessoais, nós exibiremos todos seus dados pessoais que realizamos tratamento.</p>
+<p>Sendo identificado o tratamento de seus dados pessoais, nós disponibilizaremos acesso de verificação pelo prazo de 5 (cinco) dias, podendo selecionar a opção de validação dos dados, caso estejam corretos e completos; ou correção dos dados caso observe alguma necessidade de retificação, complementação ou atualização.</p>
+<p>Caso não identifiquemos o tratamento de seus dados pessoais, retornaremos com a informação negativa, de acordo com o tópico 8 acima.</p>
+<p class="prazo">Prazo de retorno: 5 (cinco) dias.</p>
+<h4>10. Solicitação de correção de dados incompletos, inexatos ou desatualizados</h4>
+<p>Após acesso aos seus dados pessoais, você poderá realizar solicitação de correção de dados incompletos, inexatos ou desatualizados. Nesta solicitação você poderá nos informar quais dados deseja alterar, com base nos dados que possuímos tratamento.</p>
+<p>Esperamos que compreenda que desenvolvemos nossas atividades com a limitação do tratamento ao mínimo necessário, com abrangência apenas dos dados pertinentes, proporcionais e não excessivos, ou seja, você não poderá solicitar complementações de tipo de dados além daqueles que consideremos necessários para finalidades do tratamento.</p>
+<p>Caso tenhamos alguma dúvida diante a solicitação de alteração de seus dados, poderemos solicitar que envie digitalizado o documento que contenha o dado que deseja alterar, como forma de validação da informação, preservando assim a qualidade dos seus dados.</p>
+<p class="prazo">Prazo de retorno: 10 (dez) dias.</p>
+<h4>11. Solicitação de eliminação ou exclusão de seus dados pessoais</h4>
+<p>Em algumas hipóteses, você tem o direito de requerer a eliminação ou exclusão de seus dados pessoais, quando tratados sob o seu consentimento. Observe que este não é um direito absoluto, pois podemos ter razões legais ou legítimas para reter seus dados pessoais.</p>
+<p class="prazo">Prazo de retorno: 10 (dez) dias.</p>
+<h4>12. Solicitação de revogação de consentimento</h4>
+<p>Quando você usar nosso site para solicitar informações sobre nossos produtos ou serviços, cadastrar se para receber informativos ou eventos, responder a pesquisas ou comunicações de marketing ou, ainda, usar nosso site para se candidatar a um emprego, você pode revogar o consentimento para o tratamento de seus dados nos casos em que o referido tratamento for baseado no consentimento.</p>
+<p>A retirada do consentimento não afeta a legalidade do tratamento baseado no consentimento antes da respectiva retirada.</p>
+<p class="prazo">Prazo de retorno: 7 (sete) dias.</p>
+<h4>13. Solicitação de informação das entidades públicas e privadas com as quais a Fitassul realizou o uso compartilhado de dados pessoais</h4>
+<p>Você poderá solicitar informações das entidades públicas e privadas com as quais FITASSUL realizou uso compartilhado de dados, sendo por nós respondido quais dados pessoais realizou-se o uso compartilhado e com quais entidades.</p>
+<p class="prazo">Prazo de retorno: 20 (vinte) dias.</p>
+<h4>15. Solicitações diversas</h4>
+<p>Além das solicitações elencadas acima, você também poderá entrar em contato conosco para apresentação de solicitações não previstas nessa política. Diante desta situação, analisaremos seu pedido e a melhor forma de atendê-lo, caso não exista nenhuma vedação que fundamente nossa justa recusa.</p>
+<p>Considerando a impossibilidade de prevermos aquilo que irá nos solicitar, não podemos estimar o prazo de resposta, pois dependerá de avaliação do esforço necessário. Contudo, nos comprometemos em retornarmos sua solicitação no menor espaço de tempo possível, prevendo um limite de 30 (trinta) dias dependendo do tipo de solicitação.</p>
+<p>No mais, lembramos que as solicitações acimas descritas e direcionadas ao Controlador são de exclusiva responsabilidade deste, decorrentes de suas exclusivas análises de legalidade e legitimidade para tratamento de seus dados pessoais, bem como quanto à possibilidade de atendimento da solicitação apresentada.</p>
+<h4>16. Registros de solicitações</h4>
+<p>Toda solicitação que você nos fizer será registrada em nossos arquivos, bem como aquilo que foi atendido ou eventualmente não atendido.</p>
+<p>Este registro de solicitação será armazenado pelo período de cinco anos após o atendimento da solicitação, sendo este o prazo prescricional para pretensão de reparação civil nos termos do inciso Art. 27 da Lei nº 8.078, de 11 de setembro de 1990 (CDC).</p>
+<p>No caso de não realizarmos o tratamento de seus dados pessoais, o registro de solicitação armazenará apenas o dia e horário da solicitação e da resposta.</p>
+<h4>17. Revisões</h4>
+<p>Esta política deve ser revisada com periodicidade anual ou conforme o entendimento e decisão do Comitê Gestor de Proteção de Dados Pessoais, e poderá ser atualizada conforme alterações legislativas ou procedimentais da organização com relação ao tratamento de dados pessoais.</p>
+<p>Por isso, recomendamos que a reveja periodicamente para obter as informações atualizadas acerca de nossa Política de Resposta a Titulares de Dados Pessoais.</p></section>
+    <section class="lg-pane" data-pane="solicitacao"><h3 class="lg-t">Solicitação do titular dos dados</h3><p>Em conformidade com o Art. 18, da Lei no 13.709/2018, Lei Geral de Proteção de Dados, a FITASSUL disponibiliza este formulário para que o titular dos dados exerça o seu direito, de obter do Controlador, informações sobre o tratamento dos dados pessoais, no prazo de 15 (quinze) dias do requerimento do titular. (Art. 19, da LGPD).</p>
+<p>Todas as informações coletadas neste formulário serão utilizadas exclusivamente, para atendimento da solicitação encaminhada pelo Titular dos dados e serão armazenadas até o término do atendimento, sendo posteriormente excluídas conforme diretrizes da nossa política de retenção e descarte de dados. As solicitações serão atendidas no prazo de 15 (quinze) dias, segundo Art. 19, II, da Lei no 13.7909/2018.</p>
+      <form class="lg-form" id="lgForm" novalidate>
+        <label>Tipo de solicitante<select name="tipo" required><option>Titular</option><option>Representante Legal</option></select></label>
+        <label>Vínculo do titular com a empresa<select name="vinculo" required><option>Cliente</option><option>Fornecedor</option><option>Parceiro</option><option>Colaborador</option><option>Prestador de Serviço</option><option>Outro</option></select></label>
+        <label class="full">Tipo de solicitação<select name="solicitacao" required><option>Confirmação da existência do tratamento de dados pessoais</option><option>Acesso aos dados pessoais</option><option>Correção de dados incompletos, inexatos ou desatualizados</option><option>Anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com o disposto na Lei nº 13.709/2018</option><option>Eliminação dos dados tratados com consentimento do usuário, exceto nas hipóteses de guarda legal e outras dispostas na Lei nº 13.709/2018</option><option>Informação das entidades públicas ou privadas com as quais a Fitassul realizou uso compartilhado de dados</option><option>Informação sobre a possibilidade de não fornecer consentimento e sobre as consequências em caso de negativa</option><option>Revogação do consentimento, se o uso de seus dados for baseado em consentimento</option></select></label>
+        <label class="full">Nome completo do titular<input name="nome" required autocomplete="name"></label>
+        <label>E-mail do titular<input name="email" type="email" required autocomplete="email"></label>
+        <label>Telefone do titular<input name="telefone" type="tel" required autocomplete="tel"></label>
+        <label class="full">Mensagem<textarea name="mensagem" rows="4"></textarea></label>
+        <p class="lg-err full" id="lgErr" role="alert"></p>
+        <button class="btn full" type="submit">Enviar solicitação por e-mail</button>
+        <p class="lg-note full" id="lgOk" hidden>Seu programa de e-mail abriu com a solicitação pronta para <b>lgpd@fitassul.com.br</b>. É só enviar. Se ele não abriu, mande os dados para esse endereço.</p>
+      </form>
+    </section>
+  </div>
+</dialog>
+<script>
+(function(){
+  const lg=document.getElementById('lgpd'), ck=document.getElementById('cookie');
+  document.querySelectorAll('[data-lgpd]').forEach(b=>b.addEventListener('click',e=>{ e.preventDefault(); if(lg.showModal) lg.showModal(); else lg.setAttribute('open',''); }));
+  document.getElementById('lgpdX').addEventListener('click',()=>lg.close());
+  lg.addEventListener('click',e=>{ if(e.target===lg) lg.close(); });
+  let ok=false; try{ ok=localStorage.getItem('fitassul-cookies')==='ok'; }catch(_){}
+  if(!ok) setTimeout(()=>ck.classList.add('on'),1600);
+  document.getElementById('cookieOk').addEventListener('click',()=>{ ck.classList.remove('on'); try{ localStorage.setItem('fitassul-cookies','ok'); }catch(_){} });
+})();
+</script>
+<script>
+(function(){
+  const lg=document.getElementById('lgpd'); if(!lg) return;
+  const tabs=[...lg.querySelectorAll('[data-tab]')], panes=[...lg.querySelectorAll('[data-pane]')], body=lg.querySelector('.lg-body');
+  function go(k){ tabs.forEach(t=>t.setAttribute('aria-selected',t.dataset.tab===k)); panes.forEach(p=>p.classList.toggle('on',p.dataset.pane===k)); body.scrollTop=0; const t=tabs.find(t=>t.dataset.tab===k); if(t) t.scrollIntoView({block:'nearest',inline:'nearest'}); }
+  tabs.forEach(t=>t.addEventListener('click',()=>go(t.dataset.tab)));
+  lg.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));
+  document.querySelectorAll('[data-lgpd]').forEach(b=>b.addEventListener('click',e=>{ e.preventDefault(); go(b.dataset.lgpdTab||'resumo'); }));
+  const f=document.getElementById('lgForm'), err=document.getElementById('lgErr'), ok=document.getElementById('lgOk');
+  f.addEventListener('submit',e=>{
+    e.preventDefault(); err.textContent=''; ok.hidden=true;
+    const d=Object.fromEntries(new FormData(f));
+    if(!d.nome.trim()) return err.textContent='Preencha o nome completo do titular.';
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)) return err.textContent='Informe um e-mail válido para receber a resposta.';
+    if(d.telefone.replace(/\D/g,'').length<10) return err.textContent='Informe um telefone com DDD.';
+    const txt=`Solicitação do titular dos dados (LGPD)\n\nTipo de solicitante: ${d.tipo}\nVínculo com a empresa: ${d.vinculo}\nTipo de solicitação: ${d.solicitacao}\n\nNome completo: ${d.nome}\nE-mail: ${d.email}\nTelefone: ${d.telefone}\n\nMensagem:\n${d.mensagem||'(sem mensagem)'}`;
+    location.href='mailto:lgpd@fitassul.com.br?subject='+encodeURIComponent('Solicitação do titular dos dados – '+d.solicitacao.slice(0,60))+'&body='+encodeURIComponent(txt);
+    ok.hidden=false;
+  });
+})();
+</script>
+<script>
+(function(){ const w=document.getElementById('soc'), b=document.getElementById('socAt'); if(!w) return;
+  const set=o=>{ w.classList.toggle('open',o); b.setAttribute('aria-expanded',o); };
+  b.addEventListener('click',e=>{ e.stopPropagation(); set(!w.classList.contains('open')); });
+  document.addEventListener('click',e=>{ if(!w.contains(e.target)) set(false); });
+  document.addEventListener('keydown',e=>{ if(e.key==='Escape') set(false); });
+  if(window.matchMedia('(max-width:560px)').matches){
+    const show=()=>{ const on=scrollY>320; w.classList.toggle('away',!on); if(!on) set(false); };
+    show(); addEventListener('scroll',show,{passive:true});
+  }
+})();
+</script>
+<script>
+(function(){ var q=document.getElementById('q-bigsearch');
+  if(q && window.matchMedia('(max-width:560px)').matches) q.placeholder='O que você procura?';
+})();
+</script>
+<script>
+(function(){
+  const tip=document.getElementById('wkTip'), art=document.querySelector('.sh-art'); if(!tip||!art) return;
+  const hs=[...art.querySelectorAll('.hs')]; let i=0, auto=true;
+  const show=a=>{ const r=a.getBoundingClientRect(), b=art.getBoundingClientRect();
+    tip.textContent=a.dataset.label; tip.style.left=(r.left+r.width/2-b.left)+'px'; tip.style.top=(r.top-b.top)+'px'; tip.classList.add('on'); };
+  const hide=()=>tip.classList.remove('on');
+  hs.forEach(a=>{ ['pointerenter','focus'].forEach(e=>a.addEventListener(e,()=>{auto=false;hs.forEach(x=>x.classList.remove('hint'));show(a);}));
+                  ['pointerleave','blur'].forEach(e=>a.addEventListener(e,hide)); });
+  setInterval(()=>{ if(!auto||!hs.length) return; hs.forEach(x=>x.classList.remove('hint')); hs[i%hs.length].classList.add('hint'); i++; },1700);
+  setTimeout(()=>{ if(auto&&hs.length) hs[0].classList.add('hint'); },800);
+})();
+</script>
+
+<dialog class="dx" id="dx" aria-labelledby="dxT">
+  <button type="button" class="dx-x" id="dxX" aria-label="Fechar">&times;</button>
+  <div class="dx-bar"><i id="dxBar"></i></div>
+  <form id="dxF" novalidate>
+    <span class="tagline" id="dxStep">Pergunta 1 de 4</span>
+    <h3 id="dxT">Diagnóstico de EPI em 1 minuto</h3>
+
+    <fieldset class="dx-s on" data-s="1">
+      <legend>Quantas pessoas usam EPI na sua operação?</legend>
+      <div class="dx-opts">
+        <label><input type="radio" name="porte" value="até 20 pessoas" required><span>Até 20</span></label>
+        <label><input type="radio" name="porte" value="de 21 a 100 pessoas"><span>21 a 100</span></label>
+        <label><input type="radio" name="porte" value="de 101 a 300 pessoas"><span>101 a 300</span></label>
+        <label><input type="radio" name="porte" value="mais de 300 pessoas"><span>Mais de 300</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="dx-s" data-s="2">
+      <legend>O que mais atrapalha hoje?</legend>
+      <div class="dx-opts col">
+        <label><input type="radio" name="dor" value="falta EPI na hora que o colaborador precisa" data-k="falta" required><span>Falta EPI na hora</span></label>
+        <label><input type="radio" name="dor" value="o tempo gasto com cotação e compra" data-k="cotacao"><span>Tempo com cotação e compra</span></label>
+        <label><input type="radio" name="dor" value="controle, ficha de EPI e auditoria" data-k="ficha"><span>Controle, ficha e auditoria</span></label>
+        <label><input type="radio" name="dor" value="estoque parado e capital preso" data-k="estoque"><span>Estoque parado</span></label>
+        <label><input type="radio" name="dor" value="preço do EPI" data-k="preco"><span>Preço do EPI</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="dx-s" data-s="3">
+      <legend>Como vocês compram EPI hoje?</legend>
+      <div class="dx-opts col">
+        <label><input type="radio" name="compra" value="cotação a cada pedido" required><span>Cotação a cada pedido</span></label>
+        <label><input type="radio" name="compra" value="contrato com um fornecedor"><span>Contrato com um fornecedor</span></label>
+        <label><input type="radio" name="compra" value="vários fornecedores ao mesmo tempo"><span>Vários fornecedores</span></label>
+        <label><input type="radio" name="compra" value="ainda não sabe dizer"><span>Não sei dizer</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="dx-s" data-s="4">
+      <legend>Para a Fitassul te chamar pelo nome</legend>
+      <div class="dx-row">
+        <label>Seu nome<input name="nome" autocomplete="name" required></label>
+        <label>Empresa<input name="empresa" autocomplete="organization" required></label>
+      </div>
+      <label>Cidade <small>(opcional)</small><input name="cidade" autocomplete="address-level2"></label>
+    </fieldset>
+
+    <div class="dx-s dx-end" data-s="5">
+      <div class="dx-read"><i aria-hidden="true">✓</i><p id="dxRead"></p></div>
+      <p class="dx-note">Nada é enviado sozinho. O botão abre o WhatsApp da Fitassul com essa mensagem já escrita, e você decide se envia.</p>
+    </div>
+
+    <p class="dx-err" id="dxErr" role="alert" hidden>Escolha uma opção para continuar.</p>
+    <div class="dx-nav">
+      <button type="button" class="btn navy sm" id="dxBack" hidden>Voltar</button>
+      <button type="button" class="btn" id="dxNext">Continuar</button>
+      <a class="btn" id="dxGo" hidden target="_blank" rel="noopener">Enviar no WhatsApp</a>
+    </div>
+  </form>
+</dialog>
+<script>
+(function(){
+  var d=document.getElementById('dx'); if(!d) return;
+  var f=document.getElementById('dxF'), steps=[].slice.call(d.querySelectorAll('.dx-s')),
+      bar=document.getElementById('dxBar'), lab=document.getElementById('dxStep'),
+      next=document.getElementById('dxNext'), back=document.getElementById('dxBack'),
+      go=document.getElementById('dxGo'), err=document.getElementById('dxErr'), read=document.getElementById('dxRead'), i=0;
+  var TXT={falta:'o gargalo está na disponibilidade: o EPI não está no ponto de uso quando o colaborador precisa. É exatamente o que a loja dentro da planta e as vending machines resolvem.',
+           cotacao:'o gargalo está no processo de compra. Cada cotação consome horas do seu time, e esse custo não aparece no preço do EPI.',
+           ficha:'o gargalo está no controle. Entrega registrada com nome, CA e data deixa a ficha de EPI pronta para auditoria e para a fiscalização da NR-6.',
+           estoque:'o gargalo está no capital parado. No modelo In Company o EPI é da Fitassul até sair para o colaborador.',
+           preco:'vale comparar o custo total, não só o preço da peça: deslocamento, cotação, recebimento, estoque e troca antes da hora pesam mais que o item.'};
+  function show(n){
+    i=n; steps.forEach(function(s,k){ s.classList.toggle('on',k===n); });
+    bar.style.width=((n+1)/steps.length*100)+'%';
+    lab.textContent = n<4 ? ('Pergunta '+(n+1)+' de 4') : 'Pronto';
+    back.hidden = n===0; next.hidden = n>=4; go.hidden = n<4; err.hidden=true;
+    if(n===4) build();
+  }
+  function val(name){ var el=f.elements[name]; return el && el.value ? el.value : ''; }
+  function build(){
+    var k=(f.querySelector('input[name=dor]:checked')||{}).dataset, key=k?k.k:'';
+    read.textContent='Pelo que você marcou, '+(TXT[key]||'dá para reduzir o custo total da sua operação de EPI.');
+    var m='Olá! Fiz o diagnóstico de EPI no site da Fitassul.\n\n'+
+      'Nome: '+val('nome')+'\nEmpresa: '+val('empresa')+(val('cidade')?'\nCidade: '+val('cidade'):'')+
+      '\n\nUsam EPI: '+val('porte')+'\nMaior dificuldade: '+val('dor')+'\nCompram hoje: '+val('compra')+
+      '\n\nQueria entender como o Fitassul In Company funcionaria aqui.';
+    go.href='https://wa.me/5535999561060?text='+encodeURIComponent(m);
+  }
+  function ok(){
+    if(i===3){ var n=val('nome').trim(), e=val('empresa').trim();
+      if(!n||!e){ err.textContent='Preencha seu nome e a empresa.'; err.hidden=false; return false; } return true; }
+    var names=['porte','dor','compra'];
+    if(!f.querySelector('input[name='+names[i]+']:checked')){ err.textContent='Escolha uma opção para continuar.'; err.hidden=false; return false; }
+    return true;
+  }
+  next.addEventListener('click',function(){ if(ok()){ show(i+1); if(window.fitTrack) fitTrack('diagnostico_passo',{passo:i+1}); } });
+  back.addEventListener('click',function(){ show(Math.max(0,i-1)); });
+  go.addEventListener('click',function(){ if(window.fitTrack) fitTrack('diagnostico_concluido',{empresa:val('empresa')}); });
+  d.addEventListener('click',function(e){ if(e.target===d) d.close(); });
+  document.getElementById('dxX').addEventListener('click',function(){ d.close(); });
+  f.addEventListener('submit',function(e){ e.preventDefault(); });
+  function open(){ show(0); if(typeof d.showModal==='function') d.showModal(); else d.setAttribute('open',''); if(window.fitTrack) fitTrack('diagnostico_aberto',{}); }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('[href$="#diagnostico"],[href="#diagnostico"],[data-dx]');
+    if(a){ e.preventDefault(); open(); }
+  });
+})();
+</script>
+<script>
+(function(){
+  var GA='G-XXXXXXXXXX';
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments);}
+  window.fitTrack=function(name,params){ try{ dataLayer.push(Object.assign({event:name},params||{})); if(window.gtag) gtag('event',name,params||{}); }catch(e){} };
+  function load(){
+    if(GA.indexOf('X')>-1||window.__gaOn) return; window.__gaOn=true;
+    var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id='+GA;
+    document.head.appendChild(s); window.gtag=gtag; gtag('js',new Date()); gtag('config',GA,{anonymize_ip:true});
+  }
+  try{ if(localStorage.getItem('fit_cookie')==='ok') load(); }catch(e){}
+  var ok=document.getElementById('cookieOk');
+  if(ok) ok.addEventListener('click',function(){ try{localStorage.setItem('fit_cookie','ok');}catch(e){} load(); });
+
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a[href]'); if(!a) return; var h=a.getAttribute('href')||'';
+    var txt=(a.dataset.label||a.textContent||'').trim().slice(0,60);
+    if(h.indexOf('shop.fitassul.com.br')>-1) fitTrack('clique_loja',{categoria:h.split('/').pop()||'home',origem:txt});
+    else if(h.indexOf('busca.php')>-1) fitTrack('busca_loja',{});
+    else if(h.indexOf('redirect_cart')>-1) fitTrack('clique_carrinho',{});
+    else if(h.indexOf('my-account')>-1||h.indexOf('/cadastro')>-1) fitTrack('clique_conta',{});
+    else if(h.indexOf('wa.me')>-1) fitTrack('clique_whatsapp',{origem:txt});
+    else if(h.indexOf('tel:')===0) fitTrack('clique_telefone',{numero:h.replace('tel:','')});
+    else if(h.indexOf('mailto:')===0) fitTrack('clique_email',{});
+  },true);
+  var cf=document.getElementById('form');
+  if(cf) cf.addEventListener('submit',function(){ fitTrack('mensagem_whatsapp',{assunto:(cf.elements.assunto||{}).value||''}); });
+})();
+</script>
+</body>
+</html>

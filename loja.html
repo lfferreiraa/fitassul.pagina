@@ -776,6 +776,21 @@ form.hsearch::before,form.bigsearch::before{content:none}
 @media (max-width:520px){.dx-row{grid-template-columns:1fr}}
 @media (max-width:430px){.dx-nav{flex-direction:column-reverse}.dx-nav .btn{width:100%;flex:none;min-width:0}}
 @media (prefers-reduced-motion:reduce){.dx-s.on{animation:none}.dx-bar i{transition:none}}
+/* faixa branca das redes */
+.socbar{background:#fff;padding:clamp(34px,4vw,56px) var(--pad);display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:clamp(16px,2.4vw,40px);border-top:1px solid #ececea}
+.socbar-t{font-family:var(--display);font-weight:800;font-size:clamp(20px,2vw,32px);color:#161616;letter-spacing:-.005em;margin:0}
+.socbar-b{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.sb-i{display:inline-flex;align-items:center;gap:9px;padding:11px 18px 11px 14px;border-radius:999px;border:1.5px solid #e2e2df;background:#fff;color:#161616;font-weight:650;font-size:15px;text-decoration:none;transition:background .25s,border-color .25s,color .25s,transform .25s var(--ease)}
+.sb-i svg{width:21px;height:21px;flex:none}
+.sb-i:hover{transform:translateY(-2px);color:#fff}
+.sb-i.ig:hover{background:#c1358a;border-color:#c1358a}
+.sb-i.li:hover{background:#0a66c2;border-color:#0a66c2}
+.sb-i.fb:hover{background:#1877f2;border-color:#1877f2}
+.sb-i.whats:hover{background:#1faa54;border-color:#1faa54}
+@media (max-width:620px){.socbar{flex-direction:column;gap:18px;text-align:center}.socbar-b{width:100%}.sb-i{flex:1 1 44%;justify-content:center;padding:12px 10px}}
+/* o @ flutuante some quando o rodape aparece */
+.soc.hide,.wa.hide{opacity:0;pointer-events:none;transform:translateY(14px)}
+.soc,.wa{transition:opacity .3s var(--ease),transform .35s var(--ease)}
 </style>
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="author" content="Fitassul">
@@ -1200,6 +1215,7 @@ form.hsearch::before,form.bigsearch::before{content:none}
 </section>
 </main>
 
+<section class="socbar" aria-label="Redes sociais da Fitassul"><p class="socbar-t">Nos acompanhe também nas redes sociais:</p><div class="socbar-b"><a class="sb-i ig" href="https://www.instagram.com/fitassul/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg>Instagram</a><a class="sb-i li" href="https://www.linkedin.com/company/81326015/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg>LinkedIn</a><a class="sb-i fb" href="https://www.facebook.com/fitassul" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.2c-.3 0-1.3-.2-2.5-.2-2.5 0-4.2 1.5-4.2 4.3v2.2H7.5V12h2.8v10h3.7V12h2.8l.4-3.5z"/></svg>Facebook</a><a class="sb-i whats" href="https://wa.me/5535999561060" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm7.4 18.2c-.3.9-1.8 1.7-2.5 1.8-.6.1-1.4.1-2.3-.1-.5-.2-1.2-.4-2.1-.8-3.7-1.6-6.1-5.3-6.3-5.6-.2-.2-1.5-2-1.5-3.8s1-2.7 1.3-3.1c.3-.4.7-.5 1-.5h.7c.2 0 .5-.1.8.6l1.1 2.7c.1.2.2.5 0 .7l-.4.6-.5.6c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.8 1.8.3.2.5.1.7-.1l1-1.2c.2-.3.5-.2.8-.1l2.5 1.2c.3.1.6.2.7.4.1.1.1.8-.2 1.7z" transform="scale(0.75)"/></svg>WhatsApp</a></div></section>
 <footer id="contato">
   <div class="foot">
     <div class="foot-brand"><span class="fb"><img src="img/logo.png" alt="Fitassul"></span><p>EPIs e segurança do trabalho desde 1993. Loja em Itajubá (MG) e entrega para todo o Brasil.</p></div>
@@ -1232,7 +1248,7 @@ form.hsearch::before,form.bigsearch::before{content:none}
   <a class="soc-i fb" href="https://www.facebook.com/fitassul" target="_blank" rel="noopener" aria-label="Facebook da Fitassul"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.2c-.3 0-1.3-.2-2.5-.2-2.5 0-4.2 1.5-4.2 4.3v2.2H7.5V12h2.8v10h3.7V12h2.8l.4-3.5z"/></svg></a>
   <button type="button" class="soc-at" id="socAt" aria-expanded="false" aria-controls="soc" aria-label="Redes sociais da Fitassul">@</button>
 </div>
-<a class="wa" href="https://wa.me/5535999561060?text=Ol%C3%A1%21%20Vim%20pela%20loja%20do%20site%20da%20Fitassul%20e%20preciso%20de%20ajuda%20para%20escolher%20o%20produto%20certo." aria-label="Conversar no WhatsApp">
+<a class="wa" id="waFloat" href="https://wa.me/5535999561060?text=Ol%C3%A1%21%20Vim%20pela%20loja%20do%20site%20da%20Fitassul%20e%20preciso%20de%20ajuda%20para%20escolher%20o%20produto%20certo." aria-label="Conversar no WhatsApp">
   <svg viewBox="0 0 32 32" fill="#fff"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 2.1.9 3 1 4 .8.7-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
 </a>
 
@@ -1847,6 +1863,17 @@ form.hsearch::before,form.bigsearch::before{content:none}
   },true);
   var cf=document.getElementById('form');
   if(cf) cf.addEventListener('submit',function(){ fitTrack('mensagem_whatsapp',{assunto:(cf.elements.assunto||{}).value||''}); });
+})();
+</script>
+<script>
+(function(){
+  var f=document.querySelector('footer'), soc=document.getElementById('soc'), wa=document.getElementById('waFloat');
+  if(!f||!('IntersectionObserver' in window)) return;
+  new IntersectionObserver(function(es){
+    var vis=es[0].isIntersecting;
+    [soc,wa].forEach(function(e){ if(e) e.classList.toggle('hide',vis); });
+    if(vis && soc) soc.classList.remove('open');
+  },{rootMargin:'0px 0px -10% 0px'}).observe(f);
 })();
 </script>
 </body>

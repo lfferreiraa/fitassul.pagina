@@ -186,7 +186,7 @@ section.blk{padding:clamp(90px,11vw,170px) var(--pad)}
   transform:translate(-50%,-50%) rotate(-11deg) scale(2.4);opacity:0;transition:transform .28s cubic-bezier(.5,0,.75,0),opacity .15s}
 .stamp small{display:block;font-family:var(--body);font-weight:700;font-size:13px;margin-top:6px;letter-spacing:0}
 .receipt-wrap.stamped .stamp{transform:translate(-50%,-50%) rotate(-11deg) scale(1);opacity:.88}
-.ic-copy h3{font-family:var(--display);font-weight:900;font-size:clamp(40px,4.2vw,72px);line-height:.88}
+.ic-copy h3{font-family:var(--display);font-weight:900;font-size:clamp(28px,2.7vw,46px);line-height:1.02;letter-spacing:-.005em}
 .ic-copy > p{margin-top:18px;font-size:clamp(16px,1.2vw,19px);max-width:48ch}
 .gains{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:36px}
 .gain.g-wide{grid-column:1/-1}
@@ -1078,6 +1078,25 @@ h2.split-in .wi{transform:none}
 .gains{grid-template-columns:repeat(3,minmax(0,1fr))!important}
 @media (max-width:1050px){.gains{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 @media (max-width:720px){.gains{grid-template-columns:minmax(0,1fr)!important}}
+/* ganhos interativos */
+.gn{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(20px,3vw,46px);margin-top:clamp(22px,2.6vw,36px);align-items:stretch}
+.gn-list{display:grid;gap:6px;align-content:start}
+.gn-b{display:flex;align-items:center;gap:14px;width:100%;text-align:left;border:0;background:transparent;cursor:pointer;padding:14px 16px;border-radius:13px;font:650 clamp(15px,1.15vw,17.5px)/1.25 var(--body);color:#5a5a5a;transition:background .28s var(--ease),color .28s,transform .28s var(--ease)}
+.gn-b i{display:grid;place-items:center;width:38px;height:38px;flex:none;border-radius:11px;background:#fff;box-shadow:inset 0 0 0 1px #e6e6e3;transition:background .3s,box-shadow .3s}
+.gn-b i svg{width:19px;height:19px;fill:none;stroke:var(--crimson);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;transition:stroke .3s}
+.gn-b:hover{background:#efefed;color:#161616}
+.gn-b.on{background:var(--navy);color:#fff}
+.gn-b.on i{background:var(--crimson);box-shadow:none}
+.gn-b.on i svg{stroke:#fff}
+.gn-stage{position:relative;background:#fff;border-radius:18px;box-shadow:0 30px 60px -36px rgba(23,23,23,.4),inset 0 0 0 1px #ececea;padding:clamp(28px,3.2vw,52px);display:grid;align-content:center;overflow:hidden;min-height:clamp(260px,26vw,340px)}
+.gn-bar{position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--crimson)}
+.gn-p{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(14px);pointer-events:none;transition:opacity .38s var(--ease),transform .5s var(--ease),visibility 0s linear .38s}
+.gn-p.on{opacity:1;visibility:visible;transform:none;pointer-events:auto;transition:opacity .38s var(--ease),transform .5s var(--ease),visibility 0s}
+.gn-ic{display:grid;place-items:center;width:58px;height:58px;border-radius:16px;background:#fdecf1;margin-bottom:20px}
+.gn-ic svg{width:28px;height:28px;fill:none;stroke:var(--crimson);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.gn-p h4{font-family:var(--display);font-weight:850;font-size:clamp(26px,2.5vw,42px);line-height:1;letter-spacing:-.005em;text-wrap:balance}
+.gn-p p{margin-top:14px;font-size:clamp(15.5px,1.2vw,19px);line-height:1.5;color:var(--muted);max-width:42ch}
+@media (max-width:900px){.gn{grid-template-columns:minmax(0,1fr);gap:14px}.gn-stage{min-height:0;padding:26px 22px}.gn-b{padding:12px 13px;gap:11px}.gn-b i{width:34px;height:34px}}
 /* ================= iceberg de custos ================= */
 .icesec{position:relative;height:auto;background:#060606;--wl:.62}
 .ice-pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#fff}
@@ -1360,7 +1379,7 @@ body.sub #main>section.contact:first-child{padding-top:clamp(130px,13vw,190px)}
           <h3>Em grandes volumes de consumo de EPIs, o BID otimiza apenas o preço, enquanto o modelo In Company atua na cadeia completa de gestão do EPI.</h3>
           <p>EPIs já têm preços competitivos. O ganho que ninguém explora está na gestão. Com produtos a preço de mercado e gestão de toda a cadeia, a economia passa a ser recorrente, não pontual.</p>
         </div>
-        <div class="gains-h reveal"><span class="tagline">O que a sua planta ganha com o Fitassul In Company</span></div><div class="gains reveal"><div class="gain g-box" style="--i:0"><i class="gk" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></i><h4>Redução do capital imobilizado</h4><p>Estoque sob gestão da Fitassul, minimizando perdas, extravios e vencimentos.</p><span class="garrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></div><div class="gain g-loop" style="--i:1"><i class="gk" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.5-5.8"/><path d="M20 4v5h-5"/></svg></i><h4>Mais produtividade operacional</h4><p>EPIs disponíveis na hora e no local certo, reduzindo deslocamentos, filas, esperas e interrupções na produção.</p><span class="garrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></div><div class="gain g-doc" style="--i:2"><i class="gk" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></svg></i><h4>Simplificação dos processos administrativos</h4><p>Reposição automática e faturamento consolidado, reduzindo cotações, compras emergenciais, recebimentos e processos financeiros.</p><span class="garrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></div><div class="gain g-tag" style="--i:3"><i class="gk" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="11" r="2.4"/><path d="M5.5 17q3.5-3 7 0M15 10h4M15 14h3"/></svg></i><h4>Controle e rastreabilidade</h4><p>Registro digital das entregas de EPIs por colaborador, centro de custo ou área, com histórico de movimentações e ficha digital de EPIs.</p><span class="garrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></div><div class="gain g-chart" style="--i:4"><i class="gk" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21h18"/><rect class="b1" x="5" y="11" width="3.6" height="7" rx="1"/><rect class="b2" x="10.2" y="7" width="3.6" height="11" rx="1"/><rect class="b3" x="15.4" y="13" width="3.6" height="5" rx="1"/></svg></i><h4>Inteligência na gestão de consumo</h4><p>Indicadores e relatórios gerenciais que permitem identificar desvios, reduzir desperdícios e direcionar ações de melhoria contínua.</p><span class="garrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></div><div class="gain g-spec" style="--i:5"><i class="gk" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 4h6v3H9z"/><path d="M6 6h12v15H6z"/><path d="M9.5 12.5l2 2 3.5-4"/></svg></i><h4>Suporte técnico especializado</h4><p>Acompanhamento técnico, revisão de especificações, testes de campo e avaliação de produtos, buscando a proteção adequada, maior desempenho e melhor custo-benefício.</p><span class="garrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></div><div class="gain g-std g-wide" style="--i:6"><i class="gk" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h10M4 12h16M4 18h7"/><circle cx="18" cy="6" r="2.2"/><circle cx="14" cy="18" r="2.2"/></svg></i><h4>Padronização e racionalização do portfólio</h4><p>Revisão de catálogo, redução de itens redundantes e padronização de EPIs conforme as necessidades da operação.</p><span class="garrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></div></div><div class="ic-cta reveal">
+        <div class="gains-h reveal"><span class="tagline">O que a sua planta ganha com o Fitassul In Company</span></div><div class="gn reveal"><div class="gn-list" role="tablist" aria-label="O que a sua planta ganha"><button type="button" class="gn-b on" data-g="0" role="tab" aria-selected="true"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></i><span>Capital imobilizado</span></button><button type="button" class="gn-b" data-g="1" role="tab" aria-selected="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.5-5.8"/><path d="M20 4v5h-5"/></svg></i><span>Produtividade operacional</span></button><button type="button" class="gn-b" data-g="2" role="tab" aria-selected="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></svg></i><span>Processos administrativos</span></button><button type="button" class="gn-b" data-g="3" role="tab" aria-selected="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="11" r="2.4"/><path d="M5.5 17q3.5-3 7 0M15 10h4M15 14h3"/></svg></i><span>Controle e rastreabilidade</span></button><button type="button" class="gn-b" data-g="4" role="tab" aria-selected="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21h18"/><rect class="b1" x="5" y="11" width="3.6" height="7" rx="1"/><rect class="b2" x="10.2" y="7" width="3.6" height="11" rx="1"/><rect class="b3" x="15.4" y="13" width="3.6" height="5" rx="1"/></svg></i><span>Gestão de consumo</span></button><button type="button" class="gn-b" data-g="5" role="tab" aria-selected="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 4h6v3H9z"/><path d="M6 6h12v15H6z"/><path d="M9.5 12.5l2 2 3.5-4"/></svg></i><span>Suporte técnico</span></button><button type="button" class="gn-b" data-g="6" role="tab" aria-selected="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h10M4 12h16M4 18h7"/><circle cx="18" cy="6" r="2.2"/><circle cx="14" cy="18" r="2.2"/></svg></i><span>Padronização do portfólio</span></button></div><div class="gn-stage"><div class="gn-p on" data-g="0" role="tabpanel"><i class="gn-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></i><h4>Redução do capital imobilizado</h4><p>Estoque sob gestão da Fitassul, minimizando perdas, extravios e vencimentos.</p></div><div class="gn-p" data-g="1" role="tabpanel"><i class="gn-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.5-5.8"/><path d="M20 4v5h-5"/></svg></i><h4>Mais produtividade operacional</h4><p>EPIs disponíveis na hora e no local certo, reduzindo deslocamentos, filas, esperas e interrupções na produção.</p></div><div class="gn-p" data-g="2" role="tabpanel"><i class="gn-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></svg></i><h4>Simplificação dos processos administrativos</h4><p>Reposição automática e faturamento consolidado, reduzindo cotações, compras emergenciais, recebimentos e processos financeiros.</p></div><div class="gn-p" data-g="3" role="tabpanel"><i class="gn-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="11" r="2.4"/><path d="M5.5 17q3.5-3 7 0M15 10h4M15 14h3"/></svg></i><h4>Controle e rastreabilidade</h4><p>Registro digital das entregas de EPIs por colaborador, centro de custo ou área, com histórico de movimentações e ficha digital de EPIs.</p></div><div class="gn-p" data-g="4" role="tabpanel"><i class="gn-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21h18"/><rect class="b1" x="5" y="11" width="3.6" height="7" rx="1"/><rect class="b2" x="10.2" y="7" width="3.6" height="11" rx="1"/><rect class="b3" x="15.4" y="13" width="3.6" height="5" rx="1"/></svg></i><h4>Inteligência na gestão de consumo</h4><p>Indicadores e relatórios gerenciais que permitem identificar desvios, reduzir desperdícios e direcionar ações de melhoria contínua.</p></div><div class="gn-p" data-g="5" role="tabpanel"><i class="gn-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 4h6v3H9z"/><path d="M6 6h12v15H6z"/><path d="M9.5 12.5l2 2 3.5-4"/></svg></i><h4>Suporte técnico especializado</h4><p>Acompanhamento técnico, revisão de especificações, testes de campo e avaliação de produtos, buscando a proteção adequada, maior desempenho e melhor custo-benefício.</p></div><div class="gn-p" data-g="6" role="tabpanel"><i class="gn-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h10M4 12h16M4 18h7"/><circle cx="18" cy="6" r="2.2"/><circle cx="14" cy="18" r="2.2"/></svg></i><h4>Padronização e racionalização do portfólio</h4><p>Revisão de catálogo, redução de itens redundantes e padronização de EPIs conforme as necessidades da operação.</p></div><i class="gn-bar" aria-hidden="true"></i></div></div></div><div class="ic-cta reveal">
           <a class="btn" href="#diagnostico">Agendar diagnóstico</a>
           <a class="btn navy" href="#flow">Ver como funciona</a>
         </div>
@@ -2755,6 +2774,28 @@ body.sub #main>section.contact:first-child{padding-top:clamp(130px,13vw,190px)}
     [soc,wa].forEach(function(e){ if(e) e.classList.toggle('hide',vis); });
     if(vis && soc) soc.classList.remove('open');
   },{rootMargin:'0px 0px -10% 0px'}).observe(f);
+})();
+</script>
+
+<script>
+(function(){
+  var bs=[].slice.call(document.querySelectorAll('.gn-b')), ps=[].slice.call(document.querySelectorAll('.gn-p'));
+  if(!bs.length) return;
+  function sel(n){
+    bs.forEach(function(b){var on=+b.dataset.g===n; b.classList.toggle('on',on); b.setAttribute('aria-selected',on);});
+    ps.forEach(function(p){p.classList.toggle('on',+p.dataset.g===n);});
+  }
+  bs.forEach(function(b){
+    b.addEventListener('click',function(){ sel(+b.dataset.g); auto=false; });
+    b.addEventListener('mouseenter',function(){ if(matchMedia('(hover:hover)').matches){ sel(+b.dataset.g); auto=false; } });
+    b.addEventListener('keydown',function(e){
+      if(e.key!=='ArrowDown'&&e.key!=='ArrowUp') return; e.preventDefault();
+      var n=(+b.dataset.g+(e.key==='ArrowDown'?1:-1)+bs.length)%bs.length; sel(n); bs[n].focus(); auto=false;
+    });
+  });
+  var auto=true, i=0, vis=false;
+  new IntersectionObserver(function(es){vis=es[0].isIntersecting;},{threshold:.3}).observe(document.querySelector('.gn'));
+  setInterval(function(){ if(auto&&vis&&!document.hidden){ i=(i+1)%bs.length; sel(i); } }, 3400);
 })();
 </script>
 </body>

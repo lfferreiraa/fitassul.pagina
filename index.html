@@ -1155,6 +1155,10 @@ h2.split-in .wi{transform:none}
 .story .story-head h2{font:900 clamp(40px,5vw,88px)/.92 var(--display);color:#161616;text-wrap:balance;margin-top:12px}
 .story-sub{margin-top:clamp(16px,1.7vw,26px);font-size:clamp(18px,1.55vw,26px);line-height:1.32;font-weight:550;color:#4c4c4c;max-width:42ch;text-wrap:balance}
 .story .company{margin-bottom:clamp(44px,5vw,80px)}
+.story .company{align-items:start}
+.story .company .copy{padding-top:clamp(6px,1vw,18px)}
+.story-head{margin-bottom:clamp(26px,3vw,44px)}
+.story-head .tagline{display:block}
 .geo-card{background:var(--crimson);color:#fff;border-radius:26px;padding:clamp(24px,3.6vw,60px);margin-bottom:clamp(44px,5vw,80px);position:relative;overflow:hidden;box-shadow:0 40px 80px -40px rgba(120,10,40,.55)}
 .geo-card .geo{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,64px);align-items:center}
 .geo-card .radar-plate{width:100%;max-width:470px;justify-self:end}
@@ -1229,6 +1233,7 @@ section.sede-sec .story-sede{margin:0}
 /* ===== celular: caixotes dos números em grade ===== */
 @media (max-width:760px){
   .stack{height:auto!important;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stack .crate{left:auto!important;right:auto!important;top:auto!important;bottom:auto!important}
   .crate{position:relative!important;inset:auto!important;left:auto!important;top:auto!important;
     right:auto!important;bottom:auto!important;width:auto!important;height:auto!important;
     transform:none!important;opacity:1!important;aspect-ratio:1.05;padding:14px}
@@ -1279,6 +1284,7 @@ body.sub #main>section.contact:first-child{padding-top:clamp(130px,13vw,190px)}
   transition:transform .7s var(--ease),opacity .7s var(--ease)}
 .stack.in .crate{transform:rotate(var(--r));opacity:1}
 .crate.c5{grid-column:1/-1;aspect-ratio:2.9;--r:.6deg}
+.crate.c1,.crate.c2,.crate.c3,.crate.c4,.crate.c5{left:auto;right:auto;top:auto;bottom:auto}
 .crate b{font-size:clamp(44px,5vw,82px)}
 .crate span{max-width:20ch}
 @media (max-width:760px){

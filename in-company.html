@@ -1061,6 +1061,23 @@ h2.split-in .wi{transform:none}
 @keyframes mapPan{0%{filter:saturate(.45) brightness(.6) blur(2px)}100%{filter:saturate(.45) contrast(1.04) brightness(.97) blur(0)}}
 @media (prefers-reduced-motion:reduce){#flow .walk .trail.flowing,#flow .walk .rip{animation:none}}
 
+/* a conta debaixo d'agua */
+.ice-bill{background:#060606;color:#fff;padding:clamp(70px,9vw,130px) var(--pad) clamp(50px,6vw,90px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.82fr);gap:clamp(36px,6vw,90px);align-items:center}
+.ice-bill-t .tagline{color:#ff87a5}
+.ice-bill-t h3{font:900 clamp(34px,4.4vw,74px)/.93 var(--display);color:#fff;margin:14px 0 20px;max-width:13ch;text-wrap:balance}
+.ice-bill-t p{color:#bdbdbd;font-size:clamp(16px,1.25vw,20px);line-height:1.5;max-width:46ch}
+.ice-bill .receipt-wrap{position:relative;top:0;justify-self:center;width:100%;max-width:470px}
+.ice-bill .receipt{transform:rotate(-1.4deg);box-shadow:0 50px 90px -34px rgba(0,0,0,.95)}
+@media (max-width:900px){.ice-bill{grid-template-columns:minmax(0,1fr);gap:28px}.ice-bill .receipt{transform:none}}
+/* a area dos ganhos passa a ocupar a largura toda */
+.ic{grid-template-columns:minmax(0,1fr)!important}
+.ic-h{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(28px,4vw,70px);align-items:end;margin-bottom:clamp(30px,4vw,56px)}
+.ic-h h3{margin:0}
+.ic-h p{margin:0;align-self:end;color:var(--muted);max-width:48ch;justify-self:end}
+@media (max-width:900px){.ic-h{grid-template-columns:minmax(0,1fr);gap:16px}.ic-h p{justify-self:start}}
+.gains{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+@media (max-width:1050px){.gains{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media (max-width:720px){.gains{grid-template-columns:minmax(0,1fr)!important}}
 /* ================= iceberg de custos ================= */
 .icesec{position:relative;height:auto;background:#060606;--wl:.62}
 .ice-pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#fff}
@@ -1338,28 +1355,11 @@ body.sub #main>section.contact:first-child{padding-top:clamp(130px,13vw,190px)}
       <a class="pf cta" href="#diagnostico"><span>Quero o In Company na minha planta</span><i aria-hidden="true">→</i></a>
     </div>
     <div class="ic" id="ic">
-      <div class="receipt-wrap" id="rwrap">
-        <div class="receipt" id="receipt">
-          <div class="rh"><b>Modelo tradicional</b><span>Custos que não aparecem na cotação</span></div>
-          <ul>
-            <li>Deslocamento até o almoxarifado<span class="dots"></span><em>R$ ?</em></li>
-            <li>Janela de entrega de EPI<span class="dots"></span><em>R$ ?</em></li>
-            <li>Seguro sobre o estoque<span class="dots"></span><em>R$ ?</em></li>
-            <li>Horas do comprador em cotação<span class="dots"></span><em>R$ ?</em></li>
-            <li>Contas a pagar e fornecedores<span class="dots"></span><em>R$ ?</em></li>
-            <li>Itens superespecificados<span class="dots"></span><em>R$ ?</em></li>
-            <li>Microparadas por falta de item<span class="dots"></span><em>R$ ?</em></li>
-            <li>Recebimento e conferência<span class="dots"></span><em>R$ ?</em></li>
-            <li>Armazenagem e ficha de EPI<span class="dots"></span><em>R$ ?</em></li>
-            <li>Troca antes do fim da vida útil<span class="dots"></span><em>R$ ?</em></li>
-          </ul>
-          <div class="total"><span>Total</span><span>Ninguém sabe</span></div>
-          <div class="stamp" aria-hidden="true">Resolvido com In Company<small>Fitassul</small></div>
-        </div>
-      </div>
       <div class="ic-copy">
-        <h3 class="reveal">Em grandes volumes de consumo de EPIs, o BID otimiza apenas o preço, enquanto o modelo In Company atua na cadeia completa de gestão do EPI.</h3>
-        <p class="reveal">EPIs já têm preços competitivos. O ganho que ninguém explora está na gestão. Com produtos a preço de mercado e gestão de toda a cadeia, a economia passa a ser recorrente, não pontual.</p>
+        <div class="ic-h reveal">
+          <h3>Em grandes volumes de consumo de EPIs, o BID otimiza apenas o preço, enquanto o modelo In Company atua na cadeia completa de gestão do EPI.</h3>
+          <p>EPIs já têm preços competitivos. O ganho que ninguém explora está na gestão. Com produtos a preço de mercado e gestão de toda a cadeia, a economia passa a ser recorrente, não pontual.</p>
+        </div>
         <div class="gains-h reveal"><span class="tagline">O que a sua planta ganha com o Fitassul In Company</span></div><div class="gains reveal"><div class="gain g-box" style="--i:0"><i class="gk" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></i><h4>Redução do capital imobilizado</h4><p>Estoque sob gestão da Fitassul, minimizando perdas, extravios e vencimentos.</p><span class="garrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></div><div class="gain g-loop" style="--i:1"><i class="gk" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.5-5.8"/><path d="M20 4v5h-5"/></svg></i><h4>Mais produtividade operacional</h4><p>EPIs disponíveis na hora e no local certo, reduzindo deslocamentos, filas, esperas e interrupções na produção.</p><span class="garrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></div><div class="gain g-doc" style="--i:2"><i class="gk" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></svg></i><h4>Simplificação dos processos administrativos</h4><p>Reposição automática e faturamento consolidado, reduzindo cotações, compras emergenciais, recebimentos e processos financeiros.</p><span class="garrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></div><div class="gain g-tag" style="--i:3"><i class="gk" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="11" r="2.4"/><path d="M5.5 17q3.5-3 7 0M15 10h4M15 14h3"/></svg></i><h4>Controle e rastreabilidade</h4><p>Registro digital das entregas de EPIs por colaborador, centro de custo ou área, com histórico de movimentações e ficha digital de EPIs.</p><span class="garrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></div><div class="gain g-chart" style="--i:4"><i class="gk" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21h18"/><rect class="b1" x="5" y="11" width="3.6" height="7" rx="1"/><rect class="b2" x="10.2" y="7" width="3.6" height="11" rx="1"/><rect class="b3" x="15.4" y="13" width="3.6" height="5" rx="1"/></svg></i><h4>Inteligência na gestão de consumo</h4><p>Indicadores e relatórios gerenciais que permitem identificar desvios, reduzir desperdícios e direcionar ações de melhoria contínua.</p><span class="garrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></div><div class="gain g-spec" style="--i:5"><i class="gk" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 4h6v3H9z"/><path d="M6 6h12v15H6z"/><path d="M9.5 12.5l2 2 3.5-4"/></svg></i><h4>Suporte técnico especializado</h4><p>Acompanhamento técnico, revisão de especificações, testes de campo e avaliação de produtos, buscando a proteção adequada, maior desempenho e melhor custo-benefício.</p><span class="garrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></div><div class="gain g-std g-wide" style="--i:6"><i class="gk" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h10M4 12h16M4 18h7"/><circle cx="18" cy="6" r="2.2"/><circle cx="14" cy="18" r="2.2"/></svg></i><h4>Padronização e racionalização do portfólio</h4><p>Revisão de catálogo, redução de itens redundantes e padronização de EPIs conforme as necessidades da operação.</p><span class="garrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></div></div><div class="ic-cta reveal">
           <a class="btn" href="#diagnostico">Agendar diagnóstico</a>
           <a class="btn navy" href="#flow">Ver como funciona</a>
@@ -1411,6 +1411,32 @@ body.sub #main>section.contact:first-child{padding-top:clamp(130px,13vw,190px)}
       <figure class="vphone reveal"><video src="img/video-maquina.mp4" poster="img/video-maquina.webp" muted loop playsinline preload="none" data-auto></video><button type="button" class="snd" aria-label="Ativar som">Ativar som</button><figcaption>Smart delivery machine Fitassul</figcaption></figure>
     </div>
   </section>
+  <section class="ctec" id="consultoria" aria-labelledby="ctT">
+    <div class="ct-h reveal">
+      <h2 id="ctT">Consultoria técnica especializada</h2>
+      <p>Nossos consultores acompanham a operação de perto, atrás de soluções mais seguras e mais eficientes. Sem trocar proteção por preço.</p>
+    </div>
+    <div class="ct-grid">
+      <ul class="ct-side reveal">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v11H3z"/><path d="M8 20h8M12 16v4"/></svg><b>Treinamentos</b><span>Capacitação contínua para uso correto e seguro do EPI.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/></svg><b>Revisão do catálogo de EPIs</b><span>Revisões periódicas para garantir as melhores opções disponíveis.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/><circle cx="12" cy="12" r="3"/></svg><b>Atualização de novos produtos</b><span>Inovação e tecnologia para mais segurança e eficiência.</span></li>
+      </ul>
+      <div class="ct-axes reveal">
+        <span class="ct-lb">Avaliamos cada alternativa em 3 eixos</span>
+        <div class="ct-ax">
+          <article><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/></svg><b>Proteção adequada ao risco</b><span>A solução atende ao nível de proteção exigido para cada atividade.</span></article>
+          <article><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6"/></svg><b>Conforto e uso (aderência)</b><span>O colaborador aceita usar no dia a dia, e a aderência sobe.</span></article>
+          <article><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><b>Vida útil otimizada</b><span>Produtos duráveis, com manutenção e substituição no momento certo.</span></article>
+        </div>
+        <p class="ct-out"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.2-2.9 7.6-7 9-4.1-1.4-7-4.8-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Custo por colaborador protegido</p>
+      </div>
+    </div>
+    <div class="ct-foot reveal">
+      <p>Nossas recomendações melhoram o custo por colaborador protegido <b>sem reduzir proteção.</b></p>
+      <ul><li>Mais segurança</li><li>Maior aderência</li><li>Menor custo operacional</li><li>Melhores resultados</li></ul>
+    </div>
+  </section>
   <section class="icesec" id="custos" aria-labelledby="iceT">
     <div class="ice-pin">
       <div class="ice-sky"></div>
@@ -1434,9 +1460,31 @@ body.sub #main>section.contact:first-child{padding-top:clamp(130px,13vw,190px)}
       <div class="ice-gauge" aria-hidden="true"><span>Superfície</span><i><b id="iceG"></b></i><span>Fundo</span></div>
       <div class="ice-end" id="iceEnd"><p>Tudo isso fica fora da cotação. O In Company atua na cadeia inteira, não só no preço.</p></div>
     </div>
-    <div class="ice-more">
-      <h3 class="reveal">Outros custos que normalmente também encontramos</h3>
-      <ul><li class="ice-m" style="--d:0.00s;--f:0.0s"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="13" cy="4" r="2"/><path d="M9 21l3-7 3 3v5"/><path d="M6 12l3-4 4 1 3 3"/></svg><span>Homem-hora de deslocamento até o almoxarifado</span></li><li class="ice-m" style="--d:0.07s;--f:0.6s"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2"/><path d="M9 10h6M9 14h6M9 18h3"/></svg><span>Itens superespecificados</span></li><li class="ice-m" style="--d:0.14s;--f:1.2s"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 3v18M3 12h18"/></svg><span>Homem-hora na janela de entrega do EPI</span></li><li class="ice-m" style="--d:0.21s;--f:1.8s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/></svg><span>Microparadas por falta de item no posto</span></li><li class="ice-m" style="--d:0.28s;--f:2.4s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/></svg><span>Seguro sobre o estoque</span></li><li class="ice-m" style="--d:0.35s;--f:0.0s"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M8 15l3 3 5-6"/></svg><span>Tempo de recebimento e conferência</span></li><li class="ice-m" style="--d:0.42s;--f:0.6s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 11l4-4 4 2 3-2 4 1 5 5"/><path d="M6 13l3 3M9 12l4 4M12 11l4 4M2 11l4 6"/></svg><span>Horas do comprador em cotação e negociação</span></li><li class="ice-m" style="--d:0.49s;--f:1.2s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h6l2 2h10v11H3z"/></svg><span>Tempo e armazenagem para gestão de ficha de EPI</span></li><li class="ice-m" style="--d:0.56s;--f:1.8s"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.7-1-2-1.5-3-1.5-1.7 0-3 .9-3 2.2 0 2.8 6 1.5 6 4.3 0 1.3-1.3 2.3-3 2.3-1.2 0-2.5-.6-3.2-1.6M12 6v2M12 16v2"/></svg><span>Muitas contas a pagar e fornecedores para administrar</span></li><li class="ice-m" style="--d:0.63s;--f:2.4s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h15l-3-3"/><path d="M20 16H5l3 3"/></svg><span>Troca antes do fim da vida útil dos itens</span></li></ul>
+    <div class="ice-bill">
+      <div class="ice-bill-t reveal">
+        <span class="tagline">Debaixo da linha d'água</span>
+        <h3>A conta que ninguém fecha.</h3>
+        <p>Esses custos existem em toda planta e não entram em cotação nenhuma. Somados, eles pesam mais do que a diferença de preço que a sua equipe negocia item a item.</p>
+      </div>
+      <div class="receipt-wrap" id="rwrap">
+        <div class="receipt" id="receipt">
+          <div class="rh"><b>Modelo tradicional</b><span>Custos que não aparecem na cotação</span></div>
+          <ul>
+            <li>Deslocamento até o almoxarifado<span class="dots"></span><em>R$ ?</em></li>
+            <li>Janela de entrega de EPI<span class="dots"></span><em>R$ ?</em></li>
+            <li>Seguro sobre o estoque<span class="dots"></span><em>R$ ?</em></li>
+            <li>Horas do comprador em cotação<span class="dots"></span><em>R$ ?</em></li>
+            <li>Contas a pagar e fornecedores<span class="dots"></span><em>R$ ?</em></li>
+            <li>Itens superespecificados<span class="dots"></span><em>R$ ?</em></li>
+            <li>Microparadas por falta de item<span class="dots"></span><em>R$ ?</em></li>
+            <li>Recebimento e conferência<span class="dots"></span><em>R$ ?</em></li>
+            <li>Armazenagem e ficha de EPI<span class="dots"></span><em>R$ ?</em></li>
+            <li>Troca antes do fim da vida útil<span class="dots"></span><em>R$ ?</em></li>
+          </ul>
+          <div class="total"><span>Total</span><span>Ninguém sabe</span></div>
+          <div class="stamp" aria-hidden="true">Resolvido com In Company<small>Fitassul</small></div>
+        </div>
+      </div>
     </div>
     <div class="ice-diag">
       <div class="ice-diag-t reveal">
@@ -1462,32 +1510,6 @@ body.sub #main>section.contact:first-child{padding-top:clamp(130px,13vw,190px)}
         <p class="err" id="dErr" role="alert"></p>
         <button class="btn" type="submit">Agendar diagnóstico pelo WhatsApp</button>
       </form></div>
-    </div>
-  </section>
-  <section class="ctec" id="consultoria" aria-labelledby="ctT">
-    <div class="ct-h reveal">
-      <h2 id="ctT">Consultoria técnica especializada</h2>
-      <p>Nossos consultores acompanham a operação de perto, atrás de soluções mais seguras e mais eficientes. Sem trocar proteção por preço.</p>
-    </div>
-    <div class="ct-grid">
-      <ul class="ct-side reveal">
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v11H3z"/><path d="M8 20h8M12 16v4"/></svg><b>Treinamentos</b><span>Capacitação contínua para uso correto e seguro do EPI.</span></li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/></svg><b>Revisão do catálogo de EPIs</b><span>Revisões periódicas para garantir as melhores opções disponíveis.</span></li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/><circle cx="12" cy="12" r="3"/></svg><b>Atualização de novos produtos</b><span>Inovação e tecnologia para mais segurança e eficiência.</span></li>
-      </ul>
-      <div class="ct-axes reveal">
-        <span class="ct-lb">Avaliamos cada alternativa em 3 eixos</span>
-        <div class="ct-ax">
-          <article><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/></svg><b>Proteção adequada ao risco</b><span>A solução atende ao nível de proteção exigido para cada atividade.</span></article>
-          <article><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6"/></svg><b>Conforto e uso (aderência)</b><span>O colaborador aceita usar no dia a dia, e a aderência sobe.</span></article>
-          <article><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><b>Vida útil otimizada</b><span>Produtos duráveis, com manutenção e substituição no momento certo.</span></article>
-        </div>
-        <p class="ct-out"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.2-2.9 7.6-7 9-4.1-1.4-7-4.8-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Custo por colaborador protegido</p>
-      </div>
-    </div>
-    <div class="ct-foot reveal">
-      <p>Nossas recomendações melhoram o custo por colaborador protegido <b>sem reduzir proteção.</b></p>
-      <ul><li>Mais segurança</li><li>Maior aderência</li><li>Menor custo operacional</li><li>Melhores resultados</li></ul>
     </div>
   </section>
 </main>

@@ -378,27 +378,7 @@ section.ctec{padding:clamp(90px,11vw,170px) var(--pad);background:#f4f4f3;color:
 .ct-h{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:end;margin-bottom:clamp(40px,5vw,66px)}
 .ct-h h2{font-family:var(--display);font-weight:900;font-size:clamp(42px,5.6vw,96px);line-height:.9;letter-spacing:-.005em;max-width:14ch}
 .ct-h p{max-width:46ch;justify-self:end;color:#575757}
-.ct-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(18px,2.4vw,34px);align-items:start}
-.ct-side{display:grid;gap:12px;list-style:none}
-.ct-side li{background:#fff;border:1px solid #e4e4e2;border-radius:14px;padding:22px 22px 24px;display:grid;gap:6px;position:relative;padding-left:62px}
-.ct-side li svg{position:absolute;left:22px;top:23px;width:26px;height:26px;fill:none;stroke:var(--crimson);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.ct-side b{font-size:clamp(15px,1.15vw,17px);font-weight:750}
-.ct-side span{font-size:14px;line-height:1.5;color:#616161}
-.ct-axes{background:var(--navy);color:#fff;border-radius:16px;padding:clamp(24px,2.6vw,38px)}
-.ct-lb{display:block;font-size:12px;font-weight:750;letter-spacing:.06em;text-transform:uppercase;color:#ff87a5;margin-bottom:18px}
-.ct-ax{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.ct-ax article{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:20px 18px;display:grid;gap:8px;align-content:start}
-.ct-ax svg{width:28px;height:28px;fill:none;stroke:#ff5c82;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.ct-ax b{font-size:15px;font-weight:750;line-height:1.25}
-.ct-ax span{font-size:13.5px;line-height:1.5;color:#c9c9c9}
-.ct-out{margin-top:20px;display:flex;align-items:center;gap:14px;background:var(--crimson);border-radius:12px;padding:16px 20px;font-weight:750;font-size:clamp(15px,1.2vw,18px)}
-.ct-out svg{width:24px;height:24px;flex:none;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.ct-foot{margin-top:clamp(18px,2.4vw,30px);background:#fff;border:1px solid #e4e4e2;border-radius:16px;padding:clamp(22px,2.4vw,32px);display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center}
-.ct-foot p{font-size:clamp(16px,1.35vw,21px);line-height:1.35;max-width:34ch;font-weight:650}
-.ct-foot p b{color:var(--crimson)}
-.ct-foot ul{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
-.ct-foot li{border:1px solid #e0e0de;border-radius:999px;padding:9px 16px;font-size:13.5px;font-weight:650;color:#3a3a3a}
-@media (max-width:1000px){.ct-h{grid-template-columns:minmax(0,1fr);gap:18px}.ct-h p{justify-self:start}.ct-grid{grid-template-columns:minmax(0,1fr)}.ct-ax{grid-template-columns:minmax(0,1fr)}.ct-foot{grid-template-columns:minmax(0,1fr);gap:18px}}
+@media (max-width:1000px){.ct-h{grid-template-columns:minmax(0,1fr);gap:18px}.ct-h p{justify-self:start}}
 .map-in.nodim .spot{opacity:0}
 .map-in{position:relative;border-radius:8px;overflow:hidden;background:#fff;aspect-ratio:1250/784}
 .map-in img{position:absolute;inset:0;width:100%;height:100%;display:block;transition:transform 1s var(--ease);transform-origin:var(--ox,50%) var(--oy,50%);transform:scale(var(--zm,1))}
@@ -1411,6 +1391,74 @@ body.sub #main>section.contact:first-child{padding-top:clamp(130px,13vw,190px)}
 .ice-bid p{color:#c4c4c4;font-size:clamp(16px,1.25vw,20px);line-height:1.5;max-width:46ch}
 @media (max-width:900px){.ice-bid-in{grid-template-columns:minmax(0,1fr);gap:18px}}
 .ic-copy .gains-h{margin-top:0}
+
+/* consultoria: medidor de 3 anéis */
+.ct-h h2{font-size:clamp(40px,4.6vw,84px);line-height:.95;max-width:16ch}
+.cx{position:relative;display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(24px,4vw,76px);align-items:center;background:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/40px 40px,#141414;color:#fff;border-radius:24px;padding:clamp(26px,3.4vw,60px) clamp(20px,3.6vw,64px) 0;overflow:hidden;box-shadow:0 50px 80px -50px rgba(23,23,23,.8)}
+.cx-dial{position:relative;width:100%;max-width:500px;justify-self:center;aspect-ratio:1}
+.cx-dial>svg{display:block;width:100%;height:100%;fill:none;overflow:visible}
+.cx .tk{stroke:#5d5d5d;stroke-width:2;stroke-linecap:round;transform-origin:250px 250px}
+.cx .tr{stroke:#292929;stroke-width:26}
+.cx .ar{stroke:#b0103a;stroke-width:26;stroke-linecap:round;stroke-dasharray:100 100;stroke-dashoffset:100;opacity:0;transform:rotate(-90deg);transform-origin:250px 250px;transition:stroke-dashoffset .8s var(--ease),stroke .5s,opacity .2s}
+.cx .ar.full{stroke-dashoffset:0;opacity:1}
+.cx .ar.now{stroke:#ff4d76;opacity:1;filter:drop-shadow(0 0 12px rgba(255,77,118,.55))}
+.cx .gl{opacity:.35;transform-origin:250px 250px;transition:opacity .8s,transform 1s var(--ease);transform:scale(.8)}
+.cx-core{position:absolute;inset:29.5%;border-radius:50%;display:grid;align-content:center;justify-items:center;gap:6px;text-align:center;background:#1f1f1f;color:#8d8d8d;transition:background .6s,color .6s,transform .7s cubic-bezier(.3,1.5,.5,1)}
+.cx-core svg{width:26%;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.cx-core b{font:800 clamp(14px,1.45vw,24px)/1.05 var(--display);max-width:9.5em;padding:0 6%}
+.cx.done .cx-core{background:var(--crimson);color:#fff;transform:scale(1.06)}
+.cx.done .gl{opacity:1;transform:scale(1.12)}
+.cx.done .ar{stroke:#ff4d76}
+.cx-list{display:grid;gap:clamp(8px,.8vw,14px)}
+.cx .cx-list h3{color:#fff;font:850 clamp(26px,2.5vw,44px)/1 var(--display);margin-bottom:clamp(8px,1vw,18px);text-wrap:balance}
+.cx-r{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:clamp(14px,1.4vw,22px);align-items:center;padding:clamp(14px,1.3vw,22px) clamp(14px,1.4vw,24px);border-radius:16px;background:rgba(255,255,255,.045);box-shadow:inset 0 0 0 1px rgba(255,255,255,.09);transition:background .4s,box-shadow .4s,transform .5s var(--ease)}
+.cx-r:hover{background:rgba(255,255,255,.08)}
+.cx-r:focus-visible{outline:3px solid #ff7c9b;outline-offset:3px}
+.cx-r i{display:grid;place-items:center;width:clamp(42px,3.4vw,56px);aspect-ratio:1;border-radius:50%;background:#2b2b2b;transition:background .4s}
+.cx-r i svg{width:50%;fill:none;stroke:#fff;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.cx-r b{display:block;font:700 clamp(16px,1.25vw,21px)/1.25 var(--body)}
+.cx-r em{display:block;font-style:normal;font-size:clamp(14px,1.02vw,17px);line-height:1.45;color:#b5b5b5;margin-top:4px}
+.cx-r u{width:26px;text-decoration:none}
+.cx-r u svg{display:block;width:26px;fill:none;stroke:#ff4d76;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;opacity:0;transition:stroke-dashoffset .5s var(--ease),opacity .1s}
+.cx-r.ok u svg{stroke-dashoffset:0;opacity:1}
+.cx-r.ok i,.cx-r.now i{background:var(--crimson)}
+.cx-r.now{background:rgba(255,77,118,.13);box-shadow:inset 0 0 0 1.5px rgba(255,77,118,.7);transform:translateX(6px)}
+.cx-res{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 40px;align-items:center;margin:clamp(4px,1vw,16px) calc(clamp(20px,3.6vw,64px)*-1) 0;padding:clamp(20px,1.9vw,32px) clamp(20px,3.6vw,64px);background:#1f1f1f;transition:background .7s}
+.cx.done .cx-res{background:var(--crimson)}
+.cx-res p{font-size:clamp(16px,1.25vw,21px);line-height:1.35;font-weight:600;max-width:42ch}
+.cx-res ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.cx-res li{border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:8px 15px;font-size:14px;font-weight:600}
+/* serviços ligados por uma linha */
+.cy{position:relative;list-style:none;margin:clamp(34px,3.6vw,60px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,52px)}
+.cy li{position:relative;display:grid;gap:6px;align-content:start}
+.cy li::before{content:"";position:absolute;left:58px;right:calc(clamp(20px,3vw,52px)*-1);top:28px;height:2px;background:linear-gradient(90deg,var(--crimson) 0 40%,#d5d5d2 60% 100%) 100% 0/250% 100%}
+.cy li:last-child::before{right:0}
+.cy i{position:relative;display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--crimson);margin-bottom:12px}
+.cy i svg{width:26px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cy b{font:850 clamp(22px,1.8vw,32px)/1.05 var(--display)}
+.cy span{font-size:clamp(15px,1.05vw,18px);line-height:1.5;color:#5a5a5a;max-width:34ch}
+@media (prefers-reduced-motion:no-preference){
+  .cx.see .tk{animation:cxT 60s linear infinite}
+  .cx.auto.see .ar.now{transition:stroke .5s;animation:cxA 2.6s cubic-bezier(.45,0,.3,1) both}
+  .cx.auto.off .ar.now{animation-play-state:paused}
+  .cy.in li::before{animation:cyL 3.6s linear infinite}
+  .cy.in li:nth-child(2)::before{animation-delay:1.2s}.cy.in li:nth-child(3)::before{animation-delay:2.4s}
+}
+@keyframes cxT{to{transform:rotate(360deg)}}
+@keyframes cxA{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes cyL{0%{background-position:100% 0}33%{background-position:0 0}66%,100%{background-position:0 0;opacity:1}}
+@media (max-width:900px){
+  .cx{grid-template-columns:minmax(0,1fr);border-radius:18px}
+  .cx-dial{max-width:330px}.cx-core b{font-size:clamp(14px,4.1vw,18px)}
+  .cx-r.now{transform:none}
+  .cx-res{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:760px){
+  .cy{grid-template-columns:minmax(0,1fr);gap:26px}
+  .cy li{padding-left:76px;min-height:64px}.cy i{position:absolute;left:0;top:0;margin:0}
+  .cy li::before{left:28px;right:auto;top:58px;bottom:-26px;width:2px;height:auto;background:#d5d5d2;animation:none!important}
+  .cy li:last-child::before{content:none}
+}
 </style>
 </head>
 <body class="sub">
@@ -1510,26 +1558,24 @@ body.sub #main>section.contact:first-child{padding-top:clamp(130px,13vw,190px)}
       <h2 id="ctT">Consultoria técnica especializada</h2>
       <p>Nossos consultores acompanham a operação de perto, atrás de soluções mais seguras e mais eficientes.</p>
     </div>
-    <div class="ct-grid">
-      <ul class="ct-side reveal">
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v11H3z"/><path d="M8 20h8M12 16v4"/></svg><b>Treinamentos</b><span>Capacitação contínua para uso correto e seguro do EPI.</span></li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/></svg><b>Revisão do catálogo de EPIs</b><span>Revisões periódicas para garantir as melhores opções disponíveis.</span></li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/><circle cx="12" cy="12" r="3"/></svg><b>Atualização de novos produtos</b><span>Inovação e tecnologia para mais segurança e eficiência.</span></li>
-      </ul>
-      <div class="ct-axes reveal">
-        <span class="ct-lb">Avaliamos cada alternativa em 3 eixos</span>
-        <div class="ct-ax">
-          <article><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/></svg><b>Proteção adequada ao risco</b><span>A solução atende ao nível de proteção exigido para cada atividade.</span></article>
-          <article><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6"/></svg><b>Conforto e uso (aderência)</b><span>O colaborador aceita usar no dia a dia, e a aderência sobe.</span></article>
-          <article><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><b>Vida útil otimizada</b><span>Produtos duráveis, com manutenção e substituição no momento certo.</span></article>
-        </div>
-        <p class="ct-out"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.2-2.9 7.6-7 9-4.1-1.4-7-4.8-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Custo por colaborador protegido</p>
+    <div class="cx reveal" id="cx">
+      <div class="cx-dial" aria-hidden="true">
+        <svg viewBox="0 0 500 500"><defs><radialGradient id="cxS"><stop offset="0" stop-color="#ff4d76" stop-opacity=".5"/><stop offset="1" stop-color="#ff4d76" stop-opacity="0"/></radialGradient></defs>
+          <circle class="gl" cx="250" cy="250" r="240" fill="url(#cxS)"/><g class="tk"><path d="M250 8V20" transform="rotate(0 250 250)"/><path d="M250 13V20" transform="rotate(6 250 250)"/><path d="M250 13V20" transform="rotate(12 250 250)"/><path d="M250 13V20" transform="rotate(18 250 250)"/><path d="M250 13V20" transform="rotate(24 250 250)"/><path d="M250 8V20" transform="rotate(30 250 250)"/><path d="M250 13V20" transform="rotate(36 250 250)"/><path d="M250 13V20" transform="rotate(42 250 250)"/><path d="M250 13V20" transform="rotate(48 250 250)"/><path d="M250 13V20" transform="rotate(54 250 250)"/><path d="M250 8V20" transform="rotate(60 250 250)"/><path d="M250 13V20" transform="rotate(66 250 250)"/><path d="M250 13V20" transform="rotate(72 250 250)"/><path d="M250 13V20" transform="rotate(78 250 250)"/><path d="M250 13V20" transform="rotate(84 250 250)"/><path d="M250 8V20" transform="rotate(90 250 250)"/><path d="M250 13V20" transform="rotate(96 250 250)"/><path d="M250 13V20" transform="rotate(102 250 250)"/><path d="M250 13V20" transform="rotate(108 250 250)"/><path d="M250 13V20" transform="rotate(114 250 250)"/><path d="M250 8V20" transform="rotate(120 250 250)"/><path d="M250 13V20" transform="rotate(126 250 250)"/><path d="M250 13V20" transform="rotate(132 250 250)"/><path d="M250 13V20" transform="rotate(138 250 250)"/><path d="M250 13V20" transform="rotate(144 250 250)"/><path d="M250 8V20" transform="rotate(150 250 250)"/><path d="M250 13V20" transform="rotate(156 250 250)"/><path d="M250 13V20" transform="rotate(162 250 250)"/><path d="M250 13V20" transform="rotate(168 250 250)"/><path d="M250 13V20" transform="rotate(174 250 250)"/><path d="M250 8V20" transform="rotate(180 250 250)"/><path d="M250 13V20" transform="rotate(186 250 250)"/><path d="M250 13V20" transform="rotate(192 250 250)"/><path d="M250 13V20" transform="rotate(198 250 250)"/><path d="M250 13V20" transform="rotate(204 250 250)"/><path d="M250 8V20" transform="rotate(210 250 250)"/><path d="M250 13V20" transform="rotate(216 250 250)"/><path d="M250 13V20" transform="rotate(222 250 250)"/><path d="M250 13V20" transform="rotate(228 250 250)"/><path d="M250 13V20" transform="rotate(234 250 250)"/><path d="M250 8V20" transform="rotate(240 250 250)"/><path d="M250 13V20" transform="rotate(246 250 250)"/><path d="M250 13V20" transform="rotate(252 250 250)"/><path d="M250 13V20" transform="rotate(258 250 250)"/><path d="M250 13V20" transform="rotate(264 250 250)"/><path d="M250 8V20" transform="rotate(270 250 250)"/><path d="M250 13V20" transform="rotate(276 250 250)"/><path d="M250 13V20" transform="rotate(282 250 250)"/><path d="M250 13V20" transform="rotate(288 250 250)"/><path d="M250 13V20" transform="rotate(294 250 250)"/><path d="M250 8V20" transform="rotate(300 250 250)"/><path d="M250 13V20" transform="rotate(306 250 250)"/><path d="M250 13V20" transform="rotate(312 250 250)"/><path d="M250 13V20" transform="rotate(318 250 250)"/><path d="M250 13V20" transform="rotate(324 250 250)"/><path d="M250 8V20" transform="rotate(330 250 250)"/><path d="M250 13V20" transform="rotate(336 250 250)"/><path d="M250 13V20" transform="rotate(342 250 250)"/><path d="M250 13V20" transform="rotate(348 250 250)"/><path d="M250 13V20" transform="rotate(354 250 250)"/></g><circle class="tr" cx="250" cy="250" r="214"/><circle class="ar" data-a="0" cx="250" cy="250" r="214" pathLength="100"/><circle class="tr" cx="250" cy="250" r="170"/><circle class="ar" data-a="1" cx="250" cy="250" r="170" pathLength="100"/><circle class="tr" cx="250" cy="250" r="126"/><circle class="ar" data-a="2" cx="250" cy="250" r="126" pathLength="100"/></svg>
+        <div class="cx-core"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.2-2.9 7.6-7 9-4.1-1.4-7-4.8-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><b>Custo por colaborador protegido</b></div>
+      </div>
+      <div class="cx-list">
+        <h3>Avaliamos cada alternativa em 3 eixos</h3>
+        <button type="button" class="cx-r" data-a="0"><i aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/></svg></i><span><b>Proteção adequada ao risco</b><em>A solução atende ao nível de proteção exigido para cada atividade.</em></span><u aria-hidden="true"><svg viewBox="0 0 24 24"><path pathLength="1" d="M5 12.5l5 5L20 7"/></svg></u></button><button type="button" class="cx-r" data-a="1"><i aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6"/></svg></i><span><b>Conforto e uso (aderência)</b><em>O colaborador aceita usar no dia a dia, e a aderência sobe.</em></span><u aria-hidden="true"><svg viewBox="0 0 24 24"><path pathLength="1" d="M5 12.5l5 5L20 7"/></svg></u></button><button type="button" class="cx-r" data-a="2"><i aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></i><span><b>Vida útil otimizada</b><em>Produtos duráveis, com manutenção e substituição no momento certo.</em></span><u aria-hidden="true"><svg viewBox="0 0 24 24"><path pathLength="1" d="M5 12.5l5 5L20 7"/></svg></u></button>
+      </div>
+      <div class="cx-res">
+        <p>Nossas recomendações melhoram o custo por colaborador protegido <b>sem reduzir proteção.</b></p>
+        <ul><li>Mais segurança</li><li>Maior aderência</li><li>Menor custo operacional</li><li>Melhores resultados</li></ul>
       </div>
     </div>
-    <div class="ct-foot reveal">
-      <p>Nossas recomendações melhoram o custo por colaborador protegido <b>sem reduzir proteção.</b></p>
-      <ul><li>Mais segurança</li><li>Maior aderência</li><li>Menor custo operacional</li><li>Melhores resultados</li></ul>
-    </div>
+    <ul class="cy reveal">
+      <li><i aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v11H3z"/><path d="M8 20h8M12 16v4"/></svg></i><b>Treinamentos</b><span>Capacitação contínua para uso correto e seguro do EPI.</span></li><li><i aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/></svg></i><b>Revisão do catálogo de EPIs</b><span>Revisões periódicas para garantir as melhores opções disponíveis.</span></li><li><i aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/><circle cx="12" cy="12" r="3"/></svg></i><b>Atualização de novos produtos</b><span>Inovação e tecnologia para mais segurança e eficiência.</span></li>
+    </ul>
   </section>
   <section class="icesec" id="custos" aria-labelledby="iceT">
     <div class="ice-pin">
@@ -2892,6 +2938,31 @@ body.sub #main>section.contact:first-child{padding-top:clamp(130px,13vw,190px)}
   t.querySelector('nav').addEventListener('click',function(e){ if(e.target.closest('a,button')) set(false); });
   document.addEventListener('click',function(e){ if(!t.contains(e.target)) set(false); });
   document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&t.classList.contains('mopen')){ set(false); b.focus(); } });
+})();
+</script>
+<script>
+(function(){
+  var r=document.getElementById('cx'); if(!r) return;
+  var rows=[].slice.call(r.querySelectorAll('.cx-r')), arcs=[].slice.call(r.querySelectorAll('.ar'));
+  var auto=!matchMedia('(prefers-reduced-motion: reduce)').matches, vis=false, st=0, t=0;
+  /* st 0-2: eixo em avaliação; 3: os três fechados */
+  function set(n){
+    st=n; clearTimeout(t);
+    rows.forEach(function(b,k){ b.classList.toggle('now',k===n); b.classList.toggle('ok',k<n||(!auto&&k===n)); });
+    arcs.forEach(function(a,k){ a.classList.toggle('now',k===n); a.classList.toggle('full',k<n||(!auto&&k===n)); });
+    r.classList.toggle('done',n===3);
+    if(n===3&&auto&&vis) t=setTimeout(function(){ set(0); },5200);
+  }
+  r.classList.toggle('auto',auto); r.classList.add('off'); set(auto?0:3);
+  r.addEventListener('animationend',function(e){ if(auto&&e.animationName==='cxA') set(st+1); });
+  function pick(k){ auto=false; r.classList.remove('auto'); set(k); }
+  rows.forEach(function(b,k){
+    b.addEventListener('click',function(){ pick(k); });
+    b.addEventListener('pointerenter',function(e){ if(e.pointerType==='mouse') pick(k); });
+  });
+  /* tirou o mouse: fecha os três e volta a girar */
+  r.addEventListener('pointerleave',function(e){ if(e.pointerType==='mouse'&&!auto&&!matchMedia('(prefers-reduced-motion: reduce)').matches){ auto=true; r.classList.add('auto'); set(3); } });
+  new IntersectionObserver(function(es){ vis=es[0].isIntersecting; r.classList.toggle('off',!vis); if(vis) r.classList.add('see'); if(st===3) set(3); },{threshold:.3}).observe(r);
 })();
 </script>
 </body>

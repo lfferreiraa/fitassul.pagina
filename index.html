@@ -1361,6 +1361,11 @@ body.sub #main>section.contact:first-child{padding-top:clamp(130px,13vw,190px)}
   .top.mopen nav a[aria-current=page]{color:#ff7c9b!important}
   .top.mopen nav .navlgpd{align-self:flex-start;margin-top:18px;color:#fff;border-color:rgba(255,255,255,.5)}
 }
+.hero-lead{max-width:74ch;font-size:clamp(16.5px,1.3vw,23px);line-height:1.42}
+.hero-tx{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,2.6vw,48px)}
+.hero-foot .hero-tx p{max-width:46ch;font-size:clamp(15px,1.05vw,18.5px);line-height:1.5}
+@media (max-width:1240px){.hero-foot{grid-template-columns:minmax(0,1fr);gap:26px}}
+@media (max-width:700px){.hero-tx{grid-template-columns:minmax(0,1fr);gap:14px}.hero-foot .hero-tx p{font-size:16px}}
 </style>
 </head>
 <body class="home">
@@ -1420,7 +1425,7 @@ body.sub #main>section.contact:first-child{padding-top:clamp(130px,13vw,190px)}
     <div class="hero-top">
       <div class="hero-copy">
     <h1 id="h1"><span class="w">Segurança</span> <span class="w">se</span> <span class="w">constrói</span> <br class="hbr"><span class="w">com</span> <span class="w st">experiência.</span></h1>
-    <p class="hero-lead fade d1">Desde 1993, a Fitassul trabalha para que nenhum cliente pare a produção por falta de EPI.</p>
+    <p class="hero-lead fade d1">Desde 1993, a Fitassul é referência no fornecimento de produtos e soluções em segurança do trabalho, construindo relações de confiança e parcerias de longo prazo com seus clientes.</p>
       </div>
 
     </div>
@@ -1433,7 +1438,10 @@ body.sub #main>section.contact:first-child{padding-top:clamp(130px,13vw,190px)}
       </div>
     <div id="heroStrip"></div>
     <div class="hero-foot">
-      <p class="fade d1">A Fitassul desenvolve soluções em segurança e proteção, unindo conhecimento técnico, proximidade e um portfólio completo para empresas, profissionais e consumidores.</p>
+      <div class="hero-tx fade d1">
+        <p>Nosso portfólio reúne equipamentos de proteção individual e coletiva, abrasivos, fitas e uniformes. Mais do que fornecer produtos, oferecemos conhecimento técnico e soluções personalizadas em segurança do trabalho.</p>
+        <p>Com uma equipe especializada e uma sólida estrutura de atendimento e distribuição, estamos presentes desde o dia a dia do consumidor final até as mais complexas operações industriais.</p>
+      </div>
       <div class="ctas fade d2">
         <a class="btn" href="#solucoes">Conhecer as soluções</a>
         <a class="btn navy" href="contato.html">Falar com a Fitassul</a>
@@ -1471,18 +1479,18 @@ body.sub #main>section.contact:first-child{padding-top:clamp(130px,13vw,190px)}
       <p>Atendemos empresas de diferentes segmentos e portes, e também consumidores pelo e-commerce.</p>
     </div>
     <div class="zones" id="zones">
-      <div class="zone reveal"><svg viewBox="0 0 48 48"><path d="M8 32a16 16 0 0 1 32 0M4 32h40M24 16v8"/></svg><h3>Construção civil</h3></div>
-      <div class="zone reveal"><svg viewBox="0 0 48 48"><path d="M24 5c6 10 13 15 13 25a13 13 0 0 1-26 0c0-6 4-10 6-14 2 6 7 7 7 7-2-6-2-12 0-18z"/></svg><h3>Metalurgia</h3></div>
+      <div class="zone reveal"><svg viewBox="0 0 48 48"><path d="M6 30l4-10h28l4 10v8H6z"/><circle cx="14" cy="38" r="4"/><circle cx="34" cy="38" r="4"/></svg><h3>Automotivo</h3></div>
+      <div class="zone reveal"><svg viewBox="0 0 48 48"><path d="M6 42V8h8l2 18 12-8v8l12-8v24zM14 34h4M23 34h4M32 34h4"/></svg><h3>Siderurgia e metal</h3></div>
+      <div class="zone reveal"><svg viewBox="0 0 48 48"><path d="M10 34V10a4 4 0 0 1 4-4h20v18M10 34a6 6 0 0 0 0 8h24M18 14h10M18 22h8"/><circle cx="34" cy="33" r="9"/><circle cx="34" cy="33" r="3"/></svg><h3>Papel e celulose</h3></div>
+      <div class="zone reveal"><svg viewBox="0 0 48 48"><path d="M4 12h24v20H4zM28 18h8l6 7v7H28"/><circle cx="12" cy="36" r="4"/><circle cx="34" cy="36" r="4"/></svg><h3>Logística e serviços</h3></div>
+      <div class="zone reveal"><svg viewBox="0 0 48 48"><path d="M24 4c3 0 4 4 4 7v7l15 10v5l-15-5v9l5 4v3l-9-2-9 2v-3l5-4v-9L5 33v-5l15-10v-7c0-3 1-7 4-7z"/></svg><h3>Aeronáutico e defesa</h3></div>
+      <div class="zone reveal"><svg viewBox="0 0 48 48"><path d="M16 44V8M24 44V8M16 8l4-5 4 5M6 13h36M16 22h8M16 31h8M12 44h16M24 5l18 8M36 13v11M31 24h10v8H31z"/></svg><h3>Construção civil</h3></div>
+      <div class="zone reveal"><svg viewBox="0 0 48 48"><rect x="9" y="4" width="30" height="40" rx="3"/><path d="M9 14h30M14 9h6M32 9h1"/><circle cx="24" cy="28" r="9"/><path d="M18 29q3-4 6 0t6 0"/></svg><h3>Linha branca</h3></div>
       <div class="zone reveal"><svg viewBox="0 0 48 48"><path d="M27 4 12 27h11l-3 17 16-24H25z"/></svg><h3>Energia e elétrica</h3></div>
       <div class="zone reveal"><svg viewBox="0 0 48 48"><path d="M10 38C10 18 22 8 40 8c0 18-10 30-30 30zM10 38l18-18"/></svg><h3>Agronegócio</h3></div>
       <div class="zone reveal"><svg viewBox="0 0 48 48"><path d="M18 6h12M20 6v12L9 38a3 3 0 0 0 3 4h24a3 3 0 0 0 3-4L28 18V6M13 30h22"/></svg><h3>Indústria química</h3></div>
       <div class="zone reveal"><svg viewBox="0 0 48 48"><path d="M8 18Q24 4 40 18M24 11v32"/></svg><h3>Mineração</h3></div>
-      <div class="zone reveal"><svg viewBox="0 0 48 48"><path d="M6 30l4-10h28l4 10v8H6z"/><circle cx="14" cy="38" r="4"/><circle cx="34" cy="38" r="4"/></svg><h3>Automotivo</h3></div>
-      <div class="zone reveal"><svg viewBox="0 0 48 48"><path d="M14 6v14a4 4 0 0 0 8 0V6M18 20v22M33 6c-5 4-5 14 0 16v20"/></svg><h3>Alimentícia</h3></div>
-      <div class="zone reveal"><svg viewBox="0 0 48 48"><path d="M4 12h24v20H4zM28 18h8l6 7v7H28"/><circle cx="12" cy="36" r="4"/><circle cx="34" cy="36" r="4"/></svg><h3>Logística e transporte</h3></div>
       <div class="zone reveal"><svg viewBox="0 0 48 48"><path d="M19 8h10v11h11v10H29v11H19V29H8V19h11z"/></svg><h3>Saúde</h3></div>
-      <div class="zone reveal"><svg viewBox="0 0 48 48"><path d="M24 4l16 6v12c0 10-7 17-16 22C15 39 8 32 8 22V10z"/></svg><h3>Segurança pública</h3></div>
-      <div class="zone reveal"><svg viewBox="0 0 48 48"><path d="M14 4v40M34 4v40M14 12h20M14 22h20M14 32h20"/></svg><h3>Trabalho em altura</h3></div>
     </div>
   </section>
 

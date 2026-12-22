@@ -585,11 +585,6 @@ a.seg:focus-visible{outline:3px solid #fff;outline-offset:3px}
 @media (max-width:1240px){.hsearch{display:none}}
 @media (max-width:760px){.tool span{display:none}.tool{padding:9px}.top .tools{margin-left:auto;gap:6px}}
 
-.shop-hero{position:relative;min-height:100svh;background:var(--night);color:#fff;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.12fr);gap:clamp(24px,4vw,64px);align-items:center;padding:clamp(110px,13vh,150px) var(--pad) clamp(40px,6vh,80px);overflow:hidden}
-.sh-k{display:inline-block;font-size:14px;font-weight:700;color:var(--crimson-hot);margin-bottom:18px}
-.shop-hero h1{font-size:clamp(52px,min(6.6vw,12vh),124px);line-height:.88;font-weight:900;text-wrap:balance}
-.shop-hero h1 .red{color:var(--crimson-hot)}
-.sh-copy > p{color:#bdbdbd;max-width:46ch;margin:22px 0 26px;font-size:18px}
 .bigsearch{display:flex;align-items:center;background:var(--crimson);color:#fff;border-radius:16px;padding:6px 6px 6px 20px;max-width:620px;box-shadow:0 24px 50px -22px rgba(176,16,58,.85)}
 .bigsearch input{flex:1;min-width:0;border:0;outline:none;font:inherit;font-size:17px;padding:14px 0;background:none;color:inherit}
 .bigsearch button{height:50px;padding:0 22px;border:0;border-radius:11px;background:#fff;color:var(--crimson);display:flex;align-items:center;gap:8px;cursor:pointer;font:700 15px/1 var(--body)}
@@ -598,28 +593,7 @@ a.seg:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .bigsearch input::placeholder{color:rgba(255,255,255,.7)}
 .bigsearch button:hover{background:#161616;color:#fff}
 .bigsearch:focus-within{outline:3px solid #fff;outline-offset:3px}
-.shop-hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
-.sh-tip{display:flex;align-items:center;gap:10px;color:#9a9a9a;font-size:14px;margin:34px 0 12px}
-.sh-tip .dot{width:12px;height:12px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px var(--crimson);flex:none}
-.sh-cats{list-style:none;display:flex;flex-wrap:wrap;gap:8px;max-width:640px}
-.sh-cats a{display:block;padding:8px 14px;border:1px solid rgba(255,255,255,.2);border-radius:999px;text-decoration:none;font-size:14px;font-weight:600;transition:background .2s,border-color .2s}
-.sh-cats a:hover,.sh-cats a:focus-visible{background:var(--crimson);border-color:var(--crimson);outline:none}
-.sh-art{position:relative;justify-self:center;width:100%;max-width:520px}
-.wk{width:100%;height:auto;display:block;max-height:82svh}
-.wk .hs{cursor:pointer;outline:none}
-.wk .hs > *{transition:filter .25s,opacity .25s}
-.wk:has(.hs:hover) .hs:not(:hover) > *,.wk:has(.hs:focus-visible) .hs:not(:focus-visible) > *{opacity:.45}
-.wk .hs:hover > *,.wk .hs:focus-visible > *{filter:drop-shadow(0 0 6px #fff) drop-shadow(0 0 16px rgba(224,32,79,.9))}
-.wk .pins{pointer-events:none}
-.wk .pins circle{fill:#fff;stroke:#b0103a;stroke-width:3;transform-box:fill-box;transform-origin:center;animation:pin 2.4s var(--ease) infinite}
-.wk .pins circle:nth-child(3n+1){animation-delay:.4s}.wk .pins circle:nth-child(3n+2){animation-delay:.8s}
-@keyframes pin{0%,100%{transform:scale(1)}50%{transform:scale(1.35)}}
-.wk-tip{position:absolute;transform:translate(-50%,calc(-100% - 10px));background:#fff;color:#161616;font:700 14px/1 var(--body);padding:9px 12px;border-radius:8px;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .2s;box-shadow:0 10px 24px rgba(0,0,0,.35)}
-.wk-tip::after{content:"Ver na loja";display:block;font-weight:500;font-size:12px;color:var(--crimson);margin-top:4px}
-.wk-tip.on{opacity:1}
-@media (max-width:900px){.shop-hero{grid-template-columns:minmax(0,1fr);padding-top:96px}.sh-art{max-width:560px;order:0;margin-bottom:24px}.sh-copy{order:1}.sh-k{margin-bottom:10px}}
-@media (max-width:560px){.bigsearch button::after{content:none}.bigsearch button{padding:0 16px}.bigsearch{padding-left:14px}.bigsearch input{font-size:16px}.shop-hero h1{font-size:clamp(44px,13vw,64px)}}
-@media (prefers-reduced-motion:reduce){.wk .pins circle{animation:none}}
+@media (max-width:560px){.bigsearch button::after{content:none}.bigsearch button{padding:0 16px}.bigsearch{padding-left:14px}.bigsearch input{font-size:16px}}
 
 /* marcas logo abaixo do herói, menores */
 .brands{padding:clamp(44px,6vw,80px) 0;border-top:1px solid rgba(255,255,255,.08)}
@@ -634,25 +608,6 @@ form.hsearch::before,form.bigsearch::before{content:none}
 .stats{gap:20px}
 
 /* cenário da loja */
-.sh-art{position:relative;justify-self:center;width:100%;max-width:700px;margin:0}
-.wk{width:100%;height:auto;display:block;max-height:none;border-radius:16px;box-shadow:0 40px 90px -40px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.07)}
-.wkwork .disc{transform-box:fill-box;transform-origin:center;animation:wkspin .5s linear infinite}
-.wkwork .sparks{animation:wkspark .18s steps(2,jump-none) infinite}
-.wkwork .sparks2{animation:wkspark2 .26s steps(2,jump-none) infinite}
-.wkwork .flash{transform-box:fill-box;transform-origin:center;animation:wkflash .2s ease-in-out infinite alternate}
-.wkwork .sway{transform-box:view-box;animation:wksway 4s ease-in-out infinite alternate}
-.wkwork .s1{transform-origin:430px 112px}
-.wkwork .s2{transform-origin:532px 112px;animation-delay:-1.3s}
-.wkwork .s3{transform-origin:652px 112px;animation-delay:-2.6s}
-@keyframes wkspin{to{transform:rotate(360deg)}}
-@keyframes wkspark{0%{opacity:.25}100%{opacity:1}}
-@keyframes wkspark2{0%{opacity:1}100%{opacity:.2}}
-@keyframes wkflash{from{opacity:.5;transform:scale(.85)}to{opacity:1;transform:scale(1.1)}}
-@keyframes wksway{from{transform:rotate(-1.1deg)}to{transform:rotate(1.1deg)}}
-.wk:hover .sway,.wk:focus-within .sway{animation-play-state:paused}
-.wk .hs.hint > *{filter:drop-shadow(0 0 5px #fff) drop-shadow(0 0 16px rgba(224,32,79,.9))}
-.wk .rack,.wk .peg,.wk .bench,.wk .tags{pointer-events:none}
-@media (prefers-reduced-motion:reduce){.wkwork .disc,.wkwork .sparks,.wkwork .sparks2,.wkwork .flash,.wkwork .sway{animation:none}}
 
 /* foto da loja na faixa In Company */
 .ic-in img{height:auto;max-height:none;object-fit:contain;border-radius:14px;box-shadow:0 30px 60px -30px rgba(0,0,0,.9)}
@@ -671,22 +626,10 @@ form.hsearch::before,form.bigsearch::before{content:none}
 @media (max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}}
 /* ===== ajustes de celular ===== */
 @media (max-width:900px){
-  .shop-hero{min-height:0;padding-top:94px;padding-bottom:40px}
-  .sh-art{max-width:none;order:0;margin-bottom:20px}
-  .sh-copy > p{margin:16px 0 20px;font-size:16px}
-  .shop-hero .ctas{gap:10px;margin-top:14px}
-  .shop-hero .ctas .btn{flex:1 1 0;min-width:0;justify-content:center;text-align:center;white-space:nowrap}
 }
 @media (max-width:560px){
-  .shop-hero{padding-bottom:104px}
-  .sh-k{font-size:13px;margin-bottom:12px}
-  .sh-tip{font-size:13px;align-items:flex-start;margin:22px 0 10px;gap:8px}
-  .sh-tip .dot{width:10px;height:10px;margin-top:3px;box-shadow:0 0 0 2px var(--crimson)}
-  .sh-cats{gap:7px}
-  .sh-cats a{font-size:13px;padding:7px 11px}
   .bigsearch input{font-size:15px}
   .bigsearch button{height:46px}
-  .shop-hero .ctas .btn{font-size:14px;padding:14px 10px}
   /* marcas: letras menores no celular */
   .brands{padding:36px 0}
   .brands .block-head h2{font-size:27px}
@@ -708,8 +651,6 @@ form.hsearch::before,form.bigsearch::before{content:none}
   .soc-i svg{width:18px;height:18px}
   .soc.away{opacity:0;pointer-events:none;transform:translateY(12px)}
   .soc{transition:opacity .25s,transform .25s}
-  .sh-copy > p{font-size:15.5px;line-height:1.5}
-  .sh-art{margin-bottom:16px}
   /* fim das seções não fica sob os flutuantes */
   footer{padding-bottom:96px}
 }
@@ -791,6 +732,57 @@ form.hsearch::before,form.bigsearch::before{content:none}
 /* o @ flutuante some quando o rodape aparece */
 .soc.hide,.wa.hide{opacity:0;pointer-events:none;transform:translateY(14px)}
 .soc,.wa{transition:opacity .3s var(--ease),transform .35s var(--ease)}
+
+/* ===== abertura da loja: profissional sendo equipado ===== */
+.equip{height:480vh}
+.stage{height:100svh;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr) 160px}
+.panel .btn{align-self:flex-start}
+.intro p{max-width:34ch;margin:22px 0 30px}
+.step h2{font-size:clamp(46px,min(6.6vw,12vh),124px);line-height:.92;text-wrap:balance}
+.step .lede{max-width:30ch;margin:18px 0 28px;font-size:clamp(17px,1.4vw,22px);line-height:1.4}
+.leader text{font-family:var(--body)}
+.layer{pointer-events:none}.layer.on{pointer-events:auto;cursor:pointer}
+.layer[data-k="8"]{transform:translateY(50px)}.layer.on[data-k="8"]{transform:none}
+.in-act .bigsearch{display:none}
+.rail-m{display:none}
+@media (max-width:1240px){.in-act{width:100%}.in-act .bigsearch{display:flex}.in-act>.btn{display:none}}
+@media (max-width:1000px){
+  .equip{height:400vh}
+  .stage{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);padding:84px var(--pad) 90px}
+  .figure{height:min(47svh,560px);margin:0 0 18px;min-width:0}
+  .panels{height:100%;min-height:0}
+  .panel{justify-content:flex-start}
+  .intro h1{font-size:clamp(42px,min(12vw,7.4svh),84px)}
+  .intro p{margin:12px 0 18px;font-size:16px}
+  .step h2{font-size:clamp(40px,min(12vw,7svh),76px)}
+  .step .lede{display:block;margin:8px 0 16px;font-size:16px}
+  .rail-m{display:block;position:absolute!important;left:var(--pad);right:var(--pad);top:76px;height:3px;border-radius:3px;background:rgba(255,255,255,.14);overflow:hidden}
+  .rail-m i{display:block;height:100%;background:var(--crimson-hot);transform:scaleX(0);transform-origin:0 0}
+}
+@media (max-width:1000px) and (max-height:560px){
+  .equip{height:420vh}
+  .stage{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr);padding:78px var(--pad) 16px;align-items:center}
+  .figure{order:2;height:calc(100svh - 96px);margin:0}
+  .panel{justify-content:center}.panels{height:100%}
+  .intro h1,.step h2{font-size:clamp(32px,11svh,52px)}
+}
+@media (min-width:761px){.cookie{left:20px;right:auto;bottom:20px;max-width:440px;flex-direction:column;align-items:stretch;padding:18px 20px;gap:12px}.cookie p{font-size:14.5px}.cookie div{flex-direction:row}}
+/* menu no celular */
+.mbtn{display:none}
+@media (max-width:1000px){
+  .mbtn{display:grid;place-items:center;width:46px;height:46px;flex:none;border:0;border-radius:10px;background:transparent;color:inherit;cursor:pointer;padding:0;margin:0 -8px 0 -16px}
+  .mbtn i,.mbtn i::before,.mbtn i::after{display:block;width:24px;height:2.5px;border-radius:2px;background:currentColor;transition:transform .3s var(--ease),background .2s}
+  .mbtn i{position:relative}.mbtn i::before,.mbtn i::after{content:"";position:absolute;left:0}.mbtn i::before{top:-7px}.mbtn i::after{top:7px}
+  .top.mopen .mbtn i{background:transparent}
+  .top.mopen .mbtn i::before{transform:translateY(7px) rotate(45deg)}.top.mopen .mbtn i::after{transform:translateY(-7px) rotate(-45deg)}
+  .top.mopen nav{display:flex!important;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;margin:0;padding:8px var(--pad) 20px;background:#161616;color:#fff;box-shadow:0 30px 40px -20px rgba(0,0,0,.6);max-height:calc(100svh - 70px);overflow-y:auto}
+  .top .tools{margin-left:auto}
+  .top.mopen nav a{display:block!important;opacity:1;padding:15px 0;font-size:18px;color:#fff!important;border-bottom:1px solid rgba(255,255,255,.12);box-shadow:none!important}
+  .top.mopen nav a::after{content:none}
+  .top.mopen nav a[aria-current=page]{color:#ff7c9b!important}
+  .top.mopen nav .navlgpd{align-self:flex-start;margin-top:18px;color:#fff;border-color:rgba(255,255,255,.5)}
+}
+@media (max-width:380px){.top .brand-tag{display:none}.top{gap:14px}}
 </style>
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="author" content="Fitassul">
@@ -826,276 +818,260 @@ form.hsearch::before,form.bigsearch::before{content:none}
     <a class="tool" href="https://www.fitassul.com.br/my-account/login" aria-label="Minha conta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c1-4.5 4.5-6.5 8-6.5s7 2 8 6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Entrar</span></a>
     <a class="tool cart" href="https://www.fitassul.com.br/loja/redirect_cart_service.php?loja=f1cag2ra" aria-label="Carrinho"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.5l2.2 11h10.6L20.5 8H7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9.5" cy="19.5" r="1.6" fill="currentColor"/><circle cx="17" cy="19.5" r="1.6" fill="currentColor"/></svg><span>Carrinho</span></a>
   </div>
+  <button type="button" class="mbtn" id="mbtn" aria-label="Abrir menu" aria-expanded="false"><i aria-hidden="true"></i></button>
 </header>
 
 <main id="main">
-<section class="shop-hero" id="inicio" aria-labelledby="h1">
-  <div class="sh-copy">
-    <span class="sh-k">Loja online Fitassul</span>
-    <h1 id="h1">Proteção da cabeça aos <span class="red">pés.</span></h1>
-    <p>EPIs, abrasivos, fitas e sinalização com compra direto no site. Pix, boleto ou cartão, e entrega para todo o Brasil.</p>
-    <form class="bigsearch" action="https://www.fitassul.com.br/loja/busca.php" method="get" role="search"><input type="hidden" name="loja" value="f1cag2ra"><label class="sr-only" for="q-bigsearch">Buscar produtos</label><input id="q-bigsearch" name="palavra_busca" type="search" placeholder="O que você procura? Ex.: luva nitrílica, PFF2, botina" autocomplete="off" required><button type="submit" aria-label="Buscar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button></form>
-    <div class="ctas"><a class="btn" href="https://shop.fitassul.com.br/">Comprar agora</a><a class="btn line" href="https://shop.fitassul.com.br/ofertas-fitassul">Ofertas da semana</a></div>
-    <p class="sh-tip"><span class="dot"></span>Toque em um equipamento da loja ou escolha a categoria:</p>
-    <ul class="sh-cats"><li><a href="https://shop.fitassul.com.br/cabeca">Cabeça</a></li><li><a href="https://shop.fitassul.com.br/olhos-e-face">Olhos e face</a></li><li><a href="https://shop.fitassul.com.br/auditivo">Audição</a></li><li><a href="https://shop.fitassul.com.br/respirador">Respiratória</a></li><li><a href="https://shop.fitassul.com.br/luvas">Luvas</a></li><li><a href="https://shop.fitassul.com.br/vestimenta">Vestimentas</a></li><li><a href="https://shop.fitassul.com.br/altura">Altura</a></li><li><a href="https://shop.fitassul.com.br/calcados">Calçados</a></li><li><a href="https://shop.fitassul.com.br/abrasivos">Abrasivos</a></li><li><a href="https://shop.fitassul.com.br/fitas">Fitas</a></li><li><a href="https://shop.fitassul.com.br/sinalizacao">Sinalização</a></li><li><a href="https://shop.fitassul.com.br/creme-protetivos">Cremes</a></li></ul>
-  </div>
-  <div class="sh-art">
-    <svg class="wk wkwork" viewBox="0 0 720 560" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Loja de EPI da Fitassul: toque em um equipamento para abrir a categoria">
-<defs>
-  <linearGradient id="sWall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#20242a"/><stop offset="1" stop-color="#15181c"/></linearGradient>
-  <linearGradient id="sFloor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e333a"/><stop offset="1" stop-color="#1a1d21"/></linearGradient>
-  <linearGradient id="sSteel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9dde2"/><stop offset="1" stop-color="#848b93"/></linearGradient>
-  <linearGradient id="sShelf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d656e"/><stop offset="1" stop-color="#3b4149"/></linearGradient>
-  <linearGradient id="sHat" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ccd1d6"/></linearGradient>
-  <linearGradient id="sVest" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d41545"/><stop offset="1" stop-color="#8d0c2e"/></linearGradient>
-  <radialGradient id="sLamp" cx="50%" cy="0%" r="90%"><stop offset="0" stop-color="#ffd9a0" stop-opacity=".38"/><stop offset="1" stop-color="#ffd9a0" stop-opacity="0"/></radialGradient>
-  <radialGradient id="sFlash" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff3cf" stop-opacity=".95"/><stop offset=".45" stop-color="#ffb02e" stop-opacity=".5"/><stop offset="1" stop-color="#ff7a00" stop-opacity="0"/></radialGradient>
-</defs>
+<section class="equip" id="inicio" aria-label="Proteção da cabeça aos pés">
+  <div class="stage">
+    <div class="ghost" aria-hidden="true"><span id="ghost">Fitassul</span></div>
+    <div class="panels">
+      <div class="panel intro on" data-s="0">
+        <h1 id="h1">Proteção da cabeça aos <span class="red">pés.</span></h1>
+        <p class="rise">EPIs e EPCs com compra online e entrega para todo o Brasil.</p>
+        <div class="in-act rise"><a class="btn" href="https://shop.fitassul.com.br/">Comprar agora</a><form class="bigsearch" action="https://www.fitassul.com.br/loja/busca.php" method="get" role="search"><input type="hidden" name="loja" value="f1cag2ra"><label class="sr-only" for="q-bigsearch">Buscar produtos</label><input id="q-bigsearch" name="palavra_busca" type="search" placeholder="O que você procura? Ex.: luva nitrílica, PFF2, botina" autocomplete="off" required><button type="submit" aria-label="Buscar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button></form></div>
+        <div class="hint rise"><span class="mouse"></span>Role para equipar o profissional</div>
+      </div>
+      <div class="panel step" data-s="1">
+        <div class="count rise"><b>01</b><span>/09</span></div>
+        <h2 class="rise">Cabeça</h2>
+        <p class="lede rise">Capacetes para impacto e choque elétrico.</p>
+        <a class="btn rise" href="https://shop.fitassul.com.br/cabeca">Ver proteção para cabeça</a>
+      </div>
+      <div class="panel step" data-s="2">
+        <div class="count rise"><b>02</b><span>/09</span></div>
+        <h2 class="rise">Olhos e face</h2>
+        <p class="lede rise">Óculos, protetores faciais e máscaras de solda.</p>
+        <a class="btn rise" href="https://shop.fitassul.com.br/olhos-e-face">Ver olhos e face</a>
+      </div>
+      <div class="panel step" data-s="3">
+        <div class="count rise"><b>03</b><span>/09</span></div>
+        <h2 class="rise">Audição</h2>
+        <p class="lede rise">Do plugue descartável ao abafador de capacete.</p>
+        <a class="btn rise" href="https://shop.fitassul.com.br/auditivo">Ver proteção auditiva</a>
+      </div>
+      <div class="panel step" data-s="4">
+        <div class="count rise"><b>04</b><span>/09</span></div>
+        <h2 class="rise">Respiração</h2>
+        <p class="lede rise">Respiradores PFF1, PFF2 e semifaciais com filtro.</p>
+        <a class="btn rise" href="https://shop.fitassul.com.br/respirador">Ver proteção respiratória</a>
+      </div>
+      <div class="panel step" data-s="5">
+        <div class="count rise"><b>05</b><span>/09</span></div>
+        <h2 class="rise">Mãos</h2>
+        <p class="lede rise">Uma luva para cada risco.</p>
+        <a class="btn rise" href="https://shop.fitassul.com.br/luvas">Ver luvas</a>
+      </div>
+      <div class="panel step" data-s="6">
+        <div class="count rise"><b>06</b><span>/09</span></div>
+        <h2 class="rise">Corpo</h2>
+        <p class="lede rise">Vestimentas para chuva, calor, eletricidade e químicos.</p>
+        <a class="btn rise" href="https://shop.fitassul.com.br/vestimenta">Ver vestimentas</a>
+      </div>
+      <div class="panel step" data-s="7">
+        <div class="count rise"><b>07</b><span>/09</span></div>
+        <h2 class="rise">Pés</h2>
+        <p class="lede rise">Botinas, sapatos e botas de PVC.</p>
+        <a class="btn rise" href="https://shop.fitassul.com.br/calcados">Ver calçados</a>
+      </div>
+      <div class="panel step" data-s="8">
+        <div class="count rise"><b>08</b><span>/09</span></div>
+        <h2 class="rise">Altura</h2>
+        <p class="lede rise">Cinturões, talabartes e trava-quedas.</p>
+        <a class="btn rise" href="https://shop.fitassul.com.br/altura">Ver trabalho em altura</a>
+      </div>
+      <div class="panel step" data-s="9">
+        <div class="count rise"><b>09</b><span>/09</span></div>
+        <h2 class="rise">Proteção coletiva</h2>
+        <p class="lede rise">Cones, fitas e sinalização para proteger a área toda.</p>
+        <a class="btn rise" href="https://shop.fitassul.com.br/sinalizacao">Ver sinalização</a>
+      </div>
+    </div>
 
-<!-- ===== ambiente ===== -->
-<rect width="720" height="452" fill="url(#sWall)"/>
-<rect y="452" width="720" height="108" fill="url(#sFloor)"/>
-<path d="M0 452h720v3H0z" fill="#000" opacity=".5"/>
-<g opacity=".35" stroke="#000" stroke-width="2">
-  <path d="M0 150h720M0 300h720M160 0v452M400 0v452M620 0v452"/>
-</g>
-<path d="M0 500h720v7H0z" fill="#ffcc00" opacity=".22"/>
-<path d="M0 500h40v7H0zM80 500h40v7H80zM160 500h40v7h-40zM240 500h40v7h-40zM320 500h40v7h-40zM400 500h40v7h-40zM480 500h40v7h-40zM560 500h40v7h-40zM640 500h40v7h-40z" fill="#ffcc00" opacity=".5"/>
+    <div class="figure" aria-hidden="true">
+      <svg viewBox="-150 0 450 650" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="gBody" x1="0" x2="1"><stop offset="0" stop-color="#383838"/><stop offset=".5" stop-color="#555555"/><stop offset="1" stop-color="#2d2d2d"/></linearGradient>
+          <radialGradient id="gHelmet" cx=".38" cy=".3" r=".8"><stop offset="0" stop-color="#ff4d76"/><stop offset=".35" stop-color="#d0103f"/><stop offset="1" stop-color="#6f0822"/></radialGradient>
+          <linearGradient id="gSuit" x1="0" x2="1"><stop offset="0" stop-color="#474747"/><stop offset=".45" stop-color="#707070"/><stop offset="1" stop-color="#343434"/></linearGradient>
+          <linearGradient id="gGear" x1="0" x2="1"><stop offset="0" stop-color="#151515"/><stop offset=".5" stop-color="#2d2d2d"/><stop offset="1" stop-color="#111111"/></linearGradient>
+          <linearGradient id="gLens" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#686868"/><stop offset=".5" stop-color="#1c1c1c"/><stop offset="1" stop-color="#7f1b3a"/></linearGradient>
+          <linearGradient id="gStrap" x1="0" x2="1"><stop offset="0" stop-color="#e0204f"/><stop offset="1" stop-color="#9a0c2f"/></linearGradient>
+          <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+          <linearGradient id="gCone" x1="0" x2="1"><stop offset="0" stop-color="#ff4d76"/><stop offset=".45" stop-color="#d0103f"/><stop offset="1" stop-color="#7d0a28"/></linearGradient>
+          <clipPath id="cHelmet"><path d="M114 80 Q112 38 150 36 Q188 38 186 80 Z"/></clipPath>
+        </defs>
 
-<!-- luminária + facho -->
-<path d="M548 0v34" stroke="#3a4049" stroke-width="4"/>
-<path d="M512 34h72l16 26H496z" fill="#2c3views"/>
-<path d="M512 34h72l16 26H496z" fill="#333a42"/>
-<ellipse cx="548" cy="60" rx="52" ry="7" fill="#ffe4b5" opacity=".55"/>
-<path d="M496 60h104l92 392H404z" fill="url(#sLamp)"/>
+        <ellipse cx="150" cy="622" rx="120" ry="16" fill="#000" opacity=".55" filter="url(#soft)"/>
 
-<!-- placa Fitassul -->
-<g>
-  <rect x="196" y="26" width="196" height="46" rx="5" fill="#fff"/>
-  <rect x="196" y="26" width="196" height="46" rx="5" fill="none" stroke="#000" stroke-opacity=".3" stroke-width="2"/>
-  <text x="294" y="60" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="29" font-weight="900" fill="#161616" letter-spacing="1">FITA<tspan fill="#b0103a">SS</tspan>UL</text>
-</g>
+        <!-- 8 proteção coletiva: barreira atrás do profissional -->
+        <g class="layer" data-k="8">
+          <g fill="url(#gGear)" stroke="#4a4a4a" stroke-width="1">
+            <path d="M-126 622 Q-126 610 -100 610 Q-74 610 -74 622 Z"/><rect x="-105" y="452" width="10" height="160" rx="4"/><rect x="-110" y="440" width="20" height="34" rx="6"/>
+            <path d="M282 622 Q282 610 308 610 Q334 610 334 622 Z"/><rect x="303" y="452" width="10" height="160" rx="4"/><rect x="298" y="440" width="20" height="34" rx="6"/>
+          </g>
+          <clipPath id="cBelt"><path d="M-90 450 Q104 462 298 450 V468 Q104 482 -90 468 Z"/></clipPath>
+          <g clip-path="url(#cBelt)"><rect x="-90" y="440" width="390" height="50" fill="#f2f2f2"/>
+            <path d="M-100 490l40-50M-68 490l40-50M-36 490l40-50M-4 490l40-50M28 490l40-50M60 490l40-50M92 490l40-50M124 490l40-50M156 490l40-50M188 490l40-50M220 490l40-50M252 490l40-50M284 490l40-50" stroke="#d0103f" stroke-width="13"/></g>
+        </g>
 
-<!-- ===== estante ===== -->
-<g class="rack">
-  <rect x="36" y="92" width="312" height="360" fill="#191c20"/>
-  <rect x="36" y="92" width="14" height="360" fill="url(#sShelf)"/>
-  <rect x="334" y="92" width="14" height="360" fill="url(#sShelf)"/>
-  <g>
-    <rect x="36" y="168" width="312" height="12" fill="url(#sShelf)"/><rect x="36" y="180" width="312" height="5" fill="#000" opacity=".4"/>
-    <rect x="36" y="258" width="312" height="12" fill="url(#sShelf)"/><rect x="36" y="270" width="312" height="5" fill="#000" opacity=".4"/>
-    <rect x="36" y="348" width="312" height="12" fill="url(#sShelf)"/><rect x="36" y="360" width="312" height="5" fill="#000" opacity=".4"/>
-    <rect x="36" y="440" width="312" height="12" fill="url(#sShelf)"/>
-  </g>
-</g>
+        <!-- corpo -->
+        <g fill="url(#gBody)" stroke="url(#gBody)">
+          <ellipse cx="150" cy="88" rx="33" ry="40" stroke="none"/>
+          <rect x="137" y="118" width="26" height="34" rx="6" stroke="none"/>
+          <path d="M84 170 Q88 150 150 146 Q212 150 216 170 L222 332 Q150 350 78 332 Z" stroke="none"/>
+          <path d="M92 172 L72 300 L64 392" stroke-width="32" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          <path d="M208 172 L228 300 L236 392" stroke-width="32" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          <circle cx="63" cy="404" r="17" stroke="none"/><circle cx="237" cy="404" r="17" stroke="none"/>
+          <path d="M124 322 L120 470 L118 588" stroke-width="44" stroke-linecap="round" fill="none"/>
+          <path d="M176 322 L180 470 L182 588" stroke-width="44" stroke-linecap="round" fill="none"/>
+          <ellipse cx="112" cy="604" rx="28" ry="13" stroke="none"/><ellipse cx="188" cy="604" rx="28" ry="13" stroke="none"/>
+        </g>
+        <!-- luz de recorte -->
+        <path d="M118 70 Q120 52 140 48 M84 172 L80 330 M92 176 L74 300 L66 388" fill="none" stroke="#ff4d76" stroke-opacity=".35" stroke-width="2"/>
+        <path d="M216 172 L222 330 M208 176 L226 300 L234 388 M182 340 L184 586" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/>
 
-<!-- CABEÇA: capacetes -->
-<a class="hs" href="https://shop.fitassul.com.br/cabeca" data-label="Proteção para a cabeça">
-  <g>
-    <ellipse cx="96" cy="166" rx="34" ry="6" fill="#000" opacity=".45"/>
-    <path d="M70 150q0-34 26-34t26 34z" fill="url(#sHat)"/><rect x="62" y="148" width="68" height="10" rx="5" fill="url(#sHat)"/><path d="M82 132h28v6H82z" fill="#b0103a"/>
-    <ellipse cx="176" cy="166" rx="34" ry="6" fill="#000" opacity=".45"/>
-    <path d="M150 150q0-34 26-34t26 34z" fill="#ffd21f"/><rect x="142" y="148" width="68" height="10" rx="5" fill="#ffd21f"/><path d="M162 132h28v6h-28z" fill="#b4910f"/>
-    <ellipse cx="256" cy="166" rx="34" ry="6" fill="#000" opacity=".45"/>
-    <path d="M230 150q0-34 26-34t26 34z" fill="#2f6fd0"/><rect x="222" y="148" width="68" height="10" rx="5" fill="#2f6fd0"/><path d="M242 132h28v6h-28z" fill="#1d4e96"/>
-  </g>
-</a>
+        <!-- 5 corpo -->
+        <g class="layer" data-k="5">
+          <g stroke="url(#gSuit)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+            <path d="M92 172 L72 300 L67 366" stroke-width="36"/>
+            <path d="M208 172 L228 300 L233 366" stroke-width="36"/>
+            <path d="M124 322 L120 470 L119 560" stroke-width="48"/>
+            <path d="M176 322 L180 470 L181 560" stroke-width="48"/>
+          </g>
+          <path d="M82 170 Q88 148 150 144 Q212 148 218 170 L224 336 Q150 354 76 336 Z" fill="url(#gSuit)"/>
+          <path d="M136 146 L150 174 L164 146" fill="none" stroke="#282828" stroke-width="3"/>
+          <line x1="150" y1="174" x2="150" y2="336" stroke="#282828" stroke-width="2"/>
+          <rect x="100" y="190" width="30" height="22" rx="3" fill="none" stroke="#282828" stroke-width="2"/>
+          <g filter="url(#glow)">
+            <rect x="80" y="250" width="142" height="13" fill="#f2f2f2"/>
+            <g stroke="#f2f2f2" stroke-width="11">
+              <line x1="96" y1="505" x2="144" y2="505"/><line x1="156" y1="505" x2="204" y2="505"/>
+              <line x1="54" y1="310" x2="89" y2="314"/><line x1="211" y1="314" x2="246" y2="310"/>
+            </g>
+          </g>
+        </g>
 
-<!-- OLHOS E FACE: óculos -->
-<a class="hs" href="https://shop.fitassul.com.br/olhos-e-face" data-label="Olhos e face">
-  <g>
-    <ellipse cx="104" cy="256" rx="44" ry="5" fill="#000" opacity=".45"/>
-    <path d="M62 226h84q6 0 6 7v9q0 10-10 10h-19q-6 0-9-5l-4-6-4 6q-3 5-9 5H72q-10 0-10-10v-9q0-7 6-7z" fill="#7fd0ea" fill-opacity=".85" stroke="#1b2026" stroke-width="3"/>
-    <path d="M68 230l14 18h-8l-12-15z" fill="#fff" opacity=".4"/>
-    <path d="M62 236h88" stroke="#1b2026" stroke-width="0"/>
-    <path d="M62 242h86q6 0 6 6v6q0 9-10 9H66q-10 0-10-9v-6q0-6 6-6z" fill="#1b2026" opacity=".35"/>
-  </g>
-</a>
+        <!-- 6 pés -->
+        <g class="layer" data-k="6">
+          <path d="M119 538 L118 594" stroke="url(#gGear)" stroke-width="54" stroke-linecap="round"/>
+          <path d="M181 538 L182 594" stroke="url(#gGear)" stroke-width="54" stroke-linecap="round"/>
+          <ellipse cx="108" cy="604" rx="35" ry="17" fill="url(#gGear)"/>
+          <ellipse cx="192" cy="604" rx="35" ry="17" fill="url(#gGear)"/>
+          <rect x="72" y="613" width="70" height="8" rx="3" fill="#e0204f"/>
+          <rect x="158" y="613" width="70" height="8" rx="3" fill="#e0204f"/>
+          <path d="M78 600 Q84 586 100 586" stroke="#747474" stroke-width="3" fill="none"/>
+          <path d="M222 600 Q216 586 200 586" stroke="#747474" stroke-width="3" fill="none"/>
+          <path d="M106 548 h26 M168 548 h26" stroke="#e0204f" stroke-width="3"/>
+        </g>
 
-<!-- RESPIRATÓRIA: respiradores -->
-<a class="hs" href="https://shop.fitassul.com.br/respirador" data-label="Proteção respiratória">
-  <g>
-    <ellipse cx="248" cy="256" rx="48" ry="5" fill="#000" opacity=".45"/>
-    <path d="M212 222q36-12 72 0l-4 24q-32 18-64 0z" fill="#eef1f4"/>
-    <path d="M248 216q18 0 36 6l-4 24q-14 9-32 9z" fill="#000" opacity=".08"/>
-    <circle cx="208" cy="240" r="14" fill="#b0103a"/><circle cx="288" cy="240" r="14" fill="#8f0c2e"/>
-    <circle cx="208" cy="240" r="5" fill="#000" opacity=".3"/><circle cx="288" cy="240" r="5" fill="#000" opacity=".3"/>
-    <ellipse cx="248" cy="246" rx="9" ry="7" fill="#c9ced4"/>
-  </g>
-</a>
+        <!-- 4 mãos -->
+        <g class="layer" data-k="4">
+          <path d="M67 352 L64 394" stroke="url(#gGear)" stroke-width="40" stroke-linecap="round"/>
+          <path d="M233 352 L236 394" stroke="url(#gGear)" stroke-width="40" stroke-linecap="round"/>
+          <circle cx="63" cy="406" r="21" fill="url(#gGear)"/><circle cx="237" cy="406" r="21" fill="url(#gGear)"/>
+          <path d="M50 400 v14 M58 404 v16 M66 404 v16 M74 400 v14 M226 400 v14 M234 404 v16 M242 404 v16 M250 400 v14" stroke="#e0204f" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/>
+          <line x1="46" y1="358" x2="88" y2="360" stroke="#e0204f" stroke-width="6"/>
+          <line x1="212" y1="360" x2="254" y2="358" stroke="#e0204f" stroke-width="6"/>
+        </g>
 
-<!-- LUVAS -->
-<a class="hs" href="https://shop.fitassul.com.br/luvas" data-label="Luvas">
-  <g>
-    <ellipse cx="120" cy="348" rx="66" ry="5" fill="#000" opacity=".45"/>
-    <g>
-      <rect x="64" y="292" width="11" height="26" rx="5" fill="#5f82a2"/><rect x="77" y="286" width="11" height="32" rx="5" fill="#5f82a2"/>
-      <rect x="90" y="289" width="11" height="29" rx="5" fill="#5f82a2"/><rect x="103" y="296" width="10" height="22" rx="5" fill="#5f82a2"/>
-      <rect x="62" y="300" width="52" height="48" rx="11" fill="#5f82a2"/>
-      <path d="M112 312q14-6 17 5t-11 14z" fill="#5f82a2"/>
-      <rect x="60" y="332" width="56" height="16" rx="4" fill="#3e5b75"/>
-      <path d="M62 300h52v9H62z" fill="#fff" opacity=".07"/>
-    </g>
-    <g>
-      <rect x="126" y="294" width="11" height="24" rx="5" fill="#49soft"/>
-      <rect x="126" y="294" width="11" height="24" rx="5" fill="#4a6b89"/><rect x="139" y="288" width="11" height="30" rx="5" fill="#4a6b89"/>
-      <rect x="152" y="291" width="11" height="27" rx="5" fill="#4a6b89"/><rect x="165" y="298" width="10" height="20" rx="5" fill="#4a6b89"/>
-      <rect x="124" y="302" width="52" height="46" rx="11" fill="#4a6b89"/>
-      <path d="M174 314q14-6 17 5t-11 13z" fill="#4a6b89"/>
-      <rect x="122" y="334" width="56" height="14" rx="4" fill="#36506a"/>
-    </g>
-  </g>
-</a>
+        <!-- 7 altura -->
+        <g class="layer" data-k="7" fill="none" stroke-linecap="round">
+          <path d="M150 150 Q240 120 266 26" stroke="#ffb3c4" stroke-width="4" stroke-dasharray="3 8"/>
+          <g stroke="url(#gStrap)" stroke-width="8">
+            <path d="M126 150 L122 314"/><path d="M174 150 L178 314"/>
+            <path d="M122 222 L178 222"/><path d="M118 314 L182 314"/>
+            <path d="M98 346 Q122 370 146 346"/><path d="M154 346 Q178 370 202 346"/>
+          </g>
+          <rect x="139" y="211" width="22" height="22" rx="4" fill="#e3e3e3" stroke="#141414" stroke-width="3"/>
+          <path d="M248 14 L284 14" stroke="#e3e3e3" stroke-width="7"/>
+          <circle cx="266" cy="27" r="9" stroke="#e3e3e3" stroke-width="4"/>
+        </g>
 
-<!-- CREMES -->
-<a class="hs" href="https://shop.fitassul.com.br/creme-protetivos" data-label="Cremes de proteção">
-  <g>
-    <ellipse cx="258" cy="346" rx="48" ry="5" fill="#000" opacity=".45"/>
-    <rect x="202" y="294" width="28" height="50" rx="6" fill="#fafbfc"/><rect x="202" y="294" width="9" height="50" fill="#000" opacity=".08"/>
-    <rect x="207" y="284" width="18" height="12" rx="4" fill="#1f5fa8"/><path d="M207 308h18M207 318h18" stroke="#b0103a" stroke-width="4" stroke-linecap="round"/>
-    <rect x="240" y="294" width="28" height="50" rx="6" fill="#f2f4f6"/><rect x="240" y="294" width="9" height="50" fill="#000" opacity=".1"/>
-    <rect x="245" y="284" width="18" height="12" rx="4" fill="#b0103a"/><path d="M245 308h18M245 318h18" stroke="#1f5fa8" stroke-width="4" stroke-linecap="round"/>
-    <rect x="278" y="294" width="28" height="50" rx="6" fill="#fafbfc"/><rect x="278" y="294" width="9" height="50" fill="#000" opacity=".08"/>
-    <rect x="283" y="284" width="18" height="12" rx="4" fill="#1f5fa8"/><path d="M283 308h18M283 318h18" stroke="#b0103a" stroke-width="4" stroke-linecap="round"/>
-  </g>
-</a>
+        <!-- 3 respiração -->
+        <g class="layer" data-k="3">
+          <path d="M120 100 L114 92 M180 100 L186 92" stroke="#141414" stroke-width="3"/>
+          <path d="M124 104 Q150 92 176 104 L172 124 Q150 136 128 124 Z" fill="#f0f0f0" stroke="#141414" stroke-width="2.5"/>
+          <circle cx="125" cy="118" r="11" fill="url(#gGear)"/><circle cx="175" cy="118" r="11" fill="url(#gGear)"/>
+          <circle cx="125" cy="118" r="4.5" fill="#e0204f"/><circle cx="175" cy="118" r="4.5" fill="#e0204f"/>
+          <rect x="144" y="114" width="12" height="10" rx="3" fill="#666666"/>
+        </g>
 
-<!-- CALÇADOS -->
-<a class="hs" href="https://shop.fitassul.com.br/calcados" data-label="Calçados de segurança">
-  <g>
-    <ellipse cx="136" cy="438" rx="92" ry="6" fill="#000" opacity=".45"/>
-    <path d="M58 386h36v28q0 7 13 10t21 12H58z" fill="#3b4149"/>
-    <rect x="54" y="424" width="78" height="14" rx="4" fill="#b0103a"/>
-    <path d="M58 392h36v9H58z" fill="#fff" opacity=".14"/><path d="M94 414q13 3 21 10t21 12H94z" fill="#000" opacity=".18"/>
-    <path d="M64 405h24M64 414h24" stroke="#c9ced4" stroke-width="3" stroke-linecap="round" opacity=".55"/>
-    <path d="M146 386h36v28q0 7 13 10t21 12h-70z" fill="#4a525b"/>
-    <rect x="142" y="424" width="78" height="14" rx="4" fill="#b0103a"/>
-    <path d="M146 392h36v9h-36z" fill="#fff" opacity=".14"/><path d="M182 414q13 3 21 10t21 12h-42z" fill="#000" opacity=".18"/>
-    <path d="M152 405h24M152 414h24" stroke="#dfe3e7" stroke-width="3" stroke-linecap="round" opacity=".55"/>
-  </g>
-</a>
+        <!-- 1 olhos -->
+        <g class="layer" data-k="1">
+          <path d="M112 84 L118 84 M182 84 L188 84" stroke="#141414" stroke-width="3"/>
+          <rect x="117" y="76" width="66" height="18" rx="8" fill="url(#gLens)"/>
+          <path d="M124 81 L142 81" stroke="#fff" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/>
+        </g>
 
-<!-- FITAS -->
-<a class="hs" href="https://shop.fitassul.com.br/fitas" data-label="Fitas adesivas">
-  <g>
-    <ellipse cx="262" cy="438" rx="56" ry="6" fill="#000" opacity=".45"/>
-    <ellipse cx="232" cy="408" rx="28" ry="26" fill="#e5c796"/><ellipse cx="232" cy="408" rx="11" ry="11" fill="#171717"/><ellipse cx="232" cy="408" rx="11" ry="11" fill="none" stroke="#f4e8d1" stroke-width="4"/>
-    <ellipse cx="292" cy="408" rx="28" ry="26" fill="#d9b887"/><ellipse cx="292" cy="408" rx="11" ry="11" fill="#171717"/><ellipse cx="292" cy="408" rx="11" ry="11" fill="none" stroke="#f4e8d1" stroke-width="4"/>
-    <ellipse cx="262" cy="372" rx="28" ry="26" fill="#efd9af"/><ellipse cx="262" cy="372" rx="11" ry="11" fill="#171717"/><ellipse cx="262" cy="372" rx="11" ry="11" fill="none" stroke="#f4e8d1" stroke-width="4"/>
-  </g>
-</a>
+        <!-- 2 audição -->
+        <g class="layer" data-k="2">
+          <path d="M112 78 L114 62 M188 78 L186 62" stroke="#141414" stroke-width="4"/>
+          <ellipse cx="111" cy="92" rx="12" ry="18" fill="url(#gGear)"/>
+          <ellipse cx="189" cy="92" rx="12" ry="18" fill="url(#gGear)"/>
+          <ellipse cx="111" cy="92" rx="4" ry="10" fill="#e0204f"/>
+          <ellipse cx="189" cy="92" rx="4" ry="10" fill="#e0204f"/>
+        </g>
 
-<g class="tags" aria-hidden="true">
-  <rect x="60" y="170" width="46" height="13" rx="2" fill="#f2f3f4"/><rect x="63" y="173" width="30" height="3" fill="#9aa0a7"/><rect x="63" y="178" width="20" height="3" fill="#b0103a"/>
-  <rect x="200" y="260" width="46" height="13" rx="2" fill="#f2f3f4"/><rect x="203" y="263" width="30" height="3" fill="#9aa0a7"/><rect x="203" y="268" width="20" height="3" fill="#b0103a"/>
-  <rect x="86" y="350" width="46" height="13" rx="2" fill="#f2f3f4"/><rect x="89" y="353" width="30" height="3" fill="#9aa0a7"/><rect x="89" y="358" width="20" height="3" fill="#b0103a"/>
-  <rect x="244" y="350" width="46" height="13" rx="2" fill="#f2f3f4"/><rect x="247" y="353" width="30" height="3" fill="#9aa0a7"/><rect x="247" y="358" width="20" height="3" fill="#b0103a"/>
-</g>
+        <!-- 0 cabeça -->
+        <g class="layer" data-k="0">
+          <path d="M114 80 Q112 38 150 36 Q188 38 186 80 Z" fill="url(#gHelmet)"/>
+          <g clip-path="url(#cHelmet)"><path d="M150 36 L150 80" stroke="#fff" stroke-opacity=".18" stroke-width="9"/></g>
+          <path d="M100 86 Q150 71 200 86 L200 92 Q150 80 100 92 Z" fill="#6f0822"/>
+          <path d="M124 52 Q130 44 140 41" stroke="#fff" stroke-opacity=".6" stroke-width="3" fill="none" stroke-linecap="round"/>
+        </g>
 
-<!-- ===== painel de ganchos ===== -->
-<g class="peg">
-  <rect x="392" y="92" width="312" height="214" rx="4" fill="#232931"/>
-  <rect x="392" y="92" width="312" height="214" rx="4" fill="none" stroke="#000" stroke-opacity=".4" stroke-width="3"/>
-  <g fill="#15181c">
-    <circle cx="412" cy="112" r="3"/><circle cx="442" cy="112" r="3"/><circle cx="472" cy="112" r="3"/><circle cx="502" cy="112" r="3"/><circle cx="532" cy="112" r="3"/><circle cx="562" cy="112" r="3"/><circle cx="592" cy="112" r="3"/><circle cx="622" cy="112" r="3"/><circle cx="652" cy="112" r="3"/><circle cx="682" cy="112" r="3"/>
-    <circle cx="412" cy="152" r="3"/><circle cx="442" cy="152" r="3"/><circle cx="472" cy="152" r="3"/><circle cx="502" cy="152" r="3"/><circle cx="532" cy="152" r="3"/><circle cx="562" cy="152" r="3"/><circle cx="592" cy="152" r="3"/><circle cx="622" cy="152" r="3"/><circle cx="652" cy="152" r="3"/><circle cx="682" cy="152" r="3"/>
-    <circle cx="412" cy="192" r="3"/><circle cx="442" cy="192" r="3"/><circle cx="472" cy="192" r="3"/><circle cx="502" cy="192" r="3"/><circle cx="532" cy="192" r="3"/><circle cx="562" cy="192" r="3"/><circle cx="592" cy="192" r="3"/><circle cx="622" cy="192" r="3"/><circle cx="652" cy="192" r="3"/><circle cx="682" cy="192" r="3"/>
-    <circle cx="412" cy="232" r="3"/><circle cx="442" cy="232" r="3"/><circle cx="472" cy="232" r="3"/><circle cx="502" cy="232" r="3"/><circle cx="532" cy="232" r="3"/><circle cx="562" cy="232" r="3"/><circle cx="592" cy="232" r="3"/><circle cx="622" cy="232" r="3"/><circle cx="652" cy="232" r="3"/><circle cx="682" cy="232" r="3"/>
-    <circle cx="412" cy="272" r="3"/><circle cx="442" cy="272" r="3"/><circle cx="472" cy="272" r="3"/><circle cx="502" cy="272" r="3"/><circle cx="532" cy="272" r="3"/><circle cx="562" cy="272" r="3"/><circle cx="592" cy="272" r="3"/><circle cx="622" cy="272" r="3"/><circle cx="652" cy="272" r="3"/><circle cx="682" cy="272" r="3"/>
-  </g>
-</g>
+        <!-- 8 proteção coletiva: cones na frente -->
+        <g class="layer" data-k="8">
+          <g transform="translate(-30 0) scale(1)" style="transform-box:view-box">
+            <ellipse cx="0" cy="622" rx="50" ry="8" fill="#000" opacity=".5"/>
+            <path d="M-7 494 Q0 488 7 494 L33 612 H-33 Z" fill="url(#gCone)"/>
+            <path d="M-13.4 523 H13.4 L18.5 546 H-18.5 Z M-23.4 568 H23.4 L28 589 H-28 Z" fill="#f2f2f2"/>
+            <path d="M2 490 Q5 491 7 494 L33 612 H14 Z" fill="#000" opacity=".18"/>
+            <rect x="-46" y="610" width="92" height="13" rx="4" fill="url(#gGear)" stroke="#4a4a4a" stroke-width="1"/>
+          </g>
+          <g transform="translate(270 0) scale(1)" style="transform-box:view-box">
+            <ellipse cx="0" cy="622" rx="50" ry="8" fill="#000" opacity=".5"/>
+            <path d="M-7 494 Q0 488 7 494 L33 612 H-33 Z" fill="url(#gCone)"/>
+            <path d="M-13.4 523 H13.4 L18.5 546 H-18.5 Z M-23.4 568 H23.4 L28 589 H-28 Z" fill="#f2f2f2"/>
+            <path d="M2 490 Q5 491 7 494 L33 612 H14 Z" fill="#000" opacity=".18"/>
+            <rect x="-46" y="610" width="92" height="13" rx="4" fill="url(#gGear)" stroke="#4a4a4a" stroke-width="1"/>
+          </g>
+        </g>
 
-<!-- AUDITIVO: abafadores pendurados -->
-<a class="hs" href="https://shop.fitassul.com.br/auditivo" data-label="Proteção auditiva">
-  <g class="sway s1">
-    <path d="M430 112v18" stroke="#8b939c" stroke-width="4"/>
-    <path d="M410 176q-4-44 20-44t20 44" fill="none" stroke="#20252a" stroke-width="9" stroke-linecap="round"/>
-    <rect x="398" y="172" width="24" height="44" rx="11" fill="#b0103a"/>
-    <rect x="438" y="172" width="24" height="44" rx="11" fill="#8f0c2e"/>
-    <rect x="403" y="179" width="8" height="30" rx="4" fill="#fff" opacity=".2"/>
-  </g>
-</a>
+        <!-- scanner -->
+        <g class="scan off" id="scan">
+          <rect x="30" y="-1.5" width="240" height="3" fill="#ff4d76" filter="url(#glow)"/>
+          <rect x="30" y="-40" width="240" height="40" fill="url(#scanFade)" opacity=".5"/>
+        </g>
+        <defs><linearGradient id="scanFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0204f" stop-opacity="0"/><stop offset="1" stop-color="#e0204f" stop-opacity=".45"/></linearGradient></defs>
 
-<!-- VESTIMENTA: colete no cabide -->
-<a class="hs" href="https://shop.fitassul.com.br/vestimenta" data-label="Vestimentas">
-  <g class="sway s2">
-    <path d="M532 112v14" stroke="#8b939c" stroke-width="4"/>
-    <path d="M516 142q16-16 32 0" fill="none" stroke="#b9c0c7" stroke-width="5" stroke-linecap="round"/>
-    <path d="M532 126v10" stroke="#b9c0c7" stroke-width="4"/>
-    <path d="M498 150q16-10 30-13l-3 22 7 8 7-8-3-22q14 3 30 13l-7 128h-54z" fill="url(#sVest)"/>
-    <path d="M490 206h84v13h-84zM490 232h84v13h-84z" fill="#eef1f3"/>
-    <path d="M490 210h84v6h-84zM490 236h84v6h-84z" fill="#ffd500" opacity=".8"/>
-    <path d="M498 150q16-10 30-13l-3 22-20 12z" fill="#fff" opacity=".08"/>
-  </g>
-</a>
+        <g id="flashes"></g>
 
-<!-- ALTURA: cinturão pendurado -->
-<a class="hs" href="https://shop.fitassul.com.br/altura" data-label="Trabalho em altura">
-  <g class="sway s3">
-    <path d="M652 112v16" stroke="#8b939c" stroke-width="4"/>
-    <path d="M628 132h48v14h-48z" fill="#ffcc00"/>
-    <path d="M636 146l12 60M668 146l-12 60" stroke="#ffcc00" stroke-width="11" stroke-linecap="round" fill="none"/>
-    <path d="M636 146l12 60M668 146l-12 60" stroke="#000" stroke-opacity=".14" stroke-width="3" fill="none"/>
-    <rect x="636" y="200" width="32" height="26" rx="6" fill="url(#sSteel)"/>
-    <circle cx="652" cy="213" r="7" fill="none" stroke="#5c636c" stroke-width="4"/>
-    <path d="M638 226l-8 48M666 226l8 48" stroke="#ffcc00" stroke-width="10" stroke-linecap="round" fill="none"/>
-    <rect x="622" y="268" width="26" height="12" rx="4" fill="#ffcc00"/>
-    <rect x="656" y="268" width="26" height="12" rx="4" fill="#e0b400"/>
-  </g>
-</a>
+        <!-- ponteiro -->
+        <g class="leader off" id="leader">
+          <line id="ldLine" x1="-140" y1="0" x2="150" y2="0" stroke="#e0204f" stroke-width="1.5"/>
+          <circle id="ldDot" cx="150" cy="0" r="5" fill="#ff4d76" filter="url(#glow)"/>
+          <circle id="ldPulse" class="pulse" cx="150" cy="0" r="5" fill="none" stroke="#ff4d76" stroke-width="2"/>
+          <text id="ldText" x="-140" y="-12">Capacete</text>
+          <text id="ldSub" class="sub" x="-140" y="18">EPI 01</text>
+        </g>
+      </svg>
+    </div>
 
-<!-- ===== bancada ===== -->
-<g class="bench">
-  <rect x="384" y="330" width="320" height="18" rx="3" fill="#6b737c"/>
-  <rect x="384" y="348" width="320" height="8" fill="#000" opacity=".35"/>
-  <rect x="402" y="356" width="18" height="96" fill="#3b4149"/>
-  <rect x="668" y="356" width="18" height="96" fill="#3b4149"/>
-  <rect x="402" y="400" width="284" height="10" fill="#333a42"/>
-</g>
-
-<!-- ABRASIVOS: esmerilhadeira na bancada -->
-<a class="hs" href="https://shop.fitassul.com.br/abrasivos" data-label="Abrasivos e discos">
-  <g>
-    <ellipse cx="540" cy="330" rx="96" ry="7" fill="#000" opacity=".35"/>
-    <g>
-      <ellipse cx="428" cy="330" rx="34" ry="8" fill="#000" opacity=".35"/>
-      <ellipse cx="428" cy="326" rx="32" ry="8" fill="#6d757e"/>
-      <rect x="396" y="308" width="64" height="18" fill="#7b838c"/>
-      <ellipse cx="428" cy="308" rx="32" ry="8" fill="#949ca5"/>
-      <ellipse cx="428" cy="308" rx="9" ry="2.6" fill="#1a1d21"/>
-      <path d="M396 314h64" stroke="#5f666e" stroke-width="1.5"/><path d="M396 320h64" stroke="#5f666e" stroke-width="1.5"/>
-    </g>
-    <g transform="translate(26 -20)">
-      <path d="M556 278a36 36 0 0 1 36 36h-14a22 22 0 0 0-22-22z" fill="#1b1f24"/><path d="M520 314a36 36 0 0 1 36-36v-13a49 49 0 0 0-49 49z" fill="#1b1f24"/>
-      <circle cx="556" cy="314" r="30" fill="#565e67"/>
-      <circle class="disc" cx="556" cy="314" r="30" fill="none" stroke="#9aa2ab" stroke-width="2.5" stroke-dasharray="9 11"/>
-      <circle cx="556" cy="314" r="30" fill="none" stroke="#31363c" stroke-width="2"/>
-      <circle cx="556" cy="314" r="11" fill="#b0103a"/><circle cx="556" cy="314" r="4" fill="#1a1d21"/>
-      <rect x="440" y="294" width="110" height="36" rx="17" fill="#8d959e"/>
-      <rect x="440" y="294" width="110" height="14" rx="7" fill="#fff" opacity=".3"/>
-      <rect x="440" y="318" width="110" height="12" rx="6" fill="#000" opacity=".2"/>
-      <rect x="446" y="300" width="48" height="24" rx="11" fill="#b0103a"/>
-      <rect x="428" y="301" width="18" height="22" rx="5" fill="#3d444b"/>
-      <g class="flash"><ellipse cx="572" cy="332" rx="44" ry="20" fill="url(#sFlash)"/></g>
-      <g class="sparks" stroke="#ffc247" stroke-width="3" stroke-linecap="round" fill="none"><path d="M582 330l26 8M578 338l22 18M570 342l10 22M586 322l30-6"/></g>
-      <g class="sparks2" fill="#ffd97a"><circle cx="620" cy="348" r="3"/><circle cx="604" cy="366" r="2.5"/><circle cx="582" cy="372" r="2"/></g>
-    </g>
-  </g>
-</a>
-
-<!-- SINALIZAÇÃO: cone no chão -->
-<a class="hs" href="https://shop.fitassul.com.br/sinalizacao" data-label="Sinalização">
-  <g>
-    <ellipse cx="376" cy="536" rx="54" ry="8" fill="#000" opacity=".45"/>
-    <path d="M376 412l-34 120h68z" fill="#f04e1f"/>
-    <path d="M376 412l34 120h-34z" fill="#000" opacity=".14"/>
-    <path d="M367 448h18l5 21h-28zM358 486h36l6 21h-48z" fill="#fff"/>
-    <rect x="330" y="528" width="92" height="15" rx="4" fill="#2b2f34"/>
-  </g>
-</a>
-</svg>
-
-    <div class="wk-tip" id="wkTip" aria-hidden="true"></div>
+    <ol class="rail" aria-label="Categorias de proteção">
+      <li><button type="button" data-go="1">Cabeça</button></li>
+      <li><button type="button" data-go="2">Olhos e face</button></li>
+      <li><button type="button" data-go="3">Audição</button></li>
+      <li><button type="button" data-go="4">Respiração</button></li>
+      <li><button type="button" data-go="5">Mãos</button></li>
+      <li><button type="button" data-go="6">Corpo</button></li>
+      <li><button type="button" data-go="7">Pés</button></li>
+      <li><button type="button" data-go="8">Altura</button></li>
+      <li><button type="button" data-go="9">Proteção coletiva</button></li>
+    </ol>
+    <span class="rail-m" aria-hidden="true"><i id="railFill"></i></span>
   </div>
 </section>
 
@@ -1231,7 +1207,7 @@ form.hsearch::before,form.bigsearch::before{content:none}
     <div><h4>Fitassul</h4><ul>
       <li><a href="index.html">Site institucional</a></li>
       <li><a href="in-company.html">In Company</a></li>
-      <li><a href="index.html#empresa">Empresa</a></li>
+      
       </ul></div>
     <div><h4>Privacidade</h4><ul>
       <li><button type="button" class="flnk" data-lgpd data-lgpd-tab="privacidade">Política de Privacidade</button></li>
@@ -1288,7 +1264,51 @@ form.hsearch::before,form.bigsearch::before{content:none}
   }
   if(document.fonts){ Promise.race([document.fonts.ready, new Promise(r=>setTimeout(r,600))]).then(start); } else start();
 
-  const tapes=[]; function equipTick(){} function tapeTick(){}
+  const tapes=[];
+  /* profissional: um EPI por etapa, e a proteção coletiva no fim */
+  const equip=$('.equip'), panels=$$('.panel'), layers=$$('.layer'), railBtns=$$('.rail button');
+  const leader=$('#leader'), ldLine=$('#ldLine'), ldDot=$('#ldDot'), ldPulse=$('#ldPulse'), ldText=$('#ldText'), ldSub=$('#ldSub');
+  const scan=$('#scan'), flashes=$('#flashes'), ghost=$('#ghost'), railFill=$('#railFill');
+  const names=['Fitassul','Cabeça','Olhos','Audição','Respiração','Mãos','Corpo','Pés','Altura','Coletiva'];
+  const targets=[[140,46,'Capacete'],[124,85,'Óculos de segurança'],[111,92,'Abafador'],[125,118,'Respirador'],
+    [63,406,'Luvas'],[96,256,'Vestimenta refletiva'],[106,600,'Botina'],[124,222,'Cinturão'],[-90,428,'Isolamento']];
+  const N=targets.length; let state=-1, gt=0;
+  function flashAt(x,y){
+    if(reduce) return;
+    const c=document.createElementNS('http://www.w3.org/2000/svg','circle');
+    Object.entries({cx:x,cy:y,r:14,fill:'none',stroke:'#ff4d76','stroke-width':3,class:'flash'}).forEach(([k,v])=>c.setAttribute(k,v));
+    flashes.append(c); setTimeout(()=>c.remove(),900);
+  }
+  function setGhost(t,fw){
+    if(reduce){ ghost.textContent=t; return; }
+    clearTimeout(gt); ghost.className=fw?'out':'in';
+    gt=setTimeout(()=>{ ghost.textContent=t; ghost.className=fw?'in':'out'; requestAnimationFrame(()=>requestAnimationFrame(()=>ghost.className='')); },260);
+  }
+  function setState(s){
+    if(s===state) return;
+    const prev=state; state=s;
+    panels.forEach((p,i)=>{ p.classList.toggle('on',i===s); p.inert=i!==s; });
+    layers.forEach(l=>l.classList.toggle('on',+l.dataset.k<s));
+    railBtns.forEach((b,i)=>{ b.classList.toggle('done',i<s-1); b.classList.toggle('cur',i===s-1);
+      i===s-1?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current'); });
+    setGhost(names[s],s>prev);
+    leader.classList.toggle('off',!s); scan.classList.toggle('off',!s);
+    if(!s) return;
+    const [x,y,label]=targets[s-1];
+    leader.style.transform=scan.style.transform=`translateY(${y}px)`;
+    ldLine.setAttribute('x2',x); ldDot.setAttribute('cx',x); ldPulse.setAttribute('cx',x);
+    ldText.textContent=label; ldSub.textContent=s===N?'EPC':'EPI';
+    if(s>prev) flashAt(x,y);
+  }
+  function equipTick(){
+    const total=equip.offsetHeight-innerHeight, q=clamp(-equip.getBoundingClientRect().top/total);
+    setState(Math.min(N,Math.floor(q*(N+1))));
+    railFill.style.transform=`scaleX(${q.toFixed(4)})`;
+  }
+  const goStep=k=>{ const total=equip.offsetHeight-innerHeight; scrollTo({top:equip.offsetTop+((k+.5)/(N+1))*total,behavior:reduce?'auto':'smooth'}); };
+  railBtns.forEach(b=>b.addEventListener('click',()=>goStep(+b.dataset.go)));
+  layers.forEach(l=>l.addEventListener('click',()=>{ const a=panels[+l.dataset.k+1].querySelector('a.btn'); if(a) location.href=a.href; }));
+  function tapeTick(){}
 
   /* segmentos */
   const track = $('#track'), segBar = $('#segBar'), segPrev = $('#segPrev'), segNext = $('#segNext');
@@ -1712,19 +1732,6 @@ form.hsearch::before,form.bigsearch::before{content:none}
   if(q && window.matchMedia('(max-width:560px)').matches) q.placeholder='O que você procura?';
 })();
 </script>
-<script>
-(function(){
-  const tip=document.getElementById('wkTip'), art=document.querySelector('.sh-art'); if(!tip||!art) return;
-  const hs=[...art.querySelectorAll('.hs')]; let i=0, auto=true;
-  const show=a=>{ const r=a.getBoundingClientRect(), b=art.getBoundingClientRect();
-    tip.textContent=a.dataset.label; tip.style.left=(r.left+r.width/2-b.left)+'px'; tip.style.top=(r.top-b.top)+'px'; tip.classList.add('on'); };
-  const hide=()=>tip.classList.remove('on');
-  hs.forEach(a=>{ ['pointerenter','focus'].forEach(e=>a.addEventListener(e,()=>{auto=false;hs.forEach(x=>x.classList.remove('hint'));show(a);}));
-                  ['pointerleave','blur'].forEach(e=>a.addEventListener(e,hide)); });
-  setInterval(()=>{ if(!auto||!hs.length) return; hs.forEach(x=>x.classList.remove('hint')); hs[i%hs.length].classList.add('hint'); i++; },1700);
-  setTimeout(()=>{ if(auto&&hs.length) hs[0].classList.add('hint'); },800);
-})();
-</script>
 
 <dialog class="dx" id="dx" aria-labelledby="dxT">
   <button type="button" class="dx-x" id="dxX" aria-label="Fechar">&times;</button>
@@ -1874,6 +1881,16 @@ form.hsearch::before,form.bigsearch::before{content:none}
     [soc,wa].forEach(function(e){ if(e) e.classList.toggle('hide',vis); });
     if(vis && soc) soc.classList.remove('open');
   },{rootMargin:'0px 0px -10% 0px'}).observe(f);
+})();
+</script>
+<script>
+(function(){
+  var t=document.getElementById('top'), b=document.getElementById('mbtn'); if(!t||!b) return;
+  function set(o){ t.classList.toggle('mopen',o); b.setAttribute('aria-expanded',o); b.setAttribute('aria-label',o?'Fechar menu':'Abrir menu'); }
+  b.addEventListener('click',function(){ set(!t.classList.contains('mopen')); });
+  t.querySelector('nav').addEventListener('click',function(e){ if(e.target.closest('a,button')) set(false); });
+  document.addEventListener('click',function(e){ if(!t.contains(e.target)) set(false); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&t.classList.contains('mopen')){ set(false); b.focus(); } });
 })();
 </script>
 </body>

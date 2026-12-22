@@ -813,8 +813,8 @@ footer ul a:hover{color:#fff}
 @keyframes build{0%{opacity:0;transform:translateY(-140%) rotate(var(--r,0deg)) scale(1.1)}55%{opacity:1}72%{transform:translateY(5%) scaleY(.9)}86%{transform:translateY(-2%) scaleY(1.02)}100%{opacity:1;transform:none}}
 .ready .fade.d0{transition-delay:1s}.ready .fade.d1{transition-delay:2s}.ready .fade.d2{transition-delay:2.15s}
 
-h2 .wd{display:inline-block;overflow:hidden;vertical-align:top;padding:.12em .02em .14em;margin:-.12em -.02em -.14em}
-h2 .wi{display:inline-block;transform:translateY(112%) rotate(5deg);transform-origin:0 100%;transition:transform .9s cubic-bezier(.2,.9,.2,1);transition-delay:calc(var(--j) * .07s)}
+h2 .wd{display:inline-block;overflow:hidden;vertical-align:top;padding:.16em .02em .26em;margin:-.16em -.02em -.26em}
+h2 .wi{display:inline-block;transform:translateY(135%) rotate(5deg);transform-origin:0 100%;transition:transform .9s cubic-bezier(.2,.9,.2,1);transition-delay:calc(var(--j) * .07s)}
 h2.split-in .wi{transform:none}
 
 .btn{transition:transform .15s,box-shadow .15s,background .2s,translate .35s var(--ease)}
@@ -1333,6 +1333,78 @@ body.sub #main>section.contact:first-child{padding-top:clamp(130px,13vw,190px)}
 /* o @ flutuante some quando o rodape aparece */
 .soc.hide,.wa.hide{opacity:0;pointer-events:none;transform:translateY(14px)}
 .soc,.wa{transition:opacity .3s var(--ease),transform .35s var(--ease)}
+
+/* ganhos: palco escuro com uma cena animada por item */
+.gn-stage{background:radial-gradient(ellipse 70% 60% at 82% 8%,rgba(176,16,58,.55),transparent 70%),linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px) 0 0/36px 36px,linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px) 0 0/36px 36px,#141414;color:#fff;box-shadow:0 40px 70px -40px rgba(23,23,23,.75);align-content:stretch;padding:clamp(24px,2.6vw,44px)}
+.gn-p{display:flex;flex-direction:column;justify-content:space-between;gap:clamp(18px,2vw,30px)}
+.gn-p h4{color:#fff}.gn-p p{color:#c6c6c6;max-width:48ch}
+.gn-art{width:100%;max-height:270px;flex:0 1 auto;min-height:0;fill:none;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.gn-art text{font:600 14px var(--body);fill:#bdbdbd;stroke:none}
+.gn-art .ln{stroke:#ff4d76;stroke-width:3.5}.gn-art .dim{stroke:#6a6a6a;stroke-width:2.5;stroke-dasharray:2 9}
+.gn-art .gridl{stroke:rgba(255,255,255,.14);stroke-width:1.2}.gn-art .lim{stroke:#9a9a9a;stroke-width:1.5;stroke-dasharray:7 7}
+.gn-art .pt{fill:#fff;stroke:#ff4d76;stroke-width:3}.gn-art .draw{stroke-dasharray:1}
+.gn-art .ck{stroke:#ff4d76;stroke-width:4}
+.a0 .sq rect{fill:#4b4b4b}.a0 .sq .dn{fill:#2c2c2c;stroke:#5a5a5a;stroke-width:1}
+.a1 .go{offset-rotate:0deg}.a1 .slow{fill:#8a8a8a;offset-path:path("M40 66 H150 V96 H90 V118 H260 V66 H350 V110 H440")}
+.a1 .fast{fill:#fff;offset-path:path("M40 188 H440")}.a1 .ring{stroke:#ff4d76;stroke-width:3}
+.a2 .doc rect{fill:#2b2b2b;stroke:#8a8a8a;stroke-width:1.6}.a2 .doc path{stroke:#8a8a8a;stroke-width:2.4}
+.a2 .one rect{fill:#fff}.a2 .one path{stroke:#b9b9b9;stroke-width:4}.a2 .one .ck{stroke:#b0103a;stroke-width:7}
+.a3 .bx{fill:rgba(255,255,255,.07);stroke:rgba(255,255,255,.13)}.a3 circle{fill:#5a5a5a}.a3 text{fill:#fff;font-size:15px}
+.a4 .al{fill:#ff4d76;transform-box:fill-box;transform-origin:center}.a4 .late,.a5 text{fill:#fff}
+.a5 .ar{fill:rgba(255,77,118,.32);stroke:#ff4d76;stroke-width:3;transform-origin:240px 126px}
+.a6 rect{transform-box:fill-box;transform-origin:center}.a6 .keep{fill:#d0103f}.a6 .rd{fill:#3a3a3a;opacity:.25;transform:scale(.45)}
+.gn-b{position:relative;overflow:hidden}
+.gn.auto .gn-b.on::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--crimson);transform-origin:0 0;animation:gnT 5.6s linear both}
+.gn.auto.off .gn-b.on::after{animation-play-state:paused}
+@keyframes gnT{from{transform:scaleX(0)}}
+@media (prefers-reduced-motion:no-preference){
+  .gn.see .gn-p.on .draw{animation:gnD 1.5s .25s var(--ease) both}
+  .gn.see .gn-p.on .late{animation:gnF .5s 1.3s both}
+  .gn.see .gn-p.on .a0 .dn{animation:gnDn .7s var(--d) var(--ease) both}
+  .gn.see .gn-p.on .a0 .pt{animation:gnF .4s 1.5s both}
+  .gn.see .gn-p.on .slow{animation:gnGo 5.4s linear infinite}
+  .gn.see .gn-p.on .fast{animation:gnGo 1.5s cubic-bezier(.5,0,.3,1) infinite}
+  .gn.see .gn-p.on .doc{animation:gnDoc 3.6s var(--d) cubic-bezier(.6,0,.3,1) infinite}
+  .gn.see .gn-p.on .one .ck{animation-delay:.9s}
+  .gn.see .gn-p.on .rw{animation:gnRw .55s var(--d) var(--ease) both}
+  .gn.see .gn-p.on .rw .ck{animation:gnD .45s calc(var(--d) + .4s) both}
+  .gn.see .gn-p.on .al{animation:gnAl 1.3s 1.1s ease-in-out infinite both}
+  .gn.see .gn-p.on .ar{animation:gnAr 1s .2s cubic-bezier(.3,1.4,.5,1) both}
+  .gn.see .gn-p.on .rd{animation:gnRd .7s calc(.5s + var(--d)) var(--ease) both}
+  .gn.see .gn-p.on .keep{animation:gnKp .7s calc(.5s + var(--d)) var(--ease) both}
+}
+@keyframes gnD{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes gnF{from{opacity:0}}
+@keyframes gnDn{from{fill:#b0103a;stroke:#b0103a}}
+@keyframes gnGo{from{offset-distance:0%}to{offset-distance:100%}}
+@keyframes gnDoc{0%,18%{transform:none;opacity:1}55%{transform:translate(var(--x),var(--y)) scale(.9);opacity:0}56%,80%{transform:none;opacity:0}100%{opacity:1}}
+@keyframes gnRw{from{opacity:0;transform:translateX(-26px)}}
+@keyframes gnAl{0%,100%{transform:scale(1)}50%{transform:scale(1.55)}}
+@keyframes gnAr{from{transform:scale(0);opacity:0}}
+@keyframes gnRd{from{opacity:1;transform:none;fill:#6a6a6a}}
+@keyframes gnKp{from{fill:#6a6a6a}}
+@media (max-width:900px){
+  .gn-list{display:flex;overflow-x:auto;gap:8px;margin-inline:calc(var(--pad)*-1);padding:2px var(--pad) 6px;scrollbar-width:none}
+  .gn-list::-webkit-scrollbar{display:none}
+  .gn-b{width:auto;flex:none;white-space:nowrap;padding:9px 16px 10px 9px;background:#fff}
+  .gn-stage{padding:22px 20px 26px}.gn-art{max-height:210px}
+}
+@media (max-width:600px){.gn-art text{font-size:18px}.a3 text{font-size:18px}}
+/* menu no celular */
+.mbtn{display:none}
+@media (max-width:1000px){
+  .mbtn{display:grid;place-items:center;width:46px;height:46px;flex:none;border:0;border-radius:10px;background:transparent;color:inherit;cursor:pointer;padding:0;margin:0 -8px 0 -16px}
+  .mbtn i,.mbtn i::before,.mbtn i::after{display:block;width:24px;height:2.5px;border-radius:2px;background:currentColor;transition:transform .3s var(--ease),background .2s}
+  .mbtn i{position:relative}.mbtn i::before,.mbtn i::after{content:"";position:absolute;left:0}.mbtn i::before{top:-7px}.mbtn i::after{top:7px}
+  .top.mopen .mbtn i{background:transparent}
+  .top.mopen .mbtn i::before{transform:translateY(7px) rotate(45deg)}.top.mopen .mbtn i::after{transform:translateY(-7px) rotate(-45deg)}
+  .top.mopen nav{display:flex!important;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;margin:0;padding:8px var(--pad) 20px;background:#161616;color:#fff;box-shadow:0 30px 40px -20px rgba(0,0,0,.6);max-height:calc(100svh - 70px);overflow-y:auto}
+  .top .tools{margin-left:auto}
+  .top.mopen nav a{display:block!important;opacity:1;padding:15px 0;font-size:18px;color:#fff!important;border-bottom:1px solid rgba(255,255,255,.12);box-shadow:none!important}
+  .top.mopen nav a::after{content:none}
+  .top.mopen nav a[aria-current=page]{color:#ff7c9b!important}
+  .top.mopen nav .navlgpd{align-self:flex-start;margin-top:18px;color:#fff;border-color:rgba(255,255,255,.5)}
+}
 </style>
 </head>
 <body class="sub">
@@ -1342,12 +1414,13 @@ body.sub #main>section.contact:first-child{padding-top:clamp(130px,13vw,190px)}
 <header class="top" id="top">
   <a class="brand" href="index.html" aria-label="Fitassul, início"><img class="lg-d" src="img/logo.png" alt="Fitassul"><img class="lg-w" src="img/logo-mono.png" alt=""></a>
   <nav aria-label="Principal">
-    <a href="index.html#empresa">Empresa</a>
+    <a href="index.html">Institucional</a>
     <a href="in-company.html" aria-current="page">In Company</a>
     <a href="contato.html">Contato</a>
     <button type="button" class="navlgpd" data-lgpd>LGPD</button>
   </nav>
   <a class="btn" href="loja.html">Visitar a loja</a>
+  <button type="button" class="mbtn" id="mbtn" aria-label="Abrir menu" aria-expanded="false"><i aria-hidden="true"></i></button>
 </header>
 
 <main id="main">
@@ -1379,7 +1452,7 @@ body.sub #main>section.contact:first-child{padding-top:clamp(130px,13vw,190px)}
           <h3>Em grandes volumes de consumo de EPIs, o BID otimiza apenas o preço, enquanto o modelo In Company atua na cadeia completa de gestão do EPI.</h3>
           <p>EPIs já têm preços competitivos. O ganho que ninguém explora está na gestão. Com produtos a preço de mercado e gestão de toda a cadeia, a economia passa a ser recorrente, não pontual.</p>
         </div>
-        <div class="gains-h reveal"><span class="tagline">O que a sua planta ganha com o Fitassul In Company</span></div><div class="gn reveal"><div class="gn-list" role="tablist" aria-label="O que a sua planta ganha"><button type="button" class="gn-b on" data-g="0" role="tab" aria-selected="true"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></i><span>Capital imobilizado</span></button><button type="button" class="gn-b" data-g="1" role="tab" aria-selected="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.5-5.8"/><path d="M20 4v5h-5"/></svg></i><span>Produtividade operacional</span></button><button type="button" class="gn-b" data-g="2" role="tab" aria-selected="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></svg></i><span>Processos administrativos</span></button><button type="button" class="gn-b" data-g="3" role="tab" aria-selected="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="11" r="2.4"/><path d="M5.5 17q3.5-3 7 0M15 10h4M15 14h3"/></svg></i><span>Controle e rastreabilidade</span></button><button type="button" class="gn-b" data-g="4" role="tab" aria-selected="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21h18"/><rect class="b1" x="5" y="11" width="3.6" height="7" rx="1"/><rect class="b2" x="10.2" y="7" width="3.6" height="11" rx="1"/><rect class="b3" x="15.4" y="13" width="3.6" height="5" rx="1"/></svg></i><span>Gestão de consumo</span></button><button type="button" class="gn-b" data-g="5" role="tab" aria-selected="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 4h6v3H9z"/><path d="M6 6h12v15H6z"/><path d="M9.5 12.5l2 2 3.5-4"/></svg></i><span>Suporte técnico</span></button><button type="button" class="gn-b" data-g="6" role="tab" aria-selected="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h10M4 12h16M4 18h7"/><circle cx="18" cy="6" r="2.2"/><circle cx="14" cy="18" r="2.2"/></svg></i><span>Padronização do portfólio</span></button></div><div class="gn-stage"><div class="gn-p on" data-g="0" role="tabpanel"><i class="gn-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></i><h4>Redução do capital imobilizado</h4><p>Estoque sob gestão da Fitassul, minimizando perdas, extravios e vencimentos.</p></div><div class="gn-p" data-g="1" role="tabpanel"><i class="gn-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.5-5.8"/><path d="M20 4v5h-5"/></svg></i><h4>Mais produtividade operacional</h4><p>EPIs disponíveis na hora e no local certo, reduzindo deslocamentos, filas, esperas e interrupções na produção.</p></div><div class="gn-p" data-g="2" role="tabpanel"><i class="gn-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></svg></i><h4>Simplificação dos processos administrativos</h4><p>Reposição automática e faturamento consolidado, reduzindo cotações, compras emergenciais, recebimentos e processos financeiros.</p></div><div class="gn-p" data-g="3" role="tabpanel"><i class="gn-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="11" r="2.4"/><path d="M5.5 17q3.5-3 7 0M15 10h4M15 14h3"/></svg></i><h4>Controle e rastreabilidade</h4><p>Registro digital das entregas de EPIs por colaborador, centro de custo ou área, com histórico de movimentações e ficha digital de EPIs.</p></div><div class="gn-p" data-g="4" role="tabpanel"><i class="gn-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21h18"/><rect class="b1" x="5" y="11" width="3.6" height="7" rx="1"/><rect class="b2" x="10.2" y="7" width="3.6" height="11" rx="1"/><rect class="b3" x="15.4" y="13" width="3.6" height="5" rx="1"/></svg></i><h4>Inteligência na gestão de consumo</h4><p>Indicadores e relatórios gerenciais que permitem identificar desvios, reduzir desperdícios e direcionar ações de melhoria contínua.</p></div><div class="gn-p" data-g="5" role="tabpanel"><i class="gn-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 4h6v3H9z"/><path d="M6 6h12v15H6z"/><path d="M9.5 12.5l2 2 3.5-4"/></svg></i><h4>Suporte técnico especializado</h4><p>Acompanhamento técnico, revisão de especificações, testes de campo e avaliação de produtos, buscando a proteção adequada, maior desempenho e melhor custo-benefício.</p></div><div class="gn-p" data-g="6" role="tabpanel"><i class="gn-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h10M4 12h16M4 18h7"/><circle cx="18" cy="6" r="2.2"/><circle cx="14" cy="18" r="2.2"/></svg></i><h4>Padronização e racionalização do portfólio</h4><p>Revisão de catálogo, redução de itens redundantes e padronização de EPIs conforme as necessidades da operação.</p></div><i class="gn-bar" aria-hidden="true"></i></div></div></div><div class="ic-cta reveal">
+        <div class="gains-h reveal"><span class="tagline">O que a sua planta ganha com o Fitassul In Company</span></div><div class="gn reveal"><div class="gn-list" role="tablist" aria-label="O que a sua planta ganha"><button type="button" class="gn-b on" data-g="0" role="tab" aria-selected="true"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></i><span>Capital imobilizado</span></button><button type="button" class="gn-b" data-g="1" role="tab" aria-selected="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.5-5.8"/><path d="M20 4v5h-5"/></svg></i><span>Produtividade operacional</span></button><button type="button" class="gn-b" data-g="2" role="tab" aria-selected="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></svg></i><span>Processos administrativos</span></button><button type="button" class="gn-b" data-g="3" role="tab" aria-selected="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="11" r="2.4"/><path d="M5.5 17q3.5-3 7 0M15 10h4M15 14h3"/></svg></i><span>Controle e rastreabilidade</span></button><button type="button" class="gn-b" data-g="4" role="tab" aria-selected="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21h18"/><rect class="b1" x="5" y="11" width="3.6" height="7" rx="1"/><rect class="b2" x="10.2" y="7" width="3.6" height="11" rx="1"/><rect class="b3" x="15.4" y="13" width="3.6" height="5" rx="1"/></svg></i><span>Gestão de consumo</span></button><button type="button" class="gn-b" data-g="5" role="tab" aria-selected="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 4h6v3H9z"/><path d="M6 6h12v15H6z"/><path d="M9.5 12.5l2 2 3.5-4"/></svg></i><span>Suporte técnico</span></button><button type="button" class="gn-b" data-g="6" role="tab" aria-selected="false"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h10M4 12h16M4 18h7"/><circle cx="18" cy="6" r="2.2"/><circle cx="14" cy="18" r="2.2"/></svg></i><span>Padronização do portfólio</span></button></div><div class="gn-stage"><div class="gn-p on" data-g="0" role="tabpanel"><svg class="gn-art a0" viewBox="0 0 480 215" aria-hidden="true"><g class="sq"><rect x="30" y="172" width="42" height="18" rx="3" class="" style="--d:0.30s"/><rect x="30" y="150" width="42" height="18" rx="3" class="" style="--d:0.25s"/><rect x="30" y="128" width="42" height="18" rx="3" class="" style="--d:0.20s"/><rect x="30" y="106" width="42" height="18" rx="3" class="" style="--d:0.15s"/><rect x="30" y="84" width="42" height="18" rx="3" class="dn" style="--d:0.10s"/><rect x="30" y="62" width="42" height="18" rx="3" class="dn" style="--d:0.05s"/><rect x="84" y="172" width="42" height="18" rx="3" class="" style="--d:0.39s"/><rect x="84" y="150" width="42" height="18" rx="3" class="" style="--d:0.34s"/><rect x="84" y="128" width="42" height="18" rx="3" class="" style="--d:0.29s"/><rect x="84" y="106" width="42" height="18" rx="3" class="" style="--d:0.24s"/><rect x="84" y="84" width="42" height="18" rx="3" class="dn" style="--d:0.19s"/><rect x="84" y="62" width="42" height="18" rx="3" class="dn" style="--d:0.14s"/><rect x="138" y="172" width="42" height="18" rx="3" class="" style="--d:0.48s"/><rect x="138" y="150" width="42" height="18" rx="3" class="" style="--d:0.43s"/><rect x="138" y="128" width="42" height="18" rx="3" class="" style="--d:0.38s"/><rect x="138" y="106" width="42" height="18" rx="3" class="dn" style="--d:0.33s"/><rect x="138" y="84" width="42" height="18" rx="3" class="dn" style="--d:0.28s"/><rect x="138" y="62" width="42" height="18" rx="3" class="dn" style="--d:0.23s"/><rect x="192" y="172" width="42" height="18" rx="3" class="" style="--d:0.57s"/><rect x="192" y="150" width="42" height="18" rx="3" class="" style="--d:0.52s"/><rect x="192" y="128" width="42" height="18" rx="3" class="" style="--d:0.47s"/><rect x="192" y="106" width="42" height="18" rx="3" class="dn" style="--d:0.42s"/><rect x="192" y="84" width="42" height="18" rx="3" class="dn" style="--d:0.37s"/><rect x="192" y="62" width="42" height="18" rx="3" class="dn" style="--d:0.32s"/><rect x="246" y="172" width="42" height="18" rx="3" class="" style="--d:0.66s"/><rect x="246" y="150" width="42" height="18" rx="3" class="" style="--d:0.61s"/><rect x="246" y="128" width="42" height="18" rx="3" class="dn" style="--d:0.56s"/><rect x="246" y="106" width="42" height="18" rx="3" class="dn" style="--d:0.51s"/><rect x="246" y="84" width="42" height="18" rx="3" class="dn" style="--d:0.46s"/><rect x="246" y="62" width="42" height="18" rx="3" class="dn" style="--d:0.41s"/><rect x="300" y="172" width="42" height="18" rx="3" class="" style="--d:0.75s"/><rect x="300" y="150" width="42" height="18" rx="3" class="" style="--d:0.70s"/><rect x="300" y="128" width="42" height="18" rx="3" class="dn" style="--d:0.65s"/><rect x="300" y="106" width="42" height="18" rx="3" class="dn" style="--d:0.60s"/><rect x="300" y="84" width="42" height="18" rx="3" class="dn" style="--d:0.55s"/><rect x="300" y="62" width="42" height="18" rx="3" class="dn" style="--d:0.50s"/><rect x="354" y="172" width="42" height="18" rx="3" class="" style="--d:0.84s"/><rect x="354" y="150" width="42" height="18" rx="3" class="dn" style="--d:0.79s"/><rect x="354" y="128" width="42" height="18" rx="3" class="dn" style="--d:0.74s"/><rect x="354" y="106" width="42" height="18" rx="3" class="dn" style="--d:0.69s"/><rect x="354" y="84" width="42" height="18" rx="3" class="dn" style="--d:0.64s"/><rect x="354" y="62" width="42" height="18" rx="3" class="dn" style="--d:0.59s"/><rect x="408" y="172" width="42" height="18" rx="3" class="" style="--d:0.93s"/><rect x="408" y="150" width="42" height="18" rx="3" class="dn" style="--d:0.88s"/><rect x="408" y="128" width="42" height="18" rx="3" class="dn" style="--d:0.83s"/><rect x="408" y="106" width="42" height="18" rx="3" class="dn" style="--d:0.78s"/><rect x="408" y="84" width="42" height="18" rx="3" class="dn" style="--d:0.73s"/><rect x="408" y="62" width="42" height="18" rx="3" class="dn" style="--d:0.68s"/></g><path class="ln draw" pathLength="1" d="M40 52 C150 56 190 96 270 118 S390 152 442 156"/><circle class="pt" cx="442" cy="156" r="6"/><text x="30" y="30">Estoque parado na sua planta</text></svg><div class="gn-tx"><h4>Redução do capital imobilizado</h4><p>Estoque sob gestão da Fitassul, minimizando perdas, extravios e vencimentos.</p></div></div><div class="gn-p" data-g="1" role="tabpanel"><svg class="gn-art a1" viewBox="0 0 480 215" aria-hidden="true"><text x="30" y="34">Até o almoxarifado</text><path class="dim" d="M40 66 H150 V96 H90 V118 H260 V66 H350 V110 H440"/><circle class="go slow" r="6"/><text x="30" y="160">Com a loja na planta</text><path class="ln" d="M40 188 H440"/><circle class="go fast" r="7"/><circle class="ring" cx="440" cy="188" r="11"/></svg><div class="gn-tx"><h4>Mais produtividade operacional</h4><p>EPIs disponíveis na hora e no local certo, reduzindo deslocamentos, filas, esperas e interrupções na produção.</p></div></div><div class="gn-p" data-g="2" role="tabpanel"><svg class="gn-art a2" viewBox="0 0 480 215" aria-hidden="true"><g class="doc" style="--x:220px;--y:40px;--d:0.00s"><rect x="30" y="30" width="50" height="66" rx="5"/><path d="M40 48h30M40 60h30M40 72h18"/></g><g class="doc" style="--x:154px;--y:40px;--d:0.14s"><rect x="96" y="30" width="50" height="66" rx="5"/><path d="M106 48h30M106 60h30M106 72h18"/></g><g class="doc" style="--x:88px;--y:40px;--d:0.28s"><rect x="162" y="30" width="50" height="66" rx="5"/><path d="M172 48h30M172 60h30M172 72h18"/></g><g class="doc" style="--x:220px;--y:-48px;--d:0.42s"><rect x="30" y="118" width="50" height="66" rx="5"/><path d="M40 136h30M40 148h30M40 160h18"/></g><g class="doc" style="--x:154px;--y:-48px;--d:0.56s"><rect x="96" y="118" width="50" height="66" rx="5"/><path d="M106 136h30M106 148h30M106 160h18"/></g><g class="doc" style="--x:88px;--y:-48px;--d:0.70s"><rect x="162" y="118" width="50" height="66" rx="5"/><path d="M172 136h30M172 148h30M172 160h18"/></g><g class="one"><rect x="318" y="42" width="112" height="146" rx="9"/><path d="M338 74h72M338 94h72M338 114h48"/><path class="ck draw" pathLength="1" d="M352 152l14 14 28-30"/></g></svg><div class="gn-tx"><h4>Simplificação dos processos administrativos</h4><p>Reposição automática e faturamento consolidado, reduzindo cotações, compras emergenciais, recebimentos e processos financeiros.</p></div></div><div class="gn-p" data-g="3" role="tabpanel"><svg class="gn-art a3" viewBox="0 0 480 215" aria-hidden="true"><g class="rw" style="--d:0.15s"><rect class="bx" x="30" y="22" width="420" height="38" rx="8"/><circle cx="54" cy="41" r="9"/><text x="76" y="46">Colaborador</text><path class="ck draw" pathLength="1" d="M414 41l7 7 13-15"/></g><g class="rw" style="--d:0.43s"><rect class="bx" x="30" y="68" width="420" height="38" rx="8"/><circle cx="54" cy="87" r="9"/><text x="76" y="92">EPI e CA</text><path class="ck draw" pathLength="1" d="M414 87l7 7 13-15"/></g><g class="rw" style="--d:0.71s"><rect class="bx" x="30" y="114" width="420" height="38" rx="8"/><circle cx="54" cy="133" r="9"/><text x="76" y="138">Centro de custo</text><path class="ck draw" pathLength="1" d="M414 133l7 7 13-15"/></g><g class="rw" style="--d:0.99s"><rect class="bx" x="30" y="160" width="420" height="38" rx="8"/><circle cx="54" cy="179" r="9"/><text x="76" y="184">Data da retirada</text><path class="ck draw" pathLength="1" d="M414 179l7 7 13-15"/></g></svg><div class="gn-tx"><h4>Controle e rastreabilidade</h4><p>Registro digital das entregas de EPIs por colaborador, centro de custo ou área, com histórico de movimentações e ficha digital de EPIs.</p></div></div><div class="gn-p" data-g="4" role="tabpanel"><svg class="gn-art a4" viewBox="0 0 480 215" aria-hidden="true"><path class="gridl" d="M30 60H450M30 105H450M30 150H450M30 195H450"/><path class="lim" d="M30 88H450"/><text x="30" y="78">Consumo esperado</text><path class="ln draw" pathLength="1" d="M30 170 L85 150 L140 158 L195 132 L250 140 L305 44 L360 128 L415 120 L450 124"/><circle class="al" cx="305" cy="44" r="8"/><text class="late" x="322" y="42">Desvio</text></svg><div class="gn-tx"><h4>Inteligência na gestão de consumo</h4><p>Indicadores e relatórios gerenciais que permitem identificar desvios, reduzir desperdícios e direcionar ações de melhoria contínua.</p></div></div><div class="gn-p" data-g="5" role="tabpanel"><svg class="gn-art a5" viewBox="0 0 480 215" aria-hidden="true"><path class="gridl" d="M240 36 L326 178 H154 Z M240 74 L298 160 H182 Z M240 126 V36 M240 126 L326 178 M240 126 L154 178"/><path class="ar" d="M240 46 L312 169 L170 168 Z"/><g class="late"><circle class="pt on" cx="240" cy="46" r="5"/><circle class="pt on" cx="312" cy="169" r="5"/><circle class="pt on" cx="170" cy="168" r="5"/></g><text x="240" y="24" text-anchor="middle">Proteção</text><text x="338" y="184">Desempenho</text><text x="142" y="184" text-anchor="end">Custo-benefício</text></svg><div class="gn-tx"><h4>Suporte técnico especializado</h4><p>Acompanhamento técnico, revisão de especificações, testes de campo e avaliação de produtos, buscando a proteção adequada, maior desempenho e melhor custo-benefício.</p></div></div><div class="gn-p" data-g="6" role="tabpanel"><svg class="gn-art a6" viewBox="0 0 480 215" aria-hidden="true"><rect class="keep" x="36" y="34" width="40" height="40" rx="8" style="--d:0.00s"/><rect class="rd" x="88" y="34" width="40" height="40" rx="8" style="--d:0.25s"/><rect class="rd" x="140" y="34" width="40" height="40" rx="8" style="--d:0.49s"/><rect class="keep" x="192" y="34" width="40" height="40" rx="8" style="--d:0.74s"/><rect class="rd" x="244" y="34" width="40" height="40" rx="8" style="--d:0.14s"/><rect class="keep" x="296" y="34" width="40" height="40" rx="8" style="--d:0.39s"/><rect class="rd" x="348" y="34" width="40" height="40" rx="8" style="--d:0.63s"/><rect class="rd" x="400" y="34" width="40" height="40" rx="8" style="--d:0.04s"/><rect class="rd" x="36" y="86" width="40" height="40" rx="8" style="--d:0.28s"/><rect class="keep" x="88" y="86" width="40" height="40" rx="8" style="--d:0.53s"/><rect class="rd" x="140" y="86" width="40" height="40" rx="8" style="--d:0.77s"/><rect class="rd" x="192" y="86" width="40" height="40" rx="8" style="--d:0.18s"/><rect class="keep" x="244" y="86" width="40" height="40" rx="8" style="--d:0.42s"/><rect class="rd" x="296" y="86" width="40" height="40" rx="8" style="--d:0.67s"/><rect class="keep" x="348" y="86" width="40" height="40" rx="8" style="--d:0.07s"/><rect class="rd" x="400" y="86" width="40" height="40" rx="8" style="--d:0.32s"/><rect class="rd" x="36" y="138" width="40" height="40" rx="8" style="--d:0.56s"/><rect class="rd" x="88" y="138" width="40" height="40" rx="8" style="--d:0.81s"/><rect class="keep" x="140" y="138" width="40" height="40" rx="8" style="--d:0.21s"/><rect class="rd" x="192" y="138" width="40" height="40" rx="8" style="--d:0.46s"/><rect class="keep" x="244" y="138" width="40" height="40" rx="8" style="--d:0.70s"/><rect class="rd" x="296" y="138" width="40" height="40" rx="8" style="--d:0.11s"/><rect class="rd" x="348" y="138" width="40" height="40" rx="8" style="--d:0.35s"/><rect class="rd" x="400" y="138" width="40" height="40" rx="8" style="--d:0.60s"/></svg><div class="gn-tx"><h4>Padronização e racionalização do portfólio</h4><p>Revisão de catálogo, redução de itens redundantes e padronização de EPIs conforme as necessidades da operação.</p></div></div></div></div></div><div class="ic-cta reveal">
           <a class="btn" href="#diagnostico">Agendar diagnóstico</a>
           <a class="btn navy" href="#flow">Ver como funciona</a>
         </div>
@@ -1483,7 +1556,7 @@ body.sub #main>section.contact:first-child{padding-top:clamp(130px,13vw,190px)}
       <div class="ice-bill-t reveal">
         <span class="tagline">Debaixo da linha d'água</span>
         <h3>A conta que ninguém fecha.</h3>
-        <p>Esses custos existem em toda planta e não entram em cotação nenhuma. Somados, eles pesam mais do que a diferença de preço que a sua equipe negocia item a item.</p>
+        <p>Esses custos existem em toda planta e não entram em cotação nenhuma. Por isso, o preço do item sozinho não mostra quanto o EPI custa de verdade.</p>
       </div>
       <div class="receipt-wrap" id="rwrap">
         <div class="receipt" id="receipt">
@@ -2779,23 +2852,38 @@ body.sub #main>section.contact:first-child{padding-top:clamp(130px,13vw,190px)}
 
 <script>
 (function(){
-  var bs=[].slice.call(document.querySelectorAll('.gn-b')), ps=[].slice.call(document.querySelectorAll('.gn-p'));
-  if(!bs.length) return;
+  var root=document.querySelector('.gn'); if(!root) return;
+  var bs=[].slice.call(root.querySelectorAll('.gn-b')), ps=[].slice.call(root.querySelectorAll('.gn-p')), list=root.querySelector('.gn-list');
+  var i=0, auto=!matchMedia('(prefers-reduced-motion: reduce)').matches;
   function sel(n){
-    bs.forEach(function(b){var on=+b.dataset.g===n; b.classList.toggle('on',on); b.setAttribute('aria-selected',on);});
-    ps.forEach(function(p){p.classList.toggle('on',+p.dataset.g===n);});
+    i=n;
+    bs.forEach(function(b,k){ b.classList.toggle('on',k===n); b.setAttribute('aria-selected',k===n); b.tabIndex=k===n?0:-1; });
+    ps.forEach(function(p,k){ p.classList.toggle('on',k===n); });
+    if(list.scrollWidth>list.clientWidth) list.scrollTo({left:bs[n].offsetLeft-(list.clientWidth-bs[n].offsetWidth)/2,behavior:'smooth'});
   }
-  bs.forEach(function(b){
-    b.addEventListener('click',function(){ sel(+b.dataset.g); auto=false; });
-    b.addEventListener('mouseenter',function(){ if(matchMedia('(hover:hover)').matches){ sel(+b.dataset.g); auto=false; } });
+  function stop(){ auto=false; root.classList.remove('auto'); }
+  root.classList.toggle('auto',auto); root.classList.add('off'); sel(0);
+  bs.forEach(function(b,k){
+    b.addEventListener('click',function(){ stop(); if(k!==i) sel(k); });
+    b.addEventListener('pointerenter',function(e){ if(e.pointerType==='mouse'){ stop(); if(k!==i) sel(k); } });
     b.addEventListener('keydown',function(e){
-      if(e.key!=='ArrowDown'&&e.key!=='ArrowUp') return; e.preventDefault();
-      var n=(+b.dataset.g+(e.key==='ArrowDown'?1:-1)+bs.length)%bs.length; sel(n); bs[n].focus(); auto=false;
+      var d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key]; if(!d) return; e.preventDefault();
+      stop(); sel((k+d+bs.length)%bs.length); bs[i].focus();
     });
   });
-  var auto=true, i=0, vis=false;
-  new IntersectionObserver(function(es){vis=es[0].isIntersecting;},{threshold:.3}).observe(document.querySelector('.gn'));
-  setInterval(function(){ if(auto&&vis&&!document.hidden){ i=(i+1)%bs.length; sel(i); } }, 3400);
+  /* a barra do item ativo é o relógio: quando enche, passa para o próximo */
+  list.addEventListener('animationend',function(e){ if(auto && e.animationName==='gnT') sel((i+1)%bs.length); });
+  new IntersectionObserver(function(es){ var v=es[0].isIntersecting; root.classList.toggle('off',!v); if(v) root.classList.add('see'); },{threshold:.3}).observe(root);
+})();
+</script>
+<script>
+(function(){
+  var t=document.getElementById('top'), b=document.getElementById('mbtn'); if(!t||!b) return;
+  function set(o){ t.classList.toggle('mopen',o); b.setAttribute('aria-expanded',o); b.setAttribute('aria-label',o?'Fechar menu':'Abrir menu'); }
+  b.addEventListener('click',function(){ set(!t.classList.contains('mopen')); });
+  t.querySelector('nav').addEventListener('click',function(e){ if(e.target.closest('a,button')) set(false); });
+  document.addEventListener('click',function(e){ if(!t.contains(e.target)) set(false); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&t.classList.contains('mopen')){ set(false); b.focus(); } });
 })();
 </script>
 </body>

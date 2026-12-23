@@ -1276,7 +1276,7 @@ form.hsearch::before,form.bigsearch::before{content:none}
   </div>
   <div class="marquee solid" data-dir="-1" aria-hidden="true"></div>
   <div class="marquee hollow" data-dir="1" aria-hidden="true"></div>
-  <p class="sr" style="position:absolute;left:-9999px">3M, Ansell, Hercules, Danny, Marluvas, Next, Calbras, Honeywell, Bracol, Luvex, Brascamp, Omegaluvas, Gamiluva, Jobeluv, Nutriex, WW Uniformes.</p>
+  <p class="sr" style="position:absolute;left:-9999px">3M, Ansell, Hercules, Danny, Marluvas, Next Safety, Calbrás, Bracol, Luvex, Brascamp, Omegaluvas, Gamiluva, Jobeluv, Nutriex, WW Uniformes.</p>
 </section>
 
 <section class="segs" id="segmentos" aria-label="Segmentos atendidos">
@@ -1589,7 +1589,7 @@ form.hsearch::before,form.bigsearch::before{content:none}
   track.addEventListener('keydown', e=>{ if(e.key==='ArrowRight'){e.preventDefault();segStep(1);} if(e.key==='ArrowLeft'){e.preventDefault();segStep(-1);} });
 
   /* letreiro de marcas */
-  const top7 = ['3M', 'Ansell', 'Hercules', 'Danny', 'Marluvas', 'Next', 'Calbras'], others = ['Honeywell', 'Bracol', 'Luvex', 'Brascamp', 'Omegaluvas', 'Gamiluva', 'Jobeluv', 'Nutriex', 'WW Uniformes'];
+  const top7 = ['3M', 'Ansell', 'Hercules', 'Danny', 'Marluvas', 'Next Safety', 'Calbrás'], others = ['Bracol', 'Luvex', 'Brascamp', 'Omegaluvas', 'Gamiluva', 'Jobeluv', 'Nutriex', 'WW Uniformes'];
   const marquees = $$('.marquee').map((m,i)=>{
     const list = i ? others : [...top7, ...top7];
     const html = list.map(b=>`<span>${b}</span>`).join('');

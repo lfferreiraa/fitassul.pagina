@@ -1459,6 +1459,10 @@ body.sub #main>section.contact:first-child{padding-top:clamp(130px,13vw,190px)}
   .cy li::before{left:28px;right:auto;top:58px;bottom:-26px;width:2px;height:auto;background:#d5d5d2;animation:none!important}
   .cy li:last-child::before{content:none}
 }
+/* foto completa no canal de entrega */
+@media (min-width:1001px){#flow .panel{align-self:center}#flow .panel~*,#flow *:has(+ .panel){align-self:center}}
+#flow .pane-ph.full img{object-position:50% 0}
+@media (min-width:561px) and (max-width:1000px){#flow .pane-ph.full{width:100%;max-width:480px;margin-inline:auto}}
 </style>
 </head>
 <body class="sub">
@@ -2173,7 +2177,7 @@ body.sub #main>section.contact:first-child{padding-top:clamp(130px,13vw,190px)}
      l:['EPI próximo ao usuário','Retirada rápida, simples e digital','Tudo registrado na ficha de EPIs'],
      st:['Colaborador vai até a máquina mais próxima','Se identifica e retira o EPI na hora','A retirada entra na ficha de EPI'],
      s:['v1','v2'],z:[1.25,880,370]},
-    {t:'Entrega no posto',n:'Canal 3 de 3',img:'img/carrinho-entrega.webp',alt:'Carrinho Fitassul entregando EPI no posto de trabalho',
+    {t:'Entrega no posto',n:'Canal 3 de 3',img:'img/carrinho-entrega.webp',r:'1100/1062',alt:'Carrinho Fitassul entregando EPI no posto de trabalho',
      d:'O carrinho Fitassul leva o EPI até a linha de produção. O colaborador assina na hora, de forma digital.',
      c:'Linhas distantes da loja e itens maiores ou volumosos.',
      l:['Entrega no posto de trabalho','Assinatura digital','Registro direto na ficha de EPI'],
@@ -2243,6 +2247,15 @@ body.sub #main>section.contact:first-child{padding-top:clamp(130px,13vw,190px)}
     });
     if(!reduce) requestAnimationFrame(walkLoop);
   })(performance.now());
+  /* reserva a altura da maior aba, para a página não pular na troca automática */
+  function reserve(){
+    const pan=$('#panel'), grid=pan.parentElement; grid.style.minHeight=''; if(innerWidth<=1000) return;
+    const c=pan.cloneNode(true), q=x=>c.querySelector(x); c.removeAttribute('id'); c.style.cssText='position:absolute;visibility:hidden;left:0;top:0;pointer-events:none;height:auto;width:'+pan.offsetWidth+'px'; pan.parentElement.appendChild(c);
+    let m=0; const ph=q('.pane-ph'); q('img').removeAttribute('src');
+    chans.forEach(k=>{ ph.classList.toggle('none',!k.img); ph.style.aspectRatio=k.r||''; q('h4').textContent=k.t; q('p').textContent=k.d; q('.crit span').textContent=k.c; q('ul').innerHTML=k.l.map(x=>`<li>${x}</li>`).join(''); m=Math.max(m,c.offsetHeight); });
+    c.remove(); grid.style.minHeight=m+'px';
+  }
+  reserve(); if(document.fonts&&document.fonts.ready) document.fonts.ready.then(reserve); let rsT; addEventListener('resize',()=>{ clearTimeout(rsT); rsT=setTimeout(reserve,150); });
   const pT=$('#pT'),pN=$('#pN'),pD=$('#pD'),pC=$('#pC'),pCl=$('#pCl'),pL=$('#pL'),pPh=$('#pPh'),pImg=$('#pImg'),panel=$('#panel');
   let cur=-1;
   function select(i){
@@ -2261,6 +2274,7 @@ body.sub #main>section.contact:first-child{padding-top:clamp(130px,13vw,190px)}
     const sl=$('#scanline'); sl.classList.remove('go'); void sl.offsetWidth; if(!reduce) sl.classList.add('go');
     mapIn.classList.remove('switching'); void mapIn.offsetWidth; if(!reduce) mapIn.classList.add('switching');
     pPh.classList.add('swapping'); setTimeout(()=>pPh.classList.remove('swapping'),60);
+    pPh.style.aspectRatio=c.r||''; pPh.classList.toggle('full',!!c.r);
     if(c.img){ pPh.classList.remove('none'); pImg.src=c.img; pImg.alt=c.alt; } else { pPh.classList.add('none'); }
     [...panel.children].forEach(el=>{ el.classList.remove('swap'); void el.offsetWidth; el.classList.add('swap'); });
   }

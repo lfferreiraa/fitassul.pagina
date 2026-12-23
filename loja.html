@@ -306,12 +306,6 @@ section.block{padding:clamp(90px,12vw,170px) var(--pad);position:relative}
 .stat{padding:28px 20px 0 0}
 .stat b{display:block;font-weight:900;font-size:clamp(56px,7.4vw,124px);line-height:.85;letter-spacing:-.04em;color:var(--crimson);font-variation-settings:"wdth" 70}
 .stat span{display:block;margin-top:12px;color:var(--steel);font-size:15px;max-width:20ch}
-.biz{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,96px);align-items:start}
-.biz h2{font-weight:900;font-size:clamp(40px,5vw,80px);line-height:.88;letter-spacing:-.03em;font-variation-settings:"wdth" 115}
-.facts{list-style:none;margin-top:40px;border-top:1px solid var(--mist)}
-.facts li{display:grid;grid-template-columns:170px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--mist)}
-.facts li b{font-weight:750}
-.facts li span{color:var(--steel)}
 form{background:var(--night);color:#fff;padding:clamp(26px,3vw,44px);position:relative;box-shadow:0 40px 80px -30px rgba(20,20,20,.6)}
 form::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:repeating-linear-gradient(-45deg,var(--crimson) 0 14px,#fff 14px 28px)}
 form h3{font-size:32px;font-weight:900;font-variation-settings:"wdth" 118;line-height:1;margin-top:8px}
@@ -381,7 +375,6 @@ footer ul a:hover{color:#fff;text-decoration:underline}
   .segs-head{flex-direction:column;align-items:start}
   .cat{grid-template-columns:1fr}
   .row{grid-template-columns:1fr}
-  .facts li{grid-template-columns:1fr;gap:2px}
   .foot{grid-template-columns:1fr 1fr}
 }
 @media (min-width:1001px) and (max-height:800px){
@@ -607,13 +600,6 @@ form.hsearch::before,form.bigsearch::before{content:none}
 .ic-in img{height:auto;max-height:none;object-fit:contain;border-radius:14px;box-shadow:0 30px 60px -30px rgba(0,0,0,.9)}
 
 /* compra direta */
-.buy{background:var(--night);color:#fff;padding:clamp(26px,3vw,44px);position:relative;border-radius:18px;box-shadow:0 40px 80px -30px rgba(20,20,20,.6)}
-.buy h3{font-size:clamp(30px,2.6vw,40px);font-weight:900;line-height:1}
-.buy > p{color:#a5a5a5;margin:12px 0 24px;font-size:15px}
-.buy-steps{list-style:none;counter-reset:st;display:grid;gap:14px;margin-bottom:26px}
-.buy-steps li{counter-increment:st;display:grid;grid-template-columns:40px 1fr;column-gap:14px}
-.buy-steps li::before{content:counter(st);grid-row:span 2;width:40px;height:40px;border-radius:50%;background:var(--crimson);display:grid;place-items:center;font:900 20px/1 var(--display)}
-.buy-steps b{font-weight:700}.buy-steps span{color:#a5a5a5;font-size:14px}
 .buy-b{display:flex;flex-wrap:wrap;gap:10px}.buy-b .btn{flex:1;justify-content:center;text-align:center}
 .buy-cart{display:inline-flex;align-items:center;gap:8px;margin-top:18px;color:#fff;font-weight:650;font-size:15px;text-decoration:underline;text-underline-offset:4px}
 .buy-cart svg{width:20px;height:20px}
@@ -739,7 +725,7 @@ form.hsearch::before,form.bigsearch::before{content:none}
 .layer[data-k="8"]{transform:translateY(50px)}.layer.on[data-k="8"]{transform:none}
 .layer[data-k="9"]{transform:translateY(46px)}.layer.on[data-k="9"]{transform:none}
 @media (prefers-reduced-motion:no-preference){.layer.on .orb{animation:orb .16s linear infinite}.layer.on .orb-l{animation:orbL .9s ease-in-out infinite alternate}}
-.s10 .layer.on.epc-b{opacity:.28}
+.s10 .layer.on.epc-b{opacity:0}
 @keyframes orb{0%,100%{transform:translate(-1.2px,0)}50%{transform:translate(1.2px,0)}}
 @keyframes orbL{from{opacity:.25}to{opacity:1}}
 .in-act .bigsearch{display:none}
@@ -842,6 +828,78 @@ form.hsearch::before,form.bigsearch::before{content:none}
   .kx-c a{margin:0 0 22px}.kx-c a:focus-visible{outline-offset:-5px;outline-color:var(--crimson)}
 }
 @media (prefers-reduced-motion:reduce){.kx,.kx *{transition:none!important;animation:none!important}}
+
+/* compra para a equipe: telinha animada */
+.top.light .hsearch input{color:#1f1f1f}.top.light .hsearch input::placeholder{color:#4a4a4a;opacity:1}
+.bz{margin-top:clamp(64px,7vw,120px)}
+.bz h2{font-size:clamp(38px,4.4vw,76px);line-height:.98;font-weight:900;max-width:20ch;text-wrap:balance;margin-bottom:clamp(24px,2.600vw,44px)}
+.bz-p{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:#161616;color:#fff;border-radius:22px;overflow:hidden}
+.bz-l{padding:clamp(24px,3.200vw,56px) clamp(20px,3.200vw,56px)}
+.bz-l h3{font-size:clamp(28px,2.500vw,42px);font-weight:900;line-height:1}
+.bz-l>p{color:#b5b5b5;margin:12px 0 clamp(16px,1.600vw,26px);font-size:clamp(15px,1.080vw,18px);line-height:1.45;max-width:46ch}
+.bz-l ol{list-style:none;margin:0 0 clamp(18px,1.800vw,28px);padding:0;display:grid;gap:6px}
+.bz-r{all:unset;box-sizing:border-box;width:100%;cursor:pointer;position:relative;overflow:hidden;display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;align-items:center;padding:13px 16px;border-radius:14px;transition:background .4s}
+.bz-r:hover{background:rgba(255,255,255,.05)}
+.bz-r:focus-visible{outline:3px solid #ff7c9b;outline-offset:-3px}
+.bz-r i{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#333;font:900 23px/1 var(--display);font-style:normal;transition:background .4s}
+.bz-r b{display:block;font-size:clamp(17px,1.200vw,20px);font-weight:700}
+.bz-r em{display:block;font-style:normal;color:#b0b0b0;font-size:clamp(14px,1vw,16px);line-height:1.4;margin-top:2px}
+.bz-r::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:#ff4d76;transform:scaleX(0);transform-origin:0 0}
+.bz-r.on{background:rgba(255,255,255,.09)}.bz-r.on i{background:var(--crimson)}.bz-r.on::after{transform:none}
+.bz-s{position:relative;display:grid;place-items:center;padding:clamp(22px,3vw,54px);background:radial-gradient(circle at 60% 40%,#c21545,#7d0a28)}
+.bz-w{width:100%;max-width:540px;height:440px;background:#fff;color:#1f1f1f;border-radius:18px;box-shadow:0 40px 60px -24px rgba(0,0,0,.55);position:relative;overflow:hidden}
+.bz-t{display:flex;justify-content:space-between;align-items:center;height:62px;padding:0 24px;border-bottom:1px solid #e4e4e4}
+.bz-t img{height:24px;width:auto}
+.bz-t span{position:relative}.bz-t svg{width:28px;display:block;fill:none;stroke:#1f1f1f;stroke-width:1.900;stroke-linecap:round;stroke-linejoin:round}
+.bz-t b{position:absolute;right:-9px;top:-8px;width:20px;height:20px;border-radius:50%;background:var(--crimson);color:#fff;font:700 12px/20px var(--body);text-align:center;overflow:hidden}
+.bz-t q{quotes:none;position:absolute;inset:0;opacity:0}.bz-w:not([data-k]) q:nth-child(4),.bz-w[data-k="0"] q:nth-child(1),.bz-w[data-k="1"] q:nth-child(4),.bz-w[data-k="2"] q:nth-child(4){opacity:1}
+.sc{position:absolute;inset:62px 0 0;padding:22px 24px;display:none}.sc.on{display:block}
+.sc h4{font:850 28px/1 var(--display);margin-bottom:16px}
+.sc .ok{position:absolute;left:24px;right:24px;bottom:22px;height:50px;border-radius:10px;background:#128c4a;color:#fff;font-weight:700;font-size:17px;display:flex;align-items:center;justify-content:center;gap:10px}
+.ck{width:22px;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.tg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}
+.tg span,.py span{border:1.500px solid #cfcfcf;border-radius:10px;padding:10px;text-align:center;font-weight:700;font-size:16px}
+.tg span:last-child,.py span:first-child{border-color:var(--crimson);color:var(--crimson);background:#fdeef2}
+.sc.s0 p{font-size:14px;color:#5c5c5c;margin:0 0 10px;border:1.500px solid #dcdcdc;border-radius:10px;padding:8px 14px 11px}
+.sc.s0 p i{display:block;height:9px;width:66%;border-radius:5px;background:#3a3a3a;margin-top:7px;transform-origin:0 0}.sc.s0 p+p i{width:80%}
+.sc.s1 ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.sc.s1 li{display:grid;grid-template-columns:48px 1fr auto;gap:14px;align-items:center;background:#f3f3f3;border-radius:12px;padding:6px 12px 6px 6px}
+.sc.s1 li i{width:48px;height:48px;border-radius:9px;background:#fff;display:grid;place-items:center}
+.sc.s1 li svg{width:30px;fill:none;stroke:var(--crimson);stroke-width:1.700;stroke-linecap:round;stroke-linejoin:round}
+.sc.s1 li b{font-size:17px}.sc.s1 li u{text-decoration:none;font:850 25px/1 var(--display)}.sc.s1 li u::before{content:"×";font:600 17px var(--body);color:#6a6a6a;margin-right:4px}
+.py{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.sc.s2 .ok{position:static;margin:14px 0 26px}
+.tk{position:relative;display:grid;grid-template-columns:repeat(3,1fr);padding-top:62px;font-size:15px;font-weight:650}
+.tk::before,.tk i{content:"";position:absolute;left:0;right:0;top:46px;height:5px;border-radius:3px;background:#e2e2e2}
+.tk i{background:var(--crimson);transform-origin:0 0}
+.tk svg{position:absolute;top:0;left:calc(100% - 48px);width:46px;fill:#fff;stroke:#1f1f1f;stroke-width:1.500;stroke-linejoin:round}
+.tk span:nth-of-type(2){text-align:center}.tk span:nth-of-type(3){text-align:right}
+.bz-f{list-style:none;margin:clamp(26px,2.800vw,46px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,3vw,54px)}
+.bz-f li{display:grid;grid-template-columns:58px minmax(0,1fr);gap:18px;align-items:start}
+.bz-f i{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--crimson)}
+.bz-f svg{width:29px;fill:none;stroke:#fff;stroke-width:1.800;stroke-linecap:round;stroke-linejoin:round}
+.bz-f b{display:block;font:850 clamp(23px,1.800vw,31px)/1.05 var(--display);margin-bottom:6px}
+.bz-f span{font-size:clamp(16px,1.080vw,18px);line-height:1.45;color:#555}.bz-f strong{color:var(--crimson);font-weight:750}
+@media (prefers-reduced-motion:no-preference){
+  .bz-p.auto .bz-r.on::after{animation:bzT 5.800s linear both}
+  .bz-p.off *,.bz-p.off *::after{animation-play-state:paused!important}
+  .sc.on h4{animation:bzI .4s var(--ease) both}
+  .sc.on .ok{animation:bzP .5s 3.300s cubic-bezier(.3,1.5,.5,1) both}
+  .sc.on.s0 p i{animation:bzW .9s .7s var(--ease) both}.sc.on.s0 p+p i{animation-delay:1.900s}
+  .sc.on.s1 li{animation:bzD .55s .400s cubic-bezier(.3,1.4,.5,1) both}.sc.on.s1 li:nth-child(2){animation-delay:1.300s}.sc.on.s1 li:nth-child(3){animation-delay:2.200s}
+  .bz-w[data-k="1"] q{animation:bzQ .9s .5s steps(1) both}.bz-w[data-k="1"] q:nth-child(1){animation:bzQ .5s steps(1) both}.bz-w[data-k="1"] q:nth-child(3){animation-delay:1.400s}.bz-w[data-k="1"] q:nth-child(4){animation:bzS .1s 2.300s both}
+  .sc.on.s2 .ok{animation-delay:1.200s}
+  .sc.on.s2 .tk i{animation:bzW 2.800s 1.900s ease-in-out both}.sc.on.s2 .tk svg{animation:bzV 2.800s 1.900s ease-in-out both}
+}
+@keyframes bzT{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes bzW{from{transform:scaleX(0)}}@keyframes bzV{from{left:0}}
+@keyframes bzI{from{opacity:0;transform:translateX(24px)}}
+@keyframes bzD{from{opacity:0;transform:translateY(-34px)}}
+@keyframes bzP{from{opacity:0;transform:scale(.8)}}
+@keyframes bzS{from{opacity:0}}@keyframes bzQ{0%{opacity:0}1%,99%{opacity:1}100%{opacity:0}}
+@media (max-width:1000px){.bz-p{grid-template-columns:minmax(0,1fr);border-radius:18px}.bz-s{order:-1}.bz-w{height:426px}.bz-f{grid-template-columns:minmax(0,1fr)}.bz-r{padding:12px 10px;gap:14px}}
+@media (max-width:420px){.bz-t,.sc{padding-left:18px;padding-right:18px}.sc .ok{left:18px;right:18px}.tk{font-size:14px}}
+@media (max-width:319px){.bz-s{padding:14px 10px}.bz-t,.sc{padding-left:12px;padding-right:12px}.sc .ok{left:12px;right:12px;font-size:15px}.sc.s1 li{gap:8px;grid-template-columns:40px minmax(0,1fr) auto}.sc.s1 li i{width:40px}.sc.s1 li b{font-size:15px}.py{gap:5px}.py span{padding:10px 2px;font-size:14px}.tk{font-size:12px}}
 </style>
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="author" content="Fitassul">
@@ -1031,24 +1089,22 @@ form.hsearch::before,form.bigsearch::before{content:none}
           <path d="M106 548 h26 M168 548 h26" stroke="#e0204f" stroke-width="3"/>
         </g>
 
-        <!-- 9 abrasivos: leque de discos numa mão, lixadeira orbital na outra -->
-        <g class="layer" data-k="9">
-          <g transform="rotate(44 63 408) translate(63 456)"><circle r="33" fill="#8f8f8f" stroke="#c4c4c4" stroke-width="1.5"/><circle r="28.5" fill="none" stroke="#000" stroke-opacity=".16" stroke-width="7" stroke-dasharray="1 2.600"/><g fill="#161616"><circle cx="0" cy="-17" r="3.6"/><circle cx="16.2" cy="-5.3" r="3.6"/><circle cx="10" cy="13.8" r="3.6"/><circle cx="-10" cy="13.8" r="3.6"/><circle cx="-16.2" cy="-5.3" r="3.6"/><circle r="4.5"/></g></g>
-          <g transform="rotate(0 63 408) translate(63 456)"><circle r="33" fill="#e6e6e6" stroke="#ffffff" stroke-width="1.5"/><circle r="28.5" fill="none" stroke="#000" stroke-opacity=".16" stroke-width="7" stroke-dasharray="1 2.600"/><g fill="#161616"><circle cx="0" cy="-17" r="3.6"/><circle cx="16.2" cy="-5.3" r="3.6"/><circle cx="10" cy="13.8" r="3.6"/><circle cx="-10" cy="13.8" r="3.6"/><circle cx="-16.2" cy="-5.3" r="3.6"/><circle r="4.5"/></g></g>
-          <g transform="rotate(-44 63 408) translate(63 456)"><circle r="33" fill="#d0103f" stroke="#ff4d76" stroke-width="1.5"/><circle r="28.5" fill="none" stroke="#000" stroke-opacity=".16" stroke-width="7" stroke-dasharray="1 2.600"/><g fill="#161616"><circle cx="0" cy="-17" r="3.6"/><circle cx="16.2" cy="-5.3" r="3.6"/><circle cx="10" cy="13.8" r="3.6"/><circle cx="-10" cy="13.8" r="3.6"/><circle cx="-16.2" cy="-5.3" r="3.6"/><circle r="4.5"/></g></g>
-          <path d="M262 436 L292 430" stroke="#2b2b2b" stroke-width="15" stroke-linecap="round"/>
-          <rect x="286" y="413" width="44" height="29" rx="9" transform="rotate(-10 308 428)" fill="url(#gGear)" stroke="#6a6a6a" stroke-width="1.500"/>
-          <path d="M298 417v26M307 415.500v26M316 414v26" stroke="#5a5a5a" stroke-width="2"/>
-          <path d="M202 420 Q202 392 237 392 Q272 392 272 420 L270 436 H204 Z" fill="#6b6b6b" stroke="#a5a5a5" stroke-width="1.500"/>
-          <path d="M206 432 H268 L279 455 H195 Z" fill="url(#gHelmet)"/>
-          <path d="M218 439v9M226 439v9M234 439v9M242 439v9M250 439v9" stroke="#4d0517" stroke-width="3.200" stroke-linecap="round"/>
+        <!-- 9 abrasivos: lixadeira orbital com o disco encaixado -->
+        <g class="layer" data-k="9"><g transform="rotate(-9 237 404)">
+          <path d="M262 432 L292 424" stroke="#2b2b2b" stroke-width="15" stroke-linecap="round"/>
+          <rect x="286" y="405" width="44" height="29" rx="9" transform="rotate(-10 308 420)" fill="url(#gGear)" stroke="#6a6a6a" stroke-width="1.500"/>
+          <path d="M298 409v26M307 407.500v26M316 406v26" stroke="#5a5a5a" stroke-width="2"/>
+          <path d="M202 416 Q202 390 237 390 Q272 390 272 416 L270 432 H204 Z" fill="#6b6b6b" stroke="#a5a5a5" stroke-width="1.500"/>
+          <path d="M206 428 H268 L284 456 H190 Z" fill="url(#gHelmet)"/>
+          <path d="M218 433v8M226 433v8M234 433v8M242 433v8M250 433v8" stroke="#4d0517" stroke-width="3.200" stroke-linecap="round"/>
           <g class="orb">
-            <path d="M190 455 H284 L290 465 H184 Z" fill="#1b1b1b" stroke="#6a6a6a" stroke-width="1.500"/>
-            <rect x="180" y="465" width="114" height="6" rx="2" fill="#bdbdbd"/>
-            <rect x="180" y="471" width="114" height="5" rx="2" fill="#f2f2f2"/>
+            <ellipse cx="237" cy="460" rx="61" ry="24" fill="#1b1b1b" stroke="#6a6a6a" stroke-width="1.500"/>
+            <ellipse cx="237" cy="468" rx="60" ry="24" fill="#ececec" stroke="#fff" stroke-width="1.500"/>
+            <ellipse cx="237" cy="468" rx="54" ry="20.500" fill="none" stroke="#000" stroke-opacity=".16" stroke-width="7" stroke-dasharray="1 2.600"/>
+            <g fill="#161616"><ellipse cx="237.0" cy="454.1" rx="6.300" ry="3"/><ellipse cx="265.4" cy="463.7" rx="6.300" ry="3"/><ellipse cx="254.5" cy="479.3" rx="6.300" ry="3"/><ellipse cx="219.5" cy="479.3" rx="6.300" ry="3"/><ellipse cx="208.7" cy="463.7" rx="6.300" ry="3"/><ellipse cx="237" cy="468" rx="7.500" ry="3.600"/></g>
           </g>
-          <g class="orb-l" fill="none" stroke="#ff4d76" stroke-width="3" stroke-linecap="round"><path d="M174 462q-7 6 0 13M166 459q-11 9 0 19M300 462q7 6 0 13M308 459q11 9 0 19"/></g>
-        </g>
+          <g class="orb-l" fill="none" stroke="#ff4d76" stroke-width="3" stroke-linecap="round"><path d="M170 458q-7 8 0 17M161 454q-11 12 0 25M304 458q7 8 0 17M313 454q11 12 0 25"/></g>
+        </g></g>
 
         <!-- 4 mãos -->
         <g class="layer" data-k="4">
@@ -1270,26 +1326,26 @@ form.hsearch::before,form.bigsearch::before{content:none}
     <div class="stat"><b data-to="180">0</b><span>marcas parceiras</span></div>
     <div class="stat"><b data-to="11">0</b><span>lojas In Company dentro de fábricas</span></div>
   </div>
-  <div class="biz">
-    <div>
-      <h2 id="em-t">Para quem compra EPI para uma equipe inteira.</h2>
-      <ul class="facts">
-        <li><b>Equipe técnica</b><span>Ajuda a escolher o EPI certo para o risco de cada função.</span></li>
-        <li><b>Entrega</b><span>Para todo o Brasil, com rastreio do pedido. Retirada na loja também disponível.</span></li>
-        <li><b>Pagamento</b><span>Pix, boleto ou cartão em até 3x sem juros.</span></li>
-      </ul>
+  <div class="bz">
+    <h2 id="em-t">Para quem compra EPI para uma equipe inteira.</h2>
+    <div class="bz-p" id="bz">
+      <div class="bz-l">
+        <h3>Compre direto na loja</h3>
+        <p>Sem orçamento e sem esperar resposta: escolha, coloque no carrinho e pague no site.</p>
+        <ol><li><button type="button" class="bz-r" data-k="0"><i aria-hidden="true">1</i><span><b>Crie sua conta</b><em>Com CPF ou CNPJ, para acompanhar pedidos e notas.</em></span></button></li><li><button type="button" class="bz-r" data-k="1"><i aria-hidden="true">2</i><span><b>Monte o carrinho</b><em>Busque pelo nome, pela marca ou pela categoria.</em></span></button></li><li><button type="button" class="bz-r" data-k="2"><i aria-hidden="true">3</i><span><b>Pague e acompanhe</b><em>Pix, boleto ou cartão, com rastreio até a entrega.</em></span></button></li></ol>
+        <div class="buy-b"><a class="btn" href="https://www.fitassul.com.br/cadastro">Criar conta</a><a class="btn line" href="https://www.fitassul.com.br/my-account/login">Já tenho conta</a></div>
+        <a class="buy-cart" href="https://www.fitassul.com.br/loja/redirect_cart_service.php?loja=f1cag2ra"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.5l2.2 11h10.6L20.5 8H7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9.5" cy="19.5" r="1.6" fill="currentColor"/><circle cx="17" cy="19.5" r="1.6" fill="currentColor"/></svg>Ver meu carrinho</a>
+      </div>
+      <div class="bz-s" aria-hidden="true">
+        <div class="bz-w">
+          <div class="bz-t"><img src="img/logo.png" alt=""><span><svg viewBox="0 0 24 24"><path d="M3 4h2.500l2.200 11h10.600L20.500 8H7M9.500 19.500v.01M17 19.500v.01"/></svg><b><q>0</q><q>1</q><q>2</q><q>3</q></b></span></div>
+          <div class="sc s0"><h4>Crie sua conta</h4><div class="tg"><span>CPF</span><span>CNPJ</span></div><p>Nome da empresa<i></i></p><p>E-mail<i></i></p><div class="ok"><svg class="ck" viewBox="0 0 24 24"><path d="M5 12.5l5 5L20 7"/></svg>Conta criada</div></div>
+          <div class="sc s1"><h4>Seu carrinho</h4><ul><li><i><svg viewBox="0 0 24 24"><path d="M4 16a8 8 0 0 1 16 0M2.500 16h19v2h-19zM10 8.500V6h4v2.500"/></svg></i><b>Capacete</b><u>10</u></li><li><i><svg viewBox="0 0 24 24"><path d="M7 21v-5l-3-4.500c-.8-1.400 1-2.600 2-1.400l2 2.400V5a1.300 1.300 0 0 1 2.600 0v5V3.500a1.300 1.300 0 0 1 2.600 0V10 4.500a1.300 1.300 0 0 1 2.600 0V11 7a1.300 1.300 0 0 1 2.600 0v8l-1.400 6z"/></svg></i><b>Luva</b><u>50</u></li><li><i><svg viewBox="0 0 24 24"><path d="M7 3h7v9l6 3.500V19H7zM7 19v2h13v-2M11 7h3M11 10h3"/></svg></i><b>Botina</b><u>10</u></li></ul><div class="ok"><svg class="ck" viewBox="0 0 24 24"><path d="M5 12.5l5 5L20 7"/></svg>Carrinho pronto</div></div>
+          <div class="sc s2"><h4>Pagamento</h4><div class="py"><span>Pix</span><span>Boleto</span><span>Cartão</span></div><div class="ok"><svg class="ck" viewBox="0 0 24 24"><path d="M5 12.5l5 5L20 7"/></svg>Pagamento aprovado</div><div class="tk"><i></i><svg viewBox="0 0 24 24"><path d="M2 6h12v11H2zM14 10h4.500l3.500 3.500V17h-8z"/><circle cx="6.500" cy="18" r="2"/><circle cx="17.500" cy="18" r="2"/></svg><span>Pago</span><span>Enviado</span><span>Entregue</span></div></div>
+        </div>
+      </div>
     </div>
-    <div class="buy">
-      <h3>Compre direto na loja</h3>
-      <p>Sem orçamento e sem esperar resposta: escolha, coloque no carrinho e pague no site.</p>
-      <ol class="buy-steps">
-        <li><b>Crie sua conta</b><span>Com CPF ou CNPJ, para acompanhar pedidos e notas.</span></li>
-        <li><b>Monte o carrinho</b><span>Busque pelo nome, pela marca ou pela categoria.</span></li>
-        <li><b>Pague e acompanhe</b><span>Pix, boleto ou cartão, com rastreio até a entrega.</span></li>
-      </ol>
-      <div class="buy-b"><a class="btn" href="https://www.fitassul.com.br/cadastro">Criar conta</a><a class="btn line" href="https://www.fitassul.com.br/my-account/login">Já tenho conta</a></div>
-      <a class="buy-cart" href="https://www.fitassul.com.br/loja/redirect_cart_service.php?loja=f1cag2ra"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.5l2.2 11h10.6L20.5 8H7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="9.5" cy="19.5" r="1.6" fill="currentColor"/><circle cx="17" cy="19.5" r="1.6" fill="currentColor"/></svg>Ver meu carrinho</a>
-    </div>
+    <ul class="bz-f"><li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.500 8-8 9.500C7.500 20 4 17 4 12V6zM8.500 12l2.500 2.500 4.500-5"/></svg></i><div><b>Equipe técnica</b><span>Ajuda a escolher o EPI certo para o risco de cada função.</span></div></li><li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 6h12v11H2zM14 10h4.500l3.500 3.500V17h-8z"/><circle cx="6.500" cy="18" r="2"/><circle cx="17.500" cy="18" r="2"/></svg></i><div><b>Entrega</b><span>Para todo o Brasil, com rastreio do pedido. Retirada na loja também disponível.</span></div></li><li><i aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2.500" y="5" width="19" height="14" rx="2.500"/><path d="M2.500 10h19M6 15h4"/></svg></i><div><b>Pagamento</b><span>Pix, boleto ou cartão em até <strong>3x sem juros</strong>.</span></div></li></ul>
   </div>
 </section>
 
@@ -1386,7 +1442,7 @@ form.hsearch::before,form.bigsearch::before{content:none}
   const scan=$('#scan'), flashes=$('#flashes'), ghost=$('#ghost'), railFill=$('#railFill');
   const names=['Fitassul','Cabeça','Olhos','Audição','Respiração','Mãos','Corpo','Pés','Altura','Coletiva','Abrasivos'];
   const targets=[[140,46,'Capacete'],[124,85,'Óculos de segurança'],[111,92,'Abafador'],[125,118,'Respirador'],
-    [63,406,'Luvas'],[96,256,'Vestimenta refletiva'],[106,600,'Botina'],[124,222,'Cinturão'],[-90,428,'Isolamento'],[12,421,'Discos de lixa']];
+    [63,406,'Luvas'],[96,256,'Vestimenta refletiva'],[106,600,'Botina'],[124,222,'Cinturão'],[-90,428,'Isolamento'],[184,474,'Disco de lixa']];
   const N=targets.length; let state=-1, gt=0;
   function flashAt(x,y){
     if(reduce) return;
@@ -1412,7 +1468,7 @@ form.hsearch::before,form.bigsearch::before{content:none}
     const [x,y,label]=targets[s-1];
     leader.style.transform=scan.style.transform=`translateY(${y}px)`;
     ldLine.setAttribute('x2',x); ldDot.setAttribute('cx',x); ldPulse.setAttribute('cx',x);
-    ldText.textContent=label; ldSub.textContent=s===10?'':s===9?'EPC':'EPI';
+    ldText.textContent=label; ldSub.textContent=s===10?'Abrasivos':s===9?'EPC':'EPI';
     if(s>prev) flashAt(x,y);
   }
   function equipTick(){
@@ -2017,6 +2073,18 @@ form.hsearch::before,form.bigsearch::before{content:none}
     k.querySelector('.kx-h').addEventListener('click',function(){ open(k); });
     k.addEventListener('pointerenter',function(e){ if(e.pointerType==='mouse'&&innerWidth>1000) open(k); });
   });
+})();
+</script>
+<script>
+(function(){
+  var r=document.getElementById('bz'); if(!r) return;
+  var b=[].slice.call(r.querySelectorAll('.bz-r')), sc=[].slice.call(r.querySelectorAll('.sc')), w=r.querySelector('.bz-w');
+  function go(n){ b.forEach(function(x,k){ x.classList.toggle('on',k===n); x.setAttribute('aria-pressed',k===n); }); sc.forEach(function(x,k){ x.classList.remove('on'); if(k===n){ void x.offsetWidth; x.classList.add('on'); } }); w.dataset.k=n; }
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches) r.classList.add('auto');
+  r.classList.add('off'); go(0);
+  r.addEventListener('animationend',function(e){ if(e.animationName==='bzT') go((+w.dataset.k+1)%3); });
+  b.forEach(function(x,k){ x.addEventListener('click',function(){ r.classList.remove('auto'); go(k); }); });
+  new IntersectionObserver(function(es){ r.classList.toggle('off',!es[es.length-1].isIntersecting); },{threshold:.25}).observe(r);
 })();
 </script>
 </body>

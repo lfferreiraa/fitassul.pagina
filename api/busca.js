@@ -3,6 +3,8 @@ const LOJA = 'https://shop.fitassul.com.br/web_api/products';
 const LIGA = new Set(['de', 'da', 'do', 'das', 'dos', 'com', 'sem', 'para', 'e', 'em', 'a', 'o', 'c', 'p', 'tamanho', 'tam', 'numero']);
 const norm = (s) => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
+const sing = (f) => norm(f).split(' ').map((p) => p.replace(/s$/, '')).join(' ');
+
 function achar(palavras, termos) { // posição em que o primeiro termo começa uma palavra
   return palavras.findIndex((p) => norm(p).startsWith(termos[0]));
 }
@@ -31,6 +33,7 @@ function sugerir(nomes, termos) {
   return [...conta.values()]
     .filter((c) => termos.every((t) => norm(c.f).split(' ').some((p) => p.startsWith(t))) && norm(c.f) !== alvo)
     .sort((a, b) => a.uteis - b.uteis || b.n - a.n || a.ordem - b.ordem).map((c) => c.f)
+    .filter((f, i, l) => l.findIndex((g) => sing(g) === sing(f)) === i) // singular e plural contam uma vez
     .slice(0, 5);
 }
 

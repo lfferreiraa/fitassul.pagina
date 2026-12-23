@@ -1366,6 +1366,11 @@ body.sub #main>section.contact:first-child{padding-top:clamp(130px,13vw,190px)}
 .hero-foot .hero-tx p{max-width:46ch;font-size:clamp(15px,1.05vw,18.5px);line-height:1.5}
 @media (max-width:1240px){.hero-foot{grid-template-columns:minmax(0,1fr);gap:26px}}
 @media (max-width:700px){.hero-tx{grid-template-columns:minmax(0,1fr);gap:14px}.hero-foot .hero-tx p{font-size:16px}}
+/* marcas principais */
+.orb-ph.brand.mn::after{content:"";position:absolute;inset:0;border:3px solid var(--crimson);border-radius:inherit;pointer-events:none}
+@media (max-width:760px){.orb-ph.brand.mn{position:relative!important}}
+.orb-ph.brand.mn.txt span{font-size:clamp(20px,2.1vw,42px)}
+@media (max-width:760px){.orb-ph.brand.mn{order:0}.orb-ph.brand:not(.mn):not(.txt){order:1}.orb-ph.brand.mn.txt span{font-size:18px}}
 </style>
 </head>
 <body class="home">
@@ -1466,7 +1471,7 @@ body.sub #main>section.contact:first-child{padding-top:clamp(130px,13vw,190px)}
   </section>
   <section class="orb" id="orbita" aria-label="Marcas parceiras">
     <div class="orb-pin">
-      <div class="orb-ring" id="orbRing"><figure class="orb-ph brand txt"><span>Hercules</span></figure><figure class="orb-ph brand txt"><span>Brascamp</span></figure><figure class="orb-ph brand txt"><span>Omegaluvas</span></figure><figure class="orb-ph brand"><img src="img/marcas/luvex.webp" alt="Luvex" width="560" height="280" loading="lazy"></figure><figure class="orb-ph brand"><img src="img/marcas/3m.webp" alt="3M" width="560" height="280" loading="lazy"></figure><figure class="orb-ph brand"><img src="img/marcas/honeywell.webp" alt="Honeywell" width="560" height="280" loading="lazy"></figure><figure class="orb-ph brand"><img src="img/marcas/ansell.webp" alt="Ansell" width="560" height="280" loading="lazy"></figure><figure class="orb-ph brand"><img src="img/marcas/marluvas.webp" alt="Marluvas" width="560" height="280" loading="lazy"></figure><figure class="orb-ph brand"><img src="img/marcas/danny.webp" alt="Danny" width="560" height="280" loading="lazy"></figure><figure class="orb-ph brand"><img src="img/marcas/bracol.webp" alt="Bracol" width="560" height="280" loading="lazy"></figure><figure class="orb-ph brand txt"><span>Gamiluva</span></figure><figure class="orb-ph brand txt"><span>Jobeluv</span></figure></div>
+      <div class="orb-ring" id="orbRing"><figure class="orb-ph brand"><img src="img/marcas/luvex.webp" alt="Luvex" width="560" height="280" loading="lazy"></figure><figure class="orb-ph brand"><img src="img/marcas/bracol.webp" alt="Bracol" width="560" height="280" loading="lazy"></figure><figure class="orb-ph brand"><img src="img/marcas/honeywell.webp" alt="Honeywell" width="560" height="280" loading="lazy"></figure><figure class="orb-ph brand mn"><img src="img/marcas/3m.webp" alt="3M" width="560" height="280" loading="lazy"></figure><figure class="orb-ph brand mn"><img src="img/marcas/ansell.webp" alt="Ansell" width="560" height="280" loading="lazy"></figure><figure class="orb-ph brand mn txt"><span>Hercules</span></figure><figure class="orb-ph brand mn"><img src="img/marcas/danny.webp" alt="Danny" width="560" height="280" loading="lazy"></figure><figure class="orb-ph brand mn"><img src="img/marcas/marluvas.webp" alt="Marluvas" width="560" height="280" loading="lazy"></figure><figure class="orb-ph brand mn txt"><span>Next</span></figure><figure class="orb-ph brand mn txt"><span>Calbras</span></figure><figure class="orb-ph brand txt"><span>Brascamp</span></figure><figure class="orb-ph brand txt"><span>Omegaluvas</span></figure><figure class="orb-ph brand txt"><span>Gamiluva</span></figure><figure class="orb-ph brand txt"><span>Jobeluv</span></figure></div>
       <div class="orb-copy">
         <h2 class="orb-t">Conheça nossos parceiros</h2>
         <a class="btn navy" href="loja.html#marcas">Ver todas as marcas</a>

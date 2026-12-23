@@ -728,7 +728,7 @@ form.hsearch::before,form.bigsearch::before{content:none}
 .soc,.wa{transition:opacity .3s var(--ease),transform .35s var(--ease)}
 
 /* ===== abertura da loja: profissional sendo equipado ===== */
-.equip{height:480vh}
+.equip{height:530vh}
 .stage{height:100svh;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr) 160px}
 .panel .btn{align-self:flex-start}
 .intro p{max-width:34ch;margin:22px 0 30px}
@@ -737,11 +737,16 @@ form.hsearch::before,form.bigsearch::before{content:none}
 .leader text{font-family:var(--body)}
 .layer{pointer-events:none}.layer.on{pointer-events:auto;cursor:pointer}
 .layer[data-k="8"]{transform:translateY(50px)}.layer.on[data-k="8"]{transform:none}
+.layer[data-k="9"]{transform:translateY(46px)}.layer.on[data-k="9"]{transform:none}
+@media (prefers-reduced-motion:no-preference){.layer.on .orb{animation:orb .16s linear infinite}.layer.on .orb-l{animation:orbL .9s ease-in-out infinite alternate}}
+.s10 .layer.on.epc-b{opacity:.28}
+@keyframes orb{0%,100%{transform:translate(-1.2px,0)}50%{transform:translate(1.2px,0)}}
+@keyframes orbL{from{opacity:.25}to{opacity:1}}
 .in-act .bigsearch{display:none}
 .rail-m{display:none}
 @media (max-width:1240px){.in-act{width:100%}.in-act .bigsearch{display:flex}.in-act>.btn{display:none}}
 @media (max-width:1000px){
-  .equip{height:400vh}
+  .equip{height:440vh}
   .stage{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);padding:84px var(--pad) 90px}
   .figure{height:min(47svh,560px);margin:0 0 18px;min-width:0}
   .panels{height:100%;min-height:0}
@@ -754,7 +759,7 @@ form.hsearch::before,form.bigsearch::before{content:none}
   .rail-m i{display:block;height:100%;background:var(--crimson-hot);transform:scaleX(0);transform-origin:0 0}
 }
 @media (max-width:1000px) and (max-height:560px){
-  .equip{height:420vh}
+  .equip{height:460vh}
   .stage{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr);padding:78px var(--pad) 16px;align-items:center}
   .figure{order:2;height:calc(100svh - 96px);margin:0}
   .panel{justify-content:center}.panels{height:100%}
@@ -887,58 +892,64 @@ form.hsearch::before,form.bigsearch::before{content:none}
         <div class="hint rise"><span class="mouse"></span>Role para equipar o profissional</div>
       </div>
       <div class="panel step" data-s="1">
-        <div class="count rise"><b>01</b><span>/09</span></div>
+        <div class="count rise"><b>01</b><span>/10</span></div>
         <h2 class="rise">Cabeça</h2>
         <p class="lede rise">Capacetes para impacto e choque elétrico.</p>
         <a class="btn rise" href="https://shop.fitassul.com.br/cabeca">Ver proteção para cabeça</a>
       </div>
       <div class="panel step" data-s="2">
-        <div class="count rise"><b>02</b><span>/09</span></div>
+        <div class="count rise"><b>02</b><span>/10</span></div>
         <h2 class="rise">Olhos e face</h2>
         <p class="lede rise">Óculos, protetores faciais e máscaras de solda.</p>
         <a class="btn rise" href="https://shop.fitassul.com.br/olhos-e-face">Ver olhos e face</a>
       </div>
       <div class="panel step" data-s="3">
-        <div class="count rise"><b>03</b><span>/09</span></div>
+        <div class="count rise"><b>03</b><span>/10</span></div>
         <h2 class="rise">Audição</h2>
         <p class="lede rise">Do plugue descartável ao abafador de capacete.</p>
         <a class="btn rise" href="https://shop.fitassul.com.br/auditivo">Ver proteção auditiva</a>
       </div>
       <div class="panel step" data-s="4">
-        <div class="count rise"><b>04</b><span>/09</span></div>
+        <div class="count rise"><b>04</b><span>/10</span></div>
         <h2 class="rise">Respiração</h2>
         <p class="lede rise">Respiradores PFF1, PFF2 e semifaciais com filtro.</p>
         <a class="btn rise" href="https://shop.fitassul.com.br/respirador">Ver proteção respiratória</a>
       </div>
       <div class="panel step" data-s="5">
-        <div class="count rise"><b>05</b><span>/09</span></div>
+        <div class="count rise"><b>05</b><span>/10</span></div>
         <h2 class="rise">Mãos</h2>
         <p class="lede rise">Uma luva para cada risco.</p>
         <a class="btn rise" href="https://shop.fitassul.com.br/luvas">Ver luvas</a>
       </div>
       <div class="panel step" data-s="6">
-        <div class="count rise"><b>06</b><span>/09</span></div>
+        <div class="count rise"><b>06</b><span>/10</span></div>
         <h2 class="rise">Corpo</h2>
         <p class="lede rise">Vestimentas para chuva, calor, eletricidade e químicos.</p>
         <a class="btn rise" href="https://shop.fitassul.com.br/vestimenta">Ver vestimentas</a>
       </div>
       <div class="panel step" data-s="7">
-        <div class="count rise"><b>07</b><span>/09</span></div>
+        <div class="count rise"><b>07</b><span>/10</span></div>
         <h2 class="rise">Pés</h2>
         <p class="lede rise">Botinas, sapatos e botas de PVC.</p>
         <a class="btn rise" href="https://shop.fitassul.com.br/calcados">Ver calçados</a>
       </div>
       <div class="panel step" data-s="8">
-        <div class="count rise"><b>08</b><span>/09</span></div>
+        <div class="count rise"><b>08</b><span>/10</span></div>
         <h2 class="rise">Altura</h2>
         <p class="lede rise">Cinturões, talabartes e trava-quedas.</p>
         <a class="btn rise" href="https://shop.fitassul.com.br/altura">Ver trabalho em altura</a>
       </div>
       <div class="panel step" data-s="9">
-        <div class="count rise"><b>09</b><span>/09</span></div>
+        <div class="count rise"><b>09</b><span>/10</span></div>
         <h2 class="rise">Proteção coletiva</h2>
         <p class="lede rise">Cones, fitas e sinalização para proteger a área toda.</p>
         <a class="btn rise" href="https://shop.fitassul.com.br/sinalizacao">Ver sinalização</a>
+      </div>
+      <div class="panel step" data-s="10">
+        <div class="count rise"><b>10</b><span>/10</span></div>
+        <h2 class="rise">Abrasivos</h2>
+        <p class="lede rise">Discos de lixa, discos de fibra e folhas de acabamento.</p>
+        <a class="btn rise" href="https://shop.fitassul.com.br/abrasivos">Ver abrasivos</a>
       </div>
     </div>
 
@@ -960,7 +971,7 @@ form.hsearch::before,form.bigsearch::before{content:none}
         <ellipse cx="150" cy="622" rx="120" ry="16" fill="#000" opacity=".55" filter="url(#soft)"/>
 
         <!-- 8 proteção coletiva: barreira atrás do profissional -->
-        <g class="layer" data-k="8">
+        <g class="layer epc-b" data-k="8">
           <g fill="url(#gGear)" stroke="#4a4a4a" stroke-width="1">
             <path d="M-126 622 Q-126 610 -100 610 Q-74 610 -74 622 Z"/><rect x="-105" y="452" width="10" height="160" rx="4"/><rect x="-110" y="440" width="20" height="34" rx="6"/>
             <path d="M282 622 Q282 610 308 610 Q334 610 334 622 Z"/><rect x="303" y="452" width="10" height="160" rx="4"/><rect x="298" y="440" width="20" height="34" rx="6"/>
@@ -1018,6 +1029,25 @@ form.hsearch::before,form.bigsearch::before{content:none}
           <path d="M78 600 Q84 586 100 586" stroke="#747474" stroke-width="3" fill="none"/>
           <path d="M222 600 Q216 586 200 586" stroke="#747474" stroke-width="3" fill="none"/>
           <path d="M106 548 h26 M168 548 h26" stroke="#e0204f" stroke-width="3"/>
+        </g>
+
+        <!-- 9 abrasivos: leque de discos numa mão, lixadeira orbital na outra -->
+        <g class="layer" data-k="9">
+          <g transform="rotate(44 63 408) translate(63 456)"><circle r="33" fill="#8f8f8f" stroke="#c4c4c4" stroke-width="1.5"/><circle r="28.5" fill="none" stroke="#000" stroke-opacity=".16" stroke-width="7" stroke-dasharray="1 2.600"/><g fill="#161616"><circle cx="0" cy="-17" r="3.6"/><circle cx="16.2" cy="-5.3" r="3.6"/><circle cx="10" cy="13.8" r="3.6"/><circle cx="-10" cy="13.8" r="3.6"/><circle cx="-16.2" cy="-5.3" r="3.6"/><circle r="4.5"/></g></g>
+          <g transform="rotate(0 63 408) translate(63 456)"><circle r="33" fill="#e6e6e6" stroke="#ffffff" stroke-width="1.5"/><circle r="28.5" fill="none" stroke="#000" stroke-opacity=".16" stroke-width="7" stroke-dasharray="1 2.600"/><g fill="#161616"><circle cx="0" cy="-17" r="3.6"/><circle cx="16.2" cy="-5.3" r="3.6"/><circle cx="10" cy="13.8" r="3.6"/><circle cx="-10" cy="13.8" r="3.6"/><circle cx="-16.2" cy="-5.3" r="3.6"/><circle r="4.5"/></g></g>
+          <g transform="rotate(-44 63 408) translate(63 456)"><circle r="33" fill="#d0103f" stroke="#ff4d76" stroke-width="1.5"/><circle r="28.5" fill="none" stroke="#000" stroke-opacity=".16" stroke-width="7" stroke-dasharray="1 2.600"/><g fill="#161616"><circle cx="0" cy="-17" r="3.6"/><circle cx="16.2" cy="-5.3" r="3.6"/><circle cx="10" cy="13.8" r="3.6"/><circle cx="-10" cy="13.8" r="3.6"/><circle cx="-16.2" cy="-5.3" r="3.6"/><circle r="4.5"/></g></g>
+          <path d="M262 436 L292 430" stroke="#2b2b2b" stroke-width="15" stroke-linecap="round"/>
+          <rect x="286" y="413" width="44" height="29" rx="9" transform="rotate(-10 308 428)" fill="url(#gGear)" stroke="#6a6a6a" stroke-width="1.500"/>
+          <path d="M298 417v26M307 415.500v26M316 414v26" stroke="#5a5a5a" stroke-width="2"/>
+          <path d="M202 420 Q202 392 237 392 Q272 392 272 420 L270 436 H204 Z" fill="#6b6b6b" stroke="#a5a5a5" stroke-width="1.500"/>
+          <path d="M206 432 H268 L279 455 H195 Z" fill="url(#gHelmet)"/>
+          <path d="M218 439v9M226 439v9M234 439v9M242 439v9M250 439v9" stroke="#4d0517" stroke-width="3.200" stroke-linecap="round"/>
+          <g class="orb">
+            <path d="M190 455 H284 L290 465 H184 Z" fill="#1b1b1b" stroke="#6a6a6a" stroke-width="1.500"/>
+            <rect x="180" y="465" width="114" height="6" rx="2" fill="#bdbdbd"/>
+            <rect x="180" y="471" width="114" height="5" rx="2" fill="#f2f2f2"/>
+          </g>
+          <g class="orb-l" fill="none" stroke="#ff4d76" stroke-width="3" stroke-linecap="round"><path d="M174 462q-7 6 0 13M166 459q-11 9 0 19M300 462q7 6 0 13M308 459q11 9 0 19"/></g>
         </g>
 
         <!-- 4 mãos -->
@@ -1124,6 +1154,7 @@ form.hsearch::before,form.bigsearch::before{content:none}
       <li><button type="button" data-go="7">Pés</button></li>
       <li><button type="button" data-go="8">Altura</button></li>
       <li><button type="button" data-go="9">Proteção coletiva</button></li>
+      <li><button type="button" data-go="10">Abrasivos</button></li>
     </ol>
     <span class="rail-m" aria-hidden="true"><i id="railFill"></i></span>
   </div>
@@ -1349,13 +1380,13 @@ form.hsearch::before,form.bigsearch::before{content:none}
   if(document.fonts){ Promise.race([document.fonts.ready, new Promise(r=>setTimeout(r,600))]).then(start); } else start();
 
   const tapes=[];
-  /* profissional: um EPI por etapa, e a proteção coletiva no fim */
+  /* profissional: um EPI por etapa, depois proteção coletiva e abrasivos */
   const equip=$('.equip'), panels=$$('.panel'), layers=$$('.layer'), railBtns=$$('.rail button');
   const leader=$('#leader'), ldLine=$('#ldLine'), ldDot=$('#ldDot'), ldPulse=$('#ldPulse'), ldText=$('#ldText'), ldSub=$('#ldSub');
   const scan=$('#scan'), flashes=$('#flashes'), ghost=$('#ghost'), railFill=$('#railFill');
-  const names=['Fitassul','Cabeça','Olhos','Audição','Respiração','Mãos','Corpo','Pés','Altura','Coletiva'];
+  const names=['Fitassul','Cabeça','Olhos','Audição','Respiração','Mãos','Corpo','Pés','Altura','Coletiva','Abrasivos'];
   const targets=[[140,46,'Capacete'],[124,85,'Óculos de segurança'],[111,92,'Abafador'],[125,118,'Respirador'],
-    [63,406,'Luvas'],[96,256,'Vestimenta refletiva'],[106,600,'Botina'],[124,222,'Cinturão'],[-90,428,'Isolamento']];
+    [63,406,'Luvas'],[96,256,'Vestimenta refletiva'],[106,600,'Botina'],[124,222,'Cinturão'],[-90,428,'Isolamento'],[12,421,'Discos de lixa']];
   const N=targets.length; let state=-1, gt=0;
   function flashAt(x,y){
     if(reduce) return;
@@ -1376,12 +1407,12 @@ form.hsearch::before,form.bigsearch::before{content:none}
     railBtns.forEach((b,i)=>{ b.classList.toggle('done',i<s-1); b.classList.toggle('cur',i===s-1);
       i===s-1?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current'); });
     setGhost(names[s],s>prev);
-    leader.classList.toggle('off',!s); scan.classList.toggle('off',!s);
+    leader.classList.toggle('off',!s); scan.classList.toggle('off',!s||s===10); equip.classList.toggle('s10',s===10);
     if(!s) return;
     const [x,y,label]=targets[s-1];
     leader.style.transform=scan.style.transform=`translateY(${y}px)`;
     ldLine.setAttribute('x2',x); ldDot.setAttribute('cx',x); ldPulse.setAttribute('cx',x);
-    ldText.textContent=label; ldSub.textContent=s===N?'EPC':'EPI';
+    ldText.textContent=label; ldSub.textContent=s===10?'':s===9?'EPC':'EPI';
     if(s>prev) flashAt(x,y);
   }
   function equipTick(){
